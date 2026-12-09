@@ -124,8 +124,18 @@ def create_app(semantic=True):
 
     @app.get("/api/v2/model-info")
     def models():
+        info = engine.index.model_info()
+        if engine.active is not None:
+            info.update(
+                mode="Reviewed-data ranker over frozen semantic and lexical features",
+                skill_model_available=True,
+                new_evaluation="Active bundle has a sealed final ranking evaluation; see its versioned report.",
+                context_weights={
+                    "status": "Context features are scored by the selected model; no fixed context bonus."
+                },
+            )
         return {
-            **engine.index.model_info(),
+            **info,
             "trained_ranker_available": engine.active is not None,
             "active_model_error": engine.active_error,
             "active_model_id": engine.active.metadata["id"] if engine.active else None,
@@ -209,8 +219,12 @@ def create_app(semantic=True):
             if p.exists()
             else {"status": "Not prepared"},
             historical_scores_not_comparable=True,
-            new_final_test="Locked pending independent review and frozen model selection",
-            available_models=engine.index.model_info(),
+            new_final_test=(
+                "Active model has a sealed final ranking evaluation."
+                if engine.active is not None
+                else "Locked pending independent review and frozen model selection"
+            ),
+            available_models=models(),
         )
 
     @app.get("/api/v2/review/packet")

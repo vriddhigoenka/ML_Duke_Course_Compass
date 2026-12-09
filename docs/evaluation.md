@@ -1,5 +1,7 @@
 # Evaluation protocol, results, and failure analysis
 
+Scope: this report preserves the initial 131-course retrieval benchmark (v1). The later original neural benchmark is in training_results.md; the expanded 263-course app has no new held-out evaluation.
+
 ## Fixed protocol
 
 `src/make_judgments.py` defines four development and six held-out test goals and

@@ -1,3 +1,5 @@
+Historical rubric discussion: the current claim selection is in docs/self_assessment.md. The lists below describe earlier snapshots and are not the current checked claims.
+
 Current completed form: docs/Duke_Course_Compass_Self_Assessment.docx. The revised claim mapping in docs/self_assessment.md supersedes the earlier 60-point selection below: 15 completed claims, 70 proposed ML points, with gradient clipping occupying the fifteenth slot. Videos and submission remain pending.
 
 # Rubric review against actual project evidence

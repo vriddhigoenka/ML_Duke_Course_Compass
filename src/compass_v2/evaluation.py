@@ -17,10 +17,34 @@ from .retrieval import Index
 from .schemas import GoalProfile
 
 
+def validate_selection_plan(selection):
+    """Bind the declared experiment and validation choice before any test access."""
+    if selection.get("plan_sha256") != sha(CONFIG / "training_plan.json"):
+        raise ValueError("Training plan changed since validation selection")
+    configurations = selection.get("architecture_tuning", [])
+    if not configurations or any(
+        not np.isfinite([m["validation_ndcg"], m["validation_bce"]]).all()
+        for m in configurations
+    ):
+        raise ValueError("Expected finite validation results for model selection")
+    best = max(
+        configurations,
+        key=lambda m: (m["validation_ndcg"], -m["validation_bce"]),
+    )
+    if selection.get("selected") != best:
+        raise ValueError("Selected model differs from the validation-only choice")
+    if set(selection.get("development_hashes", {})) != {
+        "relevance-train.json",
+        "relevance-validation.json",
+    }:
+        raise ValueError("Both frozen development split hashes are required")
+
+
 def seal_selection(run_dir):
     run = Path(run_dir)
     file = run / "selection.json"
     selection = json.loads(file.read_text())
+    validate_selection_plan(selection)
     frozen = DATA / "benchmark/frozen/manifest.json"
     if not frozen.exists():
         raise ValueError("No independently reviewed frozen benchmark")
@@ -109,6 +133,7 @@ def final_test(run_dir):
             "This benchmark test has already been opened. New decisions require a new untouched benchmark."
         )
     selection = json.loads((run / "selection.json").read_text())
+    validate_selection_plan(selection)
     index = Index()
     if index.report["corpus_sha256"] != seal["corpus_sha256"]:
         raise ValueError("Corpus changed")

@@ -1,5 +1,7 @@
 # Research connection and technical tradeoffs
 
+Scope: these design tradeoffs were documented for the original retrieval prototype. Later neural experiments and the expanded app are described in training_results.md and rebuild/implementation_status.md.
+
 Course discovery combines a real student information need with the NLP problem
 of ranking short documents for natural-language queries. The project's metrics
 measure content retrieval, not verified degree completion or student outcomes.

@@ -14,7 +14,7 @@ pipeline. It is not a completed new supervised-learning experiment.
 | 4: Learned models | Prepared masked multi-label skill heads, TF-IDF skill baseline, out-of-fold skill features, linear/pointwise/pairwise rankers, validation selection, four-cell ablation and SGD/AdamW comparison; export parity checks | No new model has been trained. Sufficient reviewed positive/negative examples and real training runs are required |
 | 5: Evaluation and selection | Prepared selection seal, one-time test-access gate, ranking metrics, family bootstrap and explicit model promotion | No new held-out scores, skill test report, human end-to-end group agreement or measured model improvement |
 | 6: Advanced models | Kept extension boundaries | Cross-encoder training, encoder fine-tuning, PCA/clustering, calibrated uncertainty and generative RAG deferred pending evidence/data |
-| 7: Release | Local runbook, pinned dependency additions, isolated-browser checks, review ZIP and local source archive; deployment files prepared | Clean Linux installation, Docker build, public deployment, reviewer handoff and final repository/video submission remain unperformed |
+| 7: Release | Local runbook, pinned dependency additions, isolated-browser checks, review ZIP and local source archive; deployment files prepared | Repository pushed to GitHub; clean Linux installation, Docker build, hosted app deployment, reviewer handoff, videos and Gradescope submission remain unperformed |
 
 Current ranking uses TF-IDF, frozen pretrained MiniLM embeddings, and reciprocal
 rank fusion. Optional role/industry context uses small **provisional fixed
@@ -40,3 +40,7 @@ not guaranteed hiring outcomes, medical advice or official graduation clearance.
 Validation evidence is in `data/v3/reports/verification.json`. Historical scores
 in the root README apply only to the original corpus and benchmark; they cannot
 be transferred to this edition. See [the runbook](RUNBOOK.md) for the next steps.
+
+The December 9 [ML audit](../ML_AUDIT.md) reproduced the original selected weights
+and checked saved metric arithmetic. It also corrected duplicate-listing OOF
+features and validation-selection sealing in the untrained pipeline.

@@ -1,4 +1,4 @@
-"""Meaningful new-product contracts; real catalog records plus labeled synthetic logic fixtures."""
+"""AI-generated product tests with real data and synthetic fixtures. See ATTRIBUTION.md."""
 
 import json
 import unittest

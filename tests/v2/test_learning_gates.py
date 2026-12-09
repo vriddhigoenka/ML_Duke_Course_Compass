@@ -1,4 +1,4 @@
-"""Synthetic math fixtures and real ungraded-packet isolation; not ML quality evidence."""
+"""AI-generated math and isolation tests; not ML quality evidence. See ATTRIBUTION.md."""
 
 import copy
 import hashlib

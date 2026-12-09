@@ -6,11 +6,13 @@ Vriddhi Goenka
 I built Course Compass to make Duke course discovery easier: start with what you
 want to learn, then explore courses that could help you get there.
 
+## What it Does
+
 The app searches 263 CS, ECE, Mathematics and Statistics courses. Students can
 add career interests and completed courses, inspect catalog evidence and selected
 prerequisite checks, and save, compare or export a shortlist.
 
-## Run locally
+## Quick Start
 
 Tested with Python 3.14. On this laptop, the environment and model are already
 prepared; run the last command to start the app.
@@ -35,6 +37,23 @@ For offline keyword search, add `--lexical-only` to the server command.
   New skill classifiers and rankers are implemented but await human-reviewed labels.
 
 Academic checks use separate rules. This is an independent student project, not an official degree audit or a source of live enrollment information.
+
+## Evaluation
+
+The original 131-course edition was evaluated on 10 held-out goals:
+
+| Method | Precision@5 | Recall@5 | nDCG@5 |
+| --- | ---: | ---: | ---: |
+| TF-IDF | 0.500 | 0.545 | 0.615 |
+| Semantic | 0.640 | 0.695 | 0.779 |
+| Hybrid | 0.580 | 0.640 | 0.722 |
+| Neural ranker | 0.640 | 0.695 | 0.810 |
+
+These are original-benchmark results with incomplete, AI-authored labels; recall
+is relative to that judged pool. A later 24-pair student audit did not change the
+frozen labels or weights. The expanded 263-course app has no new trained ranker
+or final-test scores yet. See [results](docs/training_results.md) and the
+[ML consistency audit](docs/ML_AUDIT.md).
 
 ## Find your way around
 

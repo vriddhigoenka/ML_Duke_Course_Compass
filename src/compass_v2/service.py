@@ -156,6 +156,13 @@ class Compass:
                         "No compatible reviewed/trained/evaluated model is active. Choose an explicit retrieval baseline."
                     )
                 ranked = self.active.rank(profile)
+                output["message"] = (
+                    "Ranked by the selected relevance model using your goal and optional context."
+                )
+                output["context"]["context_policy"] = (
+                    "Role/industry features scored by the validation-selected ranker; "
+                    "no fixed context bonus is added after learned scoring."
+                )
                 timings = {}
                 method = "learned"
                 fallback = None
@@ -184,7 +191,11 @@ class Compass:
                     display_group=group,
                     matched_skills=row["topics"],
                     internal_score=row["score"],
-                    score_meaning="Uncalibrated baseline relevance ordering; not probability",
+                    score_meaning=(
+                        "Learned relevance logit; not a calibrated probability"
+                        if method == "learned"
+                        else "Uncalibrated baseline relevance ordering; not probability"
+                    ),
                     grouping_basis="Provisional goal-ranking tier; no learned core/support label",
                 )
                 output["groups"][group].append(item)

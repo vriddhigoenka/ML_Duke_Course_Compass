@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-09",
+  "scope": "ML implementation and attribution consistency; not an independent relevance-quality study",
+  "original_training_reproduction": {
+    "status": "passed",
+    "selected": "small",
+    "parameters": 97,
+    "best_epoch": 65,
+    "validation_ndcg": 0.8277579149300699,
+    "max_array_error": {
+      "mean": 0.0,
+      "scale": 0.0,
+      "w0": 0.0,
+      "b0": 0.0,
+      "w1": 0.0,
+      "b1": 0.0,
+      "w2": 0.0,
+      "b2": 0.0
+    },
+    "final_test_reopened": false,
+    "original_artifacts_replaced": false,
+    "output_folder": "output/ml-audit/reproduction-001"
+  },
+  "all_three_configuration_summaries_reproduced_exactly": true,
+  "saved_metric_rows_recomputed": {
+    "original_retrieval": 60,
+    "original_neural": 80
+  },
+  "test_counts": {
+    "rebuild": 31,
+    "legacy": 26,
+    "total": 57,
+    "status": "passed"
+  },
+  "dependencies": "pip check passed",
+  "original_frozen_artifacts_verified": 53,
+  "new_reviewed_benchmark_exists": false,
+  "new_final_test_accessed": false,
+  "new_active_ranker_exists": false,
+  "source_attribution_check": "All source/test Python, JavaScript, CSS and HTML files have file-level AI attribution",
+  "fixed": [
+    "OOF predictions now propagate to every exact-text alias of a held-out course opportunity",
+    "Model sealing checks the original training-plan hash, validation winner, finite metrics and both development split hashes",
+    "Promotion checks that the final report belongs to the same selection seal",
+    "Learned ranking handles an empty eligible pool",
+    "Model API and score descriptions distinguish baseline versus learned mode",
+    "Missing file-level attribution added to review HTML and tests",
+    "README Evaluation, report scopes and self-assessment corrected",
+    "Skill feature bundles reject a changed skill vocabulary, order or pattern definition"
+  ],
+  "limitations": [
+    "Original relevance judgments are AI-authored, incomplete and non-expert",
+    "24-pair student audit was separate, not fully blinded, and did not change original labels or weights",
+    "Expanded skill/ranking pipeline has no actual reviewed-data model or final-test result",
+    "No claim of calibrated uncertainty, encoder fine-tuning, clustering, RL or automatic feedback learning",
+    "Videos and Gradescope submission remain pending"
+  ]
+}

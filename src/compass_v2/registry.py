@@ -54,6 +54,8 @@ class ActiveModel:
             self.metadata["role_context"],
             self.metadata["skill_features"],
         )
+        if not rows:
+            return []
         scores = self.model.score([r["x"] for r in rows])
         for i, row in enumerate(rows):
             row["score"] = float(scores[i])
@@ -92,6 +94,7 @@ def activate(run_dir):
         sha(run / "selection.json") != seal["selection_sha256"]
         or report.get("status")
         != "Actual one-time independent-reviewed test evaluation"
+        or report.get("selection_seal") != seal
     ):
         raise ValueError("Invalid or changed final selection/report")
     selection = json.loads((run / "selection.json").read_text())
@@ -107,7 +110,10 @@ def activate(run_dir):
     )
     from .retrieval import Index
 
-    ActiveModel(Index(), record)
+    index = Index()
+    if index.model is None:
+        raise ValueError("Pinned semantic encoder/index required before promotion")
+    ActiveModel(index, record)
     if ACTIVE.exists():
         history = ROOT / "models/v3/promotions"
         history.mkdir(exist_ok=True)

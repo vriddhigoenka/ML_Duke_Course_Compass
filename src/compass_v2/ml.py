@@ -231,6 +231,8 @@ def fit_skill(x, y, mask, vx, vy, vm, config, epochs=None):
                     net(torch.tensor(vx)), torch.tensor(vy), torch.tensor(vm), pw
                 )
             )
+        if not np.isfinite(value):
+            raise ValueError("Non-finite skill validation loss")
         history.append(
             dict(
                 epoch=epoch + 1,
@@ -251,6 +253,17 @@ def fit_skill(x, y, mask, vx, vy, vm, config, epochs=None):
     net.load_state_dict(state)
     net.eval()
     return net, active, history, best
+
+
+def assign_oof_predictions(pool, course_ids, predictions, active, oof, available):
+    """Give every exact-text alias the same held-out prediction and support mask."""
+    byid = {c["id"]: c for c in pool}
+    for course_id, values in zip(course_ids, predictions, strict=True):
+        opportunity = byid[course_id]["opportunity_id"]
+        for i, course in enumerate(pool):
+            if course["opportunity_id"] == opportunity:
+                oof[i] = values
+                available[i] = active
 
 
 def train_skills(out):
@@ -333,7 +346,6 @@ def train_skills(out):
         all_prob = torch.sigmoid(net(torch.tensor(index.embeddings))).numpy()
     oof = all_prob.copy()
     available = np.tile(np.array(selected["active_skills"]), (len(index.pool), 1))
-    positions = {c["id"]: i for i, c in enumerate(index.pool)}
     fold_records = []
     # Out-of-fold features: a training course is predicted by a skill model
     # that did not train on that course's own labels.
@@ -345,14 +357,19 @@ def train_skills(out):
         )
         with torch.no_grad():
             p = torch.sigmoid(folded(torch.tensor(x[fhold]))).numpy()
-        for j, k in enumerate(fhold):
-            oof[positions[ids[k]]] = p[j]
-            available[positions[ids[k]]] = fa
+        # Catalog aliases can have different IDs but identical course text.
+        # Leaving an alias on full-fit predictions would leak its group's label.
+        assign_oof_predictions(
+            index.pool, [ids[k] for k in fhold], p, fa, oof, available
+        )
         fold_records.append(
             dict(
                 fold=fold,
                 fit_course_ids=[ids[i] for i in ftrain],
                 held_out_course_ids=[ids[i] for i in fhold],
+                held_out_opportunity_ids=[
+                    index.byid[ids[i]]["opportunity_id"] for i in fhold
+                ],
             )
         )
     np.savez_compressed(
@@ -373,6 +390,7 @@ def train_skills(out):
             oof_folds=fold_records,
             course_ids=[c["id"] for c in index.pool],
             skill_ids=[s["id"] for s in SKILLS["skills"]],
+            skills_sha256=sha(CONFIG / "skills.json"),
             corpus_sha256=index.report["corpus_sha256"],
             encoder=MODEL_ID,
             encoder_revision=MODEL_REVISION,
@@ -412,11 +430,14 @@ def feature_rows(
         meta = json.loads((Path(skill_dir) / "selection.json").read_text())
         if (
             meta["corpus_sha256"] != index.report["corpus_sha256"]
+            or meta.get("encoder") != MODEL_ID
             or meta["encoder_revision"] != MODEL_REVISION
             or meta["course_ids"] != [c["id"] for c in index.pool]
+            or meta.get("skill_ids") != [s["id"] for s in SKILLS["skills"]]
+            or meta.get("skills_sha256") != sha(CONFIG / "skills.json")
         ):
             raise ValueError(
-                "Skill feature bundle does not match this corpus/encoder/order"
+                "Skill feature bundle does not match this corpus/encoder/vocabulary/order"
             )
         if (
             sha(Path(skill_dir) / "course_skill_features.npz")
@@ -616,6 +637,8 @@ def fit_rank(
                 )
         ndcg = float(np.mean(values))
         bce = float(np.mean(val_losses))
+        if not np.isfinite([ndcg, bce]).all():
+            raise ValueError("Non-finite ranking validation result")
         key = (ndcg, -bce)
         history.append(
             dict(

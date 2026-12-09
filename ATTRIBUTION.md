@@ -9,8 +9,32 @@ I started the initial design and code for data preparation, TF-IDF retrieval, em
 
 ## AI assistance
 
-**OpenAI Codex was used to accelerate and extend the project**, including implementation, debugging, experiment tooling, tests, interface refinements and
-documentation. It revised portions of the implementation in this workspace.
+I used **OpenAI Codex to accelerate and extend the project**, including implementation,
+debugging, experiment tooling, tests, interface refinements and documentation.
+It generated or substantially revised portions of the final implementation; the
+initial work described above does not mean every submitted file was hand-written.
+
+The file-level comments identify AI-generated or AI-assisted code. This includes
+the current `src/compass_v2/` application, original retrieval/training/evaluation
+scripts, frontend code and test fixtures. The review interface and supporting
+documentation were also developed with assistance.
+
+The original relevance labels and the new benchmark goal prompts/candidate pools
+were AI-authored. I reviewed 24 original training/validation judgments and changed
+three grades in the separate audit; those changes were not applied to the frozen
+training labels, model or reported scores. The expanded benchmark's relevance and
+skill labels remain unknown until actual human review. Test fixtures use synthetic
+labels to check code behavior; they are not evidence of recommendation quality.
+
+Examples of AI-assisted work that required checking and correction include the
+catalog suffix filter, current-profile comparison checks, out-of-fold predictions
+for duplicate course listings, and binding the training plan before final-test
+access. The ML audit reproduced the original selected model's weights exactly
+and recomputed its saved metrics from recorded rankings. These checks support
+implementation consistency, not expert validation of the labels or student outcomes.
+
+I am responsible for reviewing, understanding and explaining the code and claims
+I submit. See [the ML audit](docs/ML_AUDIT.md) for the checks and remaining limits.
 
 ## Data, models and libraries
 

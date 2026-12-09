@@ -1,5 +1,7 @@
 # Supervised relevance scorer experiment
 
+Scope: these completed experiments use the original 131-course edition. The v1/v2 names below identify benchmarks, not the current `src/compass_v2` app. The expanded 263-course edition has no new supervised results.
+
 A separate custom neural network learns to combine six relevance signals. The
 pretrained MiniLM encoder is unchanged; this is not encoder fine-tuning. Original
 v1 results remain in data/evaluation/results.json. V2 scores must not be compared

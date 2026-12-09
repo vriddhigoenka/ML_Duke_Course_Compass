@@ -1,4 +1,4 @@
-"""Offline packets must stay self-contained when the HTML is reformatted."""
+"""AI-generated regression tests for offline review packets. See ATTRIBUTION.md."""
 
 from html.parser import HTMLParser
 from pathlib import Path
