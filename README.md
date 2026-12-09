@@ -8,7 +8,7 @@ want to learn, then explore courses that could help you get there.
 
 ## What it Does
 
-The app searches 263 CS, ECE, Mathematics and Statistics courses. Students can
+The app searches 263 CS, ECE, Mathematics and Statistics course listings. Students can
 add career interests and completed courses, inspect catalog evidence and selected
 prerequisite checks, and save, compare or export a shortlist.
 
@@ -40,7 +40,7 @@ Academic checks use separate rules. This is an independent student project, not 
 
 ## Evaluation
 
-The original 131-course edition was evaluated on 10 held-out goals:
+The original 131-record catalog was evaluated on 10 held-out goals:
 
 | Method | Precision@5 | Recall@5 | nDCG@5 |
 | --- | ---: | ---: | ---: |

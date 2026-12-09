@@ -46,6 +46,12 @@ for these metrics but are not silently used as negative training examples.
 The TF-IDF vocabulary uses the fixed catalog; the evaluation concerns new goals
 within that catalog, not generalization to unseen university catalogs.
 
+The original benchmark ranks 131 catalog record IDs, including 118 distinct
+exact title/description groups. Its metrics count records, so overlapping
+listings can occupy separate positions. The expanded app groups exact-text
+opportunities for display; its ranking units and any future scores are different.
+This is another reason not to compare original and expanded results directly.
+
 The neural model was trained separately; MiniLM was not fine-tuned. Its selected
 configuration has no dropout or weight decay; other tested configurations used
 them. Saving feedback does not perform online learning. Topic labels and

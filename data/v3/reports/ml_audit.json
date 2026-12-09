@@ -53,6 +53,12 @@
     "24-pair student audit was separate, not fully blinded, and did not change original labels or weights",
     "Expanded skill/ranking pipeline has no actual reviewed-data model or final-test result",
     "No claim of calibrated uncertainty, encoder fine-tuning, clustering, RL or automatic feedback learning",
-    "Videos and Gradescope submission remain pending"
-  ]
+    "Videos and Gradescope submission remain pending",
+    "Original metrics count catalog records, which can include overlapping text descriptions; expanded display deduplication uses different units"
+  ],
+  "original_ranking_units": {
+    "catalog_records": 131,
+    "distinct_exact_title_description_groups": 118,
+    "metrics_unit": "Catalog record IDs, not deduplicated display opportunities"
+  }
 }
