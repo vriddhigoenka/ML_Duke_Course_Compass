@@ -1,3 +1,6 @@
+# Author
+Vriddhi Goenka
+
 # Duke Course Compass
 
 I built Course Compass to make Duke course discovery easier: start with what you
@@ -31,8 +34,7 @@ For offline keyword search, add `--lexical-only` to the server command.
 - The original edition includes a trained **6 → 8 → 4 → 1 neural ranker**.
   New skill classifiers and rankers are implemented but await human-reviewed labels.
 
-Academic checks use separate rules. This is an independent student project,
-not an official degree audit or a source of live enrollment information.
+Academic checks use separate rules. This is an independent student project, not an official degree audit or a source of live enrollment information.
 
 ## Find your way around
 

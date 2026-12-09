@@ -42,3 +42,6 @@ data/v3/*.sqlite3-shm
 docs/Duke_Course_Compass_Self_Assessment.docx
 data/v3/reviews/
 data/v3/benchmark/frozen/
+
+# Generated source-code screenshots for the presentation.
+docs/presentation_assets/code/
