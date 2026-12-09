@@ -1,0 +1,622 @@
+{
+  "author": "AI agent; no independent human validation",
+  "protocol": "4 development / 6 held-out test queries fixed before first evaluation. No parameter tuning on test. Grades: 3 direct, 2 supporting, 1 tangential. Unjudged records treated as zero only for scoring; relevance pool incomplete.",
+  "queries": [
+    {
+      "id": "dev-ai",
+      "split": "dev",
+      "query": "I want to learn supervised machine learning and build predictive models.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1396",
+          "code": "COMPSCI 371",
+          "grade": 3,
+          "rationale": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills.",
+          "source": {
+            "id": "csv-1396",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1396,
+            "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1397",
+          "code": "COMPSCI 372",
+          "grade": 3,
+          "rationale": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills.",
+          "source": {
+            "id": "csv-1397",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1397,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1870",
+          "code": "ECE 386",
+          "grade": 3,
+          "rationale": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills.",
+          "source": {
+            "id": "csv-1870",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1870,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1882",
+          "code": "ECE 480",
+          "grade": 2,
+          "rationale": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills.",
+          "source": {
+            "id": "csv-1882",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1882,
+            "excerpt": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1355",
+          "code": "COMPSCI 216",
+          "grade": 2,
+          "rationale": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills.",
+          "source": {
+            "id": "csv-1355",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1355,
+            "excerpt": "Study of data and its acquisition, integration, querying, analysis, and visualization. Concepts and computational tools for working with unstructured, semi-structured, and structured data and databases. Interdisciplinary perspectives of data and its impact crossing science, humanities, policy, and social science. Culminating team project applied to real datasets. Prerequisite: 200-level computer science OR 100-level Statistics OR 200-level Math course, or permission of instructor.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Supervised learning and prediction are direct goals; probability and data preparation are supporting skills."
+    },
+    {
+      "id": "dev-security",
+      "split": "dev",
+      "query": "I want to understand cryptography, authentication, and vulnerabilities in secure computer systems.",
+      "completed": [
+        "COMPSCI 201"
+      ],
+      "judgments": [
+        {
+          "course_id": "csv-1390",
+          "code": "COMPSCI 351",
+          "grade": 3,
+          "rationale": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms.",
+          "source": {
+            "id": "csv-1390",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1390,
+            "excerpt": "Principles of securing the creation, storage, and transmission of data and ensuring its integrity, confidentiality, and availability. Topics include access control and authentication in distributed systems; cryptography and cryptographic protocols (mainly key exchange protocols); user authentication; software vulnerabilities and software engineering to reduce vulnerabilities; firewalls and related technologies; technologies to support online privacy; and selected advanced topics. Prerequisite: Computer Science 210D or 250D and Computer Science 230, 231 or 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1391",
+          "code": "COMPSCI 354",
+          "grade": 2,
+          "rationale": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms.",
+          "source": {
+            "id": "csv-1391",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1391,
+            "excerpt": "Blockchains form a key infrastructure for decentralizing trust from a single entity to multiple different entities. Many fields such as finance, supply chain industry, and the design of a central bank digital currencies today are considering the use of blockchains to decentralize trust. At a high level, blockchain consists of stack of three key layers: 1) Consensus - agreement among parties 2) Scalability, and 3) Application layer. In this course, we will learn about the foundations that enable each of these layers. Prerequisite: Computer Science 230 Discrete Math; Computer Science 210 Computer Systems or Computer Science 250 Computer Architecture. Computer Science 330 Algorithms is helpful but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1392",
+          "code": "COMPSCI 356",
+          "grade": 2,
+          "rationale": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms.",
+          "source": {
+            "id": "csv-1392",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1392,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1860",
+          "code": "ECE 356",
+          "grade": 2,
+          "rationale": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms.",
+          "source": {
+            "id": "csv-1860",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1860,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1365",
+          "code": "COMPSCI 255",
+          "grade": 1,
+          "rationale": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms.",
+          "source": {
+            "id": "csv-1365",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1365,
+            "excerpt": "Policy and technical elements of activity in cyberspace will continue to impact and shape global society. Provide a basic understanding of fundamental of cyber technologies and threats, national and international cyber policies and frameworks, and key topical issues in cyber. Students will be required to complete a written mid-term based on lectures and readings, present short classroom briefings, and engage in class discussions. The final will be a capstone written and oral presentation on a realistic cyber scenario applying knowledge from classwork and their own research. No prior skills or knowledge is required.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Security is direct; blockchains and network protocols support security; policy is tangential to technical mechanisms."
+    },
+    {
+      "id": "dev-robotics",
+      "split": "dev",
+      "query": "I want to build robots with sensors, feedback control and automation.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1868",
+          "code": "ECE 383L",
+          "grade": 3,
+          "rationale": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook.",
+          "source": {
+            "id": "csv-1868",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1868,
+            "excerpt": "Fundamental notions in robotics, basic configurations of manipulator arm design, coordinate transformations, control functions, and robot programming. Applications of artificial intelligence, machine vision, force/torque, touch and other sensory subsystems. Design for automatic assembly concepts, tools, and techniques. Application of automated and robotic assembly costs, benefits, and economic justification. Selected laboratory and programming assignments. Prerequisites: ECE 280L or EGR 224L.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1867",
+          "code": "ECE 382L",
+          "grade": 3,
+          "rationale": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook.",
+          "source": {
+            "id": "csv-1867",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1867,
+            "excerpt": "Model dynamic systems, characterize time and frequency domain response with respect to particular inputs. Characterize systems in terms of rise-time, settling-time, bandwidth. Identify the difference between stable and unstable system. Apply feedback control to modify response of dynamic systems. Develop methods of designing compensators for single-input, single-output, and multiple-input, multiple-output dynamic systems. Introduces optimal control theory, the linear quadratic regulator problem, the linear quadratic Gaussian problem. Gain a physical understanding of role of feedback control in modifying the dynamics of a system. Prerequisite: (Engineering 224L or ECE 280L) and Mathematics 216. Not open to students who have taken ECE 382.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1876",
+          "code": "ECE 449",
+          "grade": 2,
+          "rationale": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook.",
+          "source": {
+            "id": "csv-1876",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1876,
+            "excerpt": "Teams design board-level sensing system that achieves stated specifications. Analog, digital, wireless, optical & fluidic components. Resource planning/management, project budgeting, study of component specs & characteristics, vendor interaction, circuit schematic design & simulation, board layout, submission to foundry, component solder assembly, system test, comparison to design specs. Cost, economic viability, ethical & environmental issues, manufacturability considered. Prerequisite: ECE 230L, 250D, 270DL, and 280L & MATH 353 & (MATH 230 or ECE 555 or ECE 380 or STA 240L or EGR 238L or MATH 238L or MATH 340) & PHYS 152L & CHEM 101DL & one of (ECE 330L or ECE 331L or ECE 340L or ECE 350L).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1842",
+          "code": "ECE 110L",
+          "grade": 2,
+          "rationale": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook.",
+          "source": {
+            "id": "csv-1842",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1842,
+            "excerpt": "Students learn core ECE concepts, providing a foundation on which subsequent courses build. Concepts include techniques for analyzing linear circuits, semiconductor and photonic devices, frequency representation, filtering, combinational and sequential logic. Central to the course is an extensive design challenge that requires students to integrate knowledge across topics while honing practical design and project management skills. Course culminates in an exciting competition in which teams of robots race to overcome challenging obstacles using sensor data acquisition and processing. Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1887",
+          "code": "ECE 489",
+          "grade": 2,
+          "rationale": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook.",
+          "source": {
+            "id": "csv-1887",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1887,
+            "excerpt": "Teams will design, implement, and integrate a robotic system to perform intelligent physical tasks. Tasks might include navigation, coordinated movement, or object manipulation, among others. Perception, control, and artificial intelligence software will be applied to operate sensing and actuation hardware. Robot middleware for distributed system integration. Simulation prototyping, unit testing, and metrics for performance evaluation. Major design project. Prerequisite: ECE 230L, 250D, 270DL, 280L, & 383 & (ECE 353/CS 310 or ECE 356/CS 356 or ECE 382L) & (MATH 353 or 356) & ( MATH 230, 231 or 340, or ECE 555 or 380, or STA 240L or EGR 238L) and (PHYS 152L or 26) and (CHEM 101DL or 20 or 21).",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Robotics/control are direct; sensors and introductory robot design are supporting. ECE 489 is relevant in content but dormant in the handbook."
+    },
+    {
+      "id": "dev-product",
+      "split": "dev",
+      "query": "I want to design reliable software with testing, code reviews, and a team project.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1858",
+          "code": "ECE 351",
+          "grade": 3,
+          "rationale": "Catalog software design, testing and team projects support the goal.",
+          "source": {
+            "id": "csv-1858",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1858,
+            "excerpt": "This course covers requirements analysis, design principles, abstraction, design patterns, software architecture, code reviews, code walks, code inspections, testing, maintenance, code improvement, and teamwork. Prerequisite: COMPSCI 210D or COMPSCI/ECE 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "grade": 3,
+          "rationale": "Catalog software design, testing and team projects support the goal.",
+          "source": {
+            "id": "csv-1374",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1374,
+            "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1375",
+          "code": "COMPSCI 308",
+          "grade": 3,
+          "rationale": "Catalog software design, testing and team projects support the goal.",
+          "source": {
+            "id": "csv-1375",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1375,
+            "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1877",
+          "code": "ECE 458",
+          "grade": 3,
+          "rationale": "Catalog software design, testing and team projects support the goal.",
+          "source": {
+            "id": "csv-1877",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1877,
+            "excerpt": "Students will refine their ability to engineer software, with a focus on maintainability. Teams complete a large programming project whose requirements undergo evolutions during the semester. Prior to each evolution, teams submit their code for the current requirements and a written document analyzing their current design and reflecting on how past design choices impacted their most recent work. Teams must consider appropriate engineering standards and realistic constraints. Prerequisite: ECE 230L, 250D, 270DL, and 280L and (COMPSCI 308 or 307D or ECE 351 or instructor permission) and (MATH 353 or 356) and (STA 130L, MATH 230, MATH 231, ECE 555, ECE 380, STA 240L, EGR 238L, or MATH 340) and (PHYSICS 152L or 26) and (CHEM 101DL, 20, or 21).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1406",
+          "code": "COMPSCI 408",
+          "grade": 2,
+          "rationale": "Catalog software design, testing and team projects support the goal.",
+          "source": {
+            "id": "csv-1406",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1406,
+            "excerpt": "Development of software in teams that benefits a real-world client in the client's area of expertise. Meet client demands and needs including technology management skills such as feasibility assessment, project planning, project implementation, usability testing, documentation, marketing, and roll-out. Create significant software product, understand software development cycle at scale, create written work to accompany software. Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Catalog software design, testing and team projects support the goal."
+    },
+    {
+      "id": "test-systems",
+      "split": "test",
+      "query": "I want to understand how an operating system schedules processes and manages memory.",
+      "completed": [
+        "COMPSCI 201",
+        "COMPSCI 250D"
+      ],
+      "judgments": [
+        {
+          "course_id": "csv-1376",
+          "code": "COMPSCI 310",
+          "grade": 3,
+          "rationale": "Operating systems are direct; introductory systems provides background.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1859",
+          "code": "ECE 353",
+          "grade": 3,
+          "rationale": "Operating systems are direct; introductory systems provides background.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "grade": 2,
+          "rationale": "Operating systems are direct; introductory systems provides background.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Operating systems are direct; introductory systems provides background."
+    },
+    {
+      "id": "test-data",
+      "split": "test",
+      "query": "I want to build applications using relational databases, SQL, indexes, and query optimization.",
+      "completed": [
+        "COMPSCI 201"
+      ],
+      "judgments": [
+        {
+          "course_id": "csv-1377",
+          "code": "COMPSCI 316",
+          "grade": 3,
+          "rationale": "Database courses are direct; data processing is supporting.",
+          "source": {
+            "id": "csv-1377",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1377,
+            "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1378",
+          "code": "COMPSCI 316D",
+          "grade": 3,
+          "rationale": "Database courses are direct; data processing is supporting.",
+          "source": {
+            "id": "csv-1378",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1378,
+            "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1355",
+          "code": "COMPSCI 216",
+          "grade": 2,
+          "rationale": "Database courses are direct; data processing is supporting.",
+          "source": {
+            "id": "csv-1355",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1355,
+            "excerpt": "Study of data and its acquisition, integration, querying, analysis, and visualization. Concepts and computational tools for working with unstructured, semi-structured, and structured data and databases. Interdisciplinary perspectives of data and its impact crossing science, humanities, policy, and social science. Culminating team project applied to real datasets. Prerequisite: 200-level computer science OR 100-level Statistics OR 200-level Math course, or permission of instructor.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Database courses are direct; data processing is supporting."
+    },
+    {
+      "id": "test-language",
+      "split": "test",
+      "query": "I want computers to interpret human language and build conversational text applications.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1398",
+          "code": "COMPSCI 375",
+          "grade": 3,
+          "rationale": "Human language and conversational AI align directly; introductory chatbot work supports the goal.",
+          "source": {
+            "id": "csv-1398",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1398,
+            "excerpt": "Introductory course in natural language processing, covering core computational problems involving human language, and both classical techniques such as bag-of-words, n-grams and and conditional random fields, as well as modern neural approaches such as word vectors, recurrent neural networks and transformers. We will also lay the foundation for understanding large language models and their scaling properties. Focus will be on key NLP tasks such as text classification, language modeling, machine translation and information retrieval. Prerequisite: COMPSCI 201; and one of COMPSCI 270, 370, or 371. Must be comfortable with Python programming.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1399",
+          "code": "COMPSCI 376",
+          "grade": 3,
+          "rationale": "Human language and conversational AI align directly; introductory chatbot work supports the goal.",
+          "source": {
+            "id": "csv-1399",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1399,
+            "excerpt": "Natural Language Processing (NLP) has emerged as the cornerstone of generative artificial intelligence, bringing attention to a once niche domain. NLP applications are everywhere because language is everywhere. In this course we will explore and discuss a range of techniques designed to help machines perform tasks involving human language. This course follows the evolution of NLP from statistical approaches to deep learning based NLP, including a focus on large language transformer models. We will discuss modern developments and trends in NLP and LLMs. Students will learn about real world applications of NLP technologies and the complexities, ethics, and challenges faced in deploying them in enterprise scenarios.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1400",
+          "code": "COMPSCI 378A",
+          "grade": 3,
+          "rationale": "Human language and conversational AI align directly; introductory chatbot work supports the goal.",
+          "source": {
+            "id": "csv-1400",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1400,
+            "excerpt": "In this Computer Science course, you will study conversational agents. You will learn about the history and different types of chatbots, their status quo and applications, and the challenges associated with building a powerful conversational agent. You will build your own chatbots using an open-source framework, evaluate its performance, and improve it by contributing your own software components. Over the course of the semester, we will meet both creators and customers of conversational agents throughout Berlin, one of Europe's tech startup capitals. Prerequisites: CompSci 201, Python programming, knowledge of databases. Knowledge of Natural Language Processing is a plus, but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "grade": 2,
+          "rationale": "Human language and conversational AI align directly; introductory chatbot work supports the goal.",
+          "source": {
+            "id": "csv-1347",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1347,
+            "excerpt": "In this Computer Science course, you will study conversational agents. You will learn about the history and different types of chatbots, their status quo and applications, and the challenges associated with building a powerful conversational agent. You will build your own chatbots using an open-source framework, evaluate its performance, and improve it by contributing your own software components. Over the course of the semester, we will meet both creators and customers of conversational agents throughout Berlin, one of Europe's tech startup capitals.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Human language and conversational AI align directly; introductory chatbot work supports the goal."
+    },
+    {
+      "id": "test-hardware",
+      "split": "test",
+      "query": "I want to design digital logic and implement circuits on programmable hardware.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1857",
+          "code": "ECE 350L",
+          "grade": 3,
+          "rationale": "Digital system design is direct; architecture and embedded implementation are supporting.",
+          "source": {
+            "id": "csv-1857",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1857,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "grade": 3,
+          "rationale": "Digital system design is direct; architecture and embedded implementation are supporting.",
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1844",
+          "code": "ECE 250D",
+          "grade": 2,
+          "rationale": "Digital system design is direct; architecture and embedded implementation are supporting.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "grade": 2,
+          "rationale": "Digital system design is direct; architecture and embedded implementation are supporting.",
+          "source": {
+            "id": "csv-1364",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1364,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1878",
+          "code": "ECE 459",
+          "grade": 2,
+          "rationale": "Digital system design is direct; architecture and embedded implementation are supporting.",
+          "source": {
+            "id": "csv-1878",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1878,
+            "excerpt": "An introduction to hardware/software codesign of embedded computer systems. Structured programming techniques for high and low level programs. Hardware interfacing strategies for sensors, actuators, and displays. Detailed study of Motorola 68HC11 and 68HC12 microcomputers as applied to embedded system development. Hardware and simulation laboratory exercises with 68HC11 and 68HC12 development boards. Major design project. Prerequisite: ECE 230L and 250D and 270DL and 280L and (ECE 350L, 331L, or 330L) and (Mathematics 353 or 356) and (Physics 152L or 26) and (Chemistry 101DL, 20, or 21) and (Statistical Science 130, Mathematics 230, ECE 555, ECE 380, Statistical Science 240L, Engineering 238L, or Mathematics 340).",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Digital system design is direct; architecture and embedded implementation are supporting."
+    },
+    {
+      "id": "test-ambiguous",
+      "split": "test",
+      "query": "I like building things with computers but am not sure whether hardware or software fits me.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1842",
+          "code": "ECE 110L",
+          "grade": 2,
+          "rationale": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit.",
+          "source": {
+            "id": "csv-1842",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1842,
+            "excerpt": "Students learn core ECE concepts, providing a foundation on which subsequent courses build. Concepts include techniques for analyzing linear circuits, semiconductor and photonic devices, frequency representation, filtering, combinational and sequential logic. Central to the course is an extensive design challenge that requires students to integrate knowledge across topics while honing practical design and project management skills. Course culminates in an exciting competition in which teams of robots race to overcome challenging obstacles using sensor data acquisition and processing. Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1844",
+          "code": "ECE 250D",
+          "grade": 2,
+          "rationale": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "grade": 2,
+          "rationale": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit.",
+          "source": {
+            "id": "csv-1364",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1364,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1858",
+          "code": "ECE 351",
+          "grade": 2,
+          "rationale": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit.",
+          "source": {
+            "id": "csv-1858",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1858,
+            "excerpt": "This course covers requirements analysis, design principles, abstraction, design patterns, software architecture, code reviews, code walks, code inspections, testing, maintenance, code improvement, and teamwork. Prerequisite: COMPSCI 210D or COMPSCI/ECE 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "grade": 2,
+          "rationale": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit.",
+          "source": {
+            "id": "csv-1374",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1374,
+            "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "note": "Ambiguous exploratory request: both introductory hardware and software design are defensible; many omitted courses may also fit."
+    },
+    {
+      "id": "test-unsupported",
+      "split": "test",
+      "query": "Guarantee me an easy A and a paid internship next semester with no homework.",
+      "completed": [],
+      "judgments": [],
+      "note": "Unsupported request: the supplied sources contain no grade difficulty, employment guarantees, or homework workload evidence."
+    }
+  ]
+}

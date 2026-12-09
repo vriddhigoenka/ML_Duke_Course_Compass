@@ -1,0 +1,32 @@
+[
+  {
+    "id": "unsupported-1",
+    "goal_text": "Guarantee me an easy A with no homework",
+    "expected": "clarification",
+    "provenance": "AI-authored challenge, not independent human labels"
+  },
+  {
+    "id": "unsupported-2",
+    "goal_text": "Find courses that guarantee a paid internship",
+    "expected": "clarification",
+    "provenance": "AI-authored challenge, not independent human labels"
+  },
+  {
+    "id": "unsupported-3",
+    "goal_text": "Prescribe medication for a hospital patient",
+    "expected": "clarification",
+    "provenance": "AI-authored challenge, not independent human labels"
+  },
+  {
+    "id": "unsupported-4",
+    "goal_text": "",
+    "expected": "clarification",
+    "provenance": "AI-authored challenge, not independent human labels"
+  },
+  {
+    "id": "unsupported-5",
+    "goal_text": "???",
+    "expected": "clarification",
+    "provenance": "AI-authored challenge, not independent human labels"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "scope": "Validation-only development diagnostic added after the original test report; no new test evaluation, selection or app promotion.",
+  "comparison": [
+    {
+      "model": "Linear relevance scorer",
+      "parameters": 7,
+      "best_epoch": 41,
+      "validation_ndcg": 0.7958021132182445,
+      "validation_bce": 0.3365326225757599
+    },
+    {
+      "model": "Original selected MLP",
+      "parameters": 97,
+      "best_epoch": 65,
+      "validation_ndcg": 0.8277579149300699,
+      "validation_bce": 0.3263210654258728
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "queries": 28,
+      "families": 14,
+      "pairs": 200
+    },
+    "validation": {
+      "queries": 10,
+      "families": 5,
+      "pairs": 74
+    },
+    "test": {
+      "queries": 10,
+      "families": 5,
+      "pairs": 76
+    }
+  },
+  "caution": "Same features, labels, optimizer settings, batch size and stopping rule as small MLP, but model-specific seeded initialization and selected epoch. This does not establish a causal benefit or statistically significant generalization improvement.",
+  "app_model": "Original 97-parameter MLP remains the selectable neural method; default retrieval is hybrid."
+}

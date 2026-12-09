@@ -1,0 +1,243 @@
+{
+  "version": "catalog-skill-vocabulary-1",
+  "provenance": "AI-curated vocabulary. Pattern matches are catalog-topic hints, not learned classifications. All annotation judgments start unknown.",
+  "skills": [
+    {
+      "id": "algorithms",
+      "label": "Algorithms",
+      "patterns": [
+        "algorithm",
+        "complexity",
+        "data structure"
+      ]
+    },
+    {
+      "id": "software",
+      "label": "Software engineering",
+      "patterns": [
+        "software design",
+        "software engineering",
+        "software development",
+        "testing",
+        "software system",
+        "programming project"
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "Databases and data integration",
+      "patterns": [
+        "database",
+        "sql",
+        "data integration",
+        "data management"
+      ]
+    },
+    {
+      "id": "networks",
+      "label": "Computer networks",
+      "patterns": [
+        "computer network",
+        "networking",
+        "internet",
+        "network protocol"
+      ]
+    },
+    {
+      "id": "operating-systems",
+      "label": "Operating systems",
+      "patterns": [
+        "operating system",
+        "concurrent",
+        "concurrency",
+        "memory management"
+      ]
+    },
+    {
+      "id": "architecture",
+      "label": "Computer architecture",
+      "patterns": [
+        "computer architecture",
+        "processor",
+        "cache",
+        "digital logic"
+      ]
+    },
+    {
+      "id": "probability",
+      "label": "Probability and uncertainty",
+      "patterns": [
+        "probability",
+        "stochastic",
+        "random variable"
+      ]
+    },
+    {
+      "id": "statistics",
+      "label": "Statistical modeling",
+      "patterns": [
+        "regression",
+        "statistical",
+        "inference",
+        "bayesian"
+      ]
+    },
+    {
+      "id": "linear-algebra",
+      "label": "Linear algebra",
+      "patterns": [
+        "linear algebra",
+        "matrices",
+        "eigenvalue",
+        "vector space"
+      ]
+    },
+    {
+      "id": "calculus",
+      "label": "Calculus and analysis",
+      "patterns": [
+        "calculus",
+        "differential equation",
+        "real analysis",
+        "continuous function"
+      ]
+    },
+    {
+      "id": "optimization",
+      "label": "Optimization",
+      "patterns": [
+        "optimization",
+        "optimal",
+        "convex",
+        "linear programming"
+      ]
+    },
+    {
+      "id": "numerical",
+      "label": "Numerical methods",
+      "patterns": [
+        "numerical",
+        "simulation",
+        "computational method"
+      ]
+    },
+    {
+      "id": "ml",
+      "label": "Machine learning",
+      "patterns": [
+        "machine learning",
+        "classification",
+        "data mining",
+        "statistical learning"
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "label": "Deep learning",
+      "patterns": [
+        "deep learning",
+        "neural network",
+        "transformer"
+      ]
+    },
+    {
+      "id": "signals",
+      "label": "Signal processing",
+      "patterns": [
+        "signal processing",
+        "fourier",
+        "digital signal",
+        "image processing"
+      ]
+    },
+    {
+      "id": "controls",
+      "label": "Control and feedback",
+      "patterns": [
+        "feedback",
+        "control system",
+        "controller"
+      ]
+    },
+    {
+      "id": "circuits",
+      "label": "Circuits and electronics",
+      "patterns": [
+        "circuit",
+        "electronics",
+        "electronic device",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics and embedded systems",
+      "patterns": [
+        "robot",
+        "embedded",
+        "microcontroller"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security and privacy",
+      "patterns": [
+        "security",
+        "privacy",
+        "cryptograph"
+      ]
+    },
+    {
+      "id": "user-research",
+      "label": "User research and design",
+      "patterns": [
+        "human-centered",
+        "human-computer",
+        "user research",
+        "user interface",
+        "client",
+        "users"
+      ]
+    },
+    {
+      "id": "experimentation",
+      "label": "Experiments and evaluation",
+      "patterns": [
+        "experimental design",
+        "experiment",
+        "cross validation",
+        "model checking"
+      ]
+    },
+    {
+      "id": "visualization",
+      "label": "Visualization",
+      "patterns": [
+        "visualization",
+        "graphics",
+        "visual computing"
+      ]
+    },
+    {
+      "id": "proofs",
+      "label": "Proofs and mathematical reasoning",
+      "patterns": [
+        "proof",
+        "theorem",
+        "abstract algebra",
+        "mathematical reasoning"
+      ]
+    },
+    {
+      "id": "communications",
+      "label": "Communications",
+      "patterns": [
+        "wireless",
+        "communication",
+        "modulation",
+        "photon",
+        "optics"
+      ]
+    }
+  ]
+}

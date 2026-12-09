@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "status": "Proposed product configuration, not a trained model or validated employer requirement list",
+  "goal_types": [
+    {
+      "id": "explore-a-career",
+      "label": "Explore a career"
+    },
+    {
+      "id": "build-a-project",
+      "label": "Build a project"
+    },
+    {
+      "id": "prepare-for-research",
+      "label": "Prepare for research"
+    },
+    {
+      "id": "strengthen-foundations",
+      "label": "Strengthen foundations"
+    }
+  ],
+  "career_categories": [
+    {
+      "id": "software-engineering",
+      "label": "Software Engineering",
+      "roles": [
+        {
+          "id": "backend-engineer",
+          "label": "Backend engineer",
+          "emphasis": []
+        },
+        {
+          "id": "full-stack-engineer",
+          "label": "Full-stack engineer",
+          "emphasis": []
+        },
+        {
+          "id": "mobile-engineer",
+          "label": "Mobile engineer",
+          "emphasis": []
+        },
+        {
+          "id": "software-engineer",
+          "label": "Software engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Data structures",
+        "Algorithms",
+        "Databases",
+        "Software engineering"
+      ]
+    },
+    {
+      "id": "ai-machine-learning",
+      "label": "AI & Machine Learning",
+      "roles": [
+        {
+          "id": "ml-engineer",
+          "label": "ML engineer",
+          "emphasis": []
+        },
+        {
+          "id": "ai-engineer",
+          "label": "AI engineer",
+          "emphasis": []
+        },
+        {
+          "id": "applied-scientist",
+          "label": "Applied scientist",
+          "emphasis": []
+        },
+        {
+          "id": "nlp-engineer",
+          "label": "NLP engineer",
+          "emphasis": []
+        },
+        {
+          "id": "computer-vision-engineer",
+          "label": "Computer vision engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Linear algebra",
+        "Probability",
+        "Machine learning",
+        "Deep learning",
+        "Optimization"
+      ]
+    },
+    {
+      "id": "data-science-analytics",
+      "label": "Data Science & Analytics",
+      "roles": [
+        {
+          "id": "data-scientist",
+          "label": "Data scientist",
+          "emphasis": []
+        },
+        {
+          "id": "data-analyst",
+          "label": "Data analyst",
+          "emphasis": []
+        },
+        {
+          "id": "decision-scientist",
+          "label": "Decision scientist",
+          "emphasis": []
+        },
+        {
+          "id": "product-analyst",
+          "label": "Product analyst",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Statistics",
+        "Regression",
+        "Experimental design",
+        "Databases",
+        "Visualization"
+      ]
+    },
+    {
+      "id": "quantitative-finance-trading",
+      "label": "Quantitative Finance & Trading",
+      "roles": [
+        {
+          "id": "quant-trader",
+          "label": "Quant trader",
+          "emphasis": [
+            "Probability",
+            "Decision-making under uncertainty",
+            "Statistics",
+            "Market structure"
+          ]
+        },
+        {
+          "id": "quant-researcher",
+          "label": "Quant researcher",
+          "emphasis": [
+            "Statistical modeling",
+            "Machine learning",
+            "Optimization",
+            "Time series",
+            "Research methods"
+          ]
+        },
+        {
+          "id": "quant-developer",
+          "label": "Quant developer",
+          "emphasis": [
+            "Algorithms",
+            "Systems programming",
+            "Performance",
+            "Computer architecture",
+            "Networks"
+          ]
+        },
+        {
+          "id": "quantitative-business-analyst",
+          "label": "Quantitative business analyst",
+          "emphasis": [
+            "Data analysis",
+            "Python",
+            "SQL",
+            "Statistics",
+            "Business problem-solving"
+          ]
+        }
+      ],
+      "topic_hints": [
+        "Probability",
+        "Statistics",
+        "Optimization",
+        "Time series",
+        "Algorithms",
+        "Numerical methods"
+      ]
+    },
+    {
+      "id": "forward-deployed-customer-engineering",
+      "label": "Forward Deployed & Customer Engineering",
+      "roles": [
+        {
+          "id": "fde-fdse",
+          "label": "FDE/FDSE",
+          "emphasis": []
+        },
+        {
+          "id": "solutions-engineer",
+          "label": "Solutions engineer",
+          "emphasis": []
+        },
+        {
+          "id": "implementation-engineer",
+          "label": "Implementation engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Software engineering",
+        "Databases",
+        "Distributed systems",
+        "Applied machine learning",
+        "Human-centered design"
+      ]
+    },
+    {
+      "id": "systems-infrastructure",
+      "label": "Systems & Infrastructure",
+      "roles": [
+        {
+          "id": "systems-engineer",
+          "label": "Systems engineer",
+          "emphasis": []
+        },
+        {
+          "id": "cloud-engineer",
+          "label": "Cloud engineer",
+          "emphasis": []
+        },
+        {
+          "id": "database-engineer",
+          "label": "Database engineer",
+          "emphasis": []
+        },
+        {
+          "id": "performance-engineer",
+          "label": "Performance engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Operating systems",
+        "Networks",
+        "Computer architecture",
+        "Distributed systems",
+        "Databases"
+      ]
+    },
+    {
+      "id": "cybersecurity-privacy",
+      "label": "Cybersecurity & Privacy",
+      "roles": [
+        {
+          "id": "security-engineer",
+          "label": "Security engineer",
+          "emphasis": []
+        },
+        {
+          "id": "security-researcher",
+          "label": "Security researcher",
+          "emphasis": []
+        },
+        {
+          "id": "cryptography-engineer",
+          "label": "Cryptography engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Networks",
+        "Operating systems",
+        "Cryptography",
+        "Security",
+        "Privacy"
+      ]
+    },
+    {
+      "id": "hardware-semiconductors",
+      "label": "Hardware & Semiconductors",
+      "roles": [
+        {
+          "id": "digital-design-engineer",
+          "label": "Digital design engineer",
+          "emphasis": []
+        },
+        {
+          "id": "fpga-engineer",
+          "label": "FPGA engineer",
+          "emphasis": []
+        },
+        {
+          "id": "chip-design-engineer",
+          "label": "Chip design engineer",
+          "emphasis": []
+        },
+        {
+          "id": "verification-engineer",
+          "label": "Verification engineer",
+          "emphasis": []
+        },
+        {
+          "id": "computer-architecture-engineer",
+          "label": "Computer architecture engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Digital logic",
+        "Computer architecture",
+        "Electronics",
+        "VLSI",
+        "Semiconductor devices"
+      ]
+    },
+    {
+      "id": "embedded-systems-robotics",
+      "label": "Embedded Systems & Robotics",
+      "roles": [
+        {
+          "id": "firmware-engineer",
+          "label": "Firmware engineer",
+          "emphasis": []
+        },
+        {
+          "id": "embedded-engineer",
+          "label": "Embedded engineer",
+          "emphasis": []
+        },
+        {
+          "id": "robotics-engineer",
+          "label": "Robotics engineer",
+          "emphasis": []
+        },
+        {
+          "id": "controls-engineer",
+          "label": "Controls engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Embedded programming",
+        "Circuits",
+        "Controls",
+        "Signals",
+        "Robotics"
+      ]
+    },
+    {
+      "id": "signals-communications-photonics",
+      "label": "Signals, Communications & Photonics",
+      "roles": [
+        {
+          "id": "dsp-engineer",
+          "label": "DSP engineer",
+          "emphasis": []
+        },
+        {
+          "id": "wireless-engineer",
+          "label": "Wireless engineer",
+          "emphasis": []
+        },
+        {
+          "id": "rf-engineer",
+          "label": "RF engineer",
+          "emphasis": []
+        },
+        {
+          "id": "optical-engineer",
+          "label": "Optical engineer",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Signal processing",
+        "Electromagnetics",
+        "Communications",
+        "Optics"
+      ]
+    },
+    {
+      "id": "applied-mathematics-optimization",
+      "label": "Applied Mathematics & Optimization",
+      "roles": [
+        {
+          "id": "operations-research-analyst",
+          "label": "Operations research analyst",
+          "emphasis": []
+        },
+        {
+          "id": "optimization-engineer",
+          "label": "Optimization engineer",
+          "emphasis": []
+        },
+        {
+          "id": "computational-scientist",
+          "label": "Computational scientist",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Optimization",
+        "Numerical analysis",
+        "Stochastic processes",
+        "Simulation"
+      ]
+    },
+    {
+      "id": "technical-product-entrepreneurship",
+      "label": "Technical Product & Entrepreneurship",
+      "roles": [
+        {
+          "id": "technical-product-manager",
+          "label": "Technical product manager",
+          "emphasis": []
+        },
+        {
+          "id": "product-engineer",
+          "label": "Product engineer",
+          "emphasis": []
+        },
+        {
+          "id": "startup-founder",
+          "label": "Startup founder",
+          "emphasis": []
+        }
+      ],
+      "topic_hints": [
+        "Software engineering",
+        "User research",
+        "Experimentation",
+        "Design",
+        "Entrepreneurship"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "id": "financial-services-trading-fintech",
+      "label": "Financial services, trading & fintech"
+    },
+    {
+      "id": "enterprise-software-cloud",
+      "label": "Enterprise software & cloud"
+    },
+    {
+      "id": "ai-products-research",
+      "label": "AI products & research"
+    },
+    {
+      "id": "healthcare-biotech-medical-devices",
+      "label": "Healthcare, biotech & medical devices"
+    },
+    {
+      "id": "semiconductors-computing-hardware",
+      "label": "Semiconductors & computing hardware"
+    },
+    {
+      "id": "robotics-manufacturing-industrial-automation",
+      "label": "Robotics, manufacturing & industrial automation"
+    },
+    {
+      "id": "automotive-transportation-logistics",
+      "label": "Automotive, transportation & logistics"
+    },
+    {
+      "id": "aerospace-defense",
+      "label": "Aerospace & defense"
+    },
+    {
+      "id": "energy-utilities-climate-technology",
+      "label": "Energy, utilities & climate technology"
+    },
+    {
+      "id": "telecommunications-networking",
+      "label": "Telecommunications & networking"
+    },
+    {
+      "id": "consumer-technology-media-gaming",
+      "label": "Consumer technology, media & gaming"
+    },
+    {
+      "id": "government-public-interest-education",
+      "label": "Government, public interest & education"
+    }
+  ],
+  "policy": {
+    "role_optional": true,
+    "industry_optional": true,
+    "free_text_primary": true,
+    "hard_filter_on_career": false,
+    "hard_filter_on_industry": false,
+    "allow_cross_department": true,
+    "missing_industry_evidence": "Neutral; do not suppress transferable courses",
+    "role_scope": "Titles and quantitative business analyst scope vary by firm. User-provided categories are guidance, not hiring requirements."
+  }
+}

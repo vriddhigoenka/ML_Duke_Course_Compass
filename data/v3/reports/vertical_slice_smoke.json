@@ -1,0 +1,238 @@
+{
+  "scope": "Actual deterministic product smoke traces; not held-out ranking evaluation",
+  "traces": [
+    {
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "forward-deployed-customer-engineering",
+        "role_id": "fde-fdse",
+        "industry_id": "healthcare-biotech-medical-devices",
+        "goal_text": "I want to build AI tools that help hospital staff make operational decisions."
+      },
+      "status": "ok",
+      "method": "hybrid",
+      "groups": {
+        "core": [
+          {
+            "code": "COMPSCI 178A",
+            "title": "Applied Conversational AI: Build Your Own Chatbot",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 174CN",
+            "title": "Digital Artifacts with Generative AI: Creating, Understanding, and Analyzing",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 378A",
+            "title": "Applied Conversational AI: Build Your Own Chatbot",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 171CN",
+            "title": "Learning how to Learn with AI",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 198CNL",
+            "title": "Introduction to Global Health Data Science",
+            "preparation": "unknown"
+          }
+        ],
+        "supporting": [
+          {
+            "code": "COMPSCI 376",
+            "title": "Computational Approaches to Human Language",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 173CNL",
+            "title": "Cinema Perspectives on Artificial Intelligence",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 308",
+            "title": "Advanced Software Design and Implementation",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 198L",
+            "title": "Introduction to Global Health Data Science",
+            "preparation": "unknown"
+          },
+          {
+            "code": "ECE 383L",
+            "title": "Introduction to Robotics and Automation",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 307D",
+            "title": "Software Design and Implementation",
+            "preparation": "unknown"
+          },
+          {
+            "code": "ECE 487",
+            "title": "System Design for Machine Learning and Signal Processing",
+            "preparation": "unknown"
+          }
+        ],
+        "unlock": []
+      }
+    },
+    {
+      "profile": {
+        "goal_type": "explore-a-career",
+        "career_category_id": "quantitative-finance-trading",
+        "role_id": "quant-developer",
+        "industry_id": "financial-services-trading-fintech",
+        "goal_text": "I want to build fast systems that process market data."
+      },
+      "status": "ok",
+      "method": "hybrid",
+      "groups": {
+        "core": [
+          {
+            "code": "COMPSCI 316D",
+            "title": "Introduction to Database Systems",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 210D",
+            "title": "Introduction to Computer Systems",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 116",
+            "title": "Foundations of Data Science",
+            "preparation": "unknown"
+          }
+        ],
+        "supporting": [
+          {
+            "code": "STA 313L",
+            "title": "Advanced Data Visualization",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 378A",
+            "title": "Applied Conversational AI: Build Your Own Chatbot",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 178A",
+            "title": "Applied Conversational AI: Build Your Own Chatbot",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 216",
+            "title": "Everything Data",
+            "preparation": "unknown"
+          },
+          {
+            "code": "COMPSCI 102L",
+            "title": "Interdisciplinary Introduction to Computer Science",
+            "preparation": "unknown"
+          }
+        ],
+        "unlock": [
+          {
+            "code": "COMPSCI 330",
+            "title": "Introduction to the Design and Analysis of Algorithms",
+            "preparation": "missing"
+          },
+          {
+            "code": "COMPSCI 316",
+            "title": "Introduction to Database Systems",
+            "preparation": "missing"
+          },
+          {
+            "code": "COMPSCI 310",
+            "title": "Introduction to Operating Systems",
+            "preparation": "missing"
+          },
+          {
+            "code": "COMPSCI 250D",
+            "title": "Computer Architecture",
+            "preparation": "missing"
+          }
+        ]
+      }
+    },
+    {
+      "profile": {
+        "goal_type": "strengthen-foundations",
+        "goal_text": "I want to understand probability, Bayesian inference and statistical models."
+      },
+      "status": "ok",
+      "method": "hybrid",
+      "groups": {
+        "core": [
+          {
+            "code": "STA 360L",
+            "title": "Bayesian Inference and Modern Statistical Methods",
+            "preparation": "unknown"
+          },
+          {
+            "code": "MATH 228L",
+            "title": "Probability for Statistical Inference, Modeling, and Data Analysis",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 102L",
+            "title": "Introductory Biostatistics",
+            "preparation": "unknown"
+          }
+        ],
+        "supporting": [
+          {
+            "code": "STA 102LA",
+            "title": "Introduction to Biostatistics",
+            "preparation": "unknown"
+          },
+          {
+            "code": "MATH 230",
+            "title": "Probability",
+            "preparation": "unknown"
+          },
+          {
+            "code": "MATH 161FS",
+            "title": "Modern Statistical Modeling",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 101LA",
+            "title": "Data Analysis and Statistical Inference",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 110FS",
+            "title": "Focus Program - Introductory Special Topics in Statistics",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 101L",
+            "title": "Data Analysis and Statistical Inference",
+            "preparation": "unknown"
+          },
+          {
+            "code": "STA 340",
+            "title": "Introduction to Statistical Decision Analysis",
+            "preparation": "unknown"
+          }
+        ],
+        "unlock": [
+          {
+            "code": "ECE 480",
+            "title": "Applied Probability for Statistical Learning",
+            "preparation": "missing"
+          },
+          {
+            "code": "STA 402L",
+            "title": "Bayesian Statistical Modeling and Data Analysis",
+            "preparation": "missing"
+          }
+        ]
+      }
+    }
+  ]
+}

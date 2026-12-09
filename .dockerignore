@@ -1,0 +1,25 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.env
+models/hf-cache
+models/all-MiniLM-L6-v2
+models/embeddings-*.npz
+data/raw
+data/processed/*.png
+data/processed/*.txt
+data/processed/*_check.json
+docs/references
+videos
+node_modules
+output
+tmp
+data/v3/runtime.sqlite3*
+data/v3/reviews
+data/v3/benchmark/frozen
+# Required by the v2 startup preservation audit.
+!data/processed/*.png
+!data/processed/*.txt
+!data/processed/*_check.json
+data/evaluation/.matplotlib

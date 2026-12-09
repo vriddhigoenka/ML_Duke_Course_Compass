@@ -1,0 +1,421 @@
+{
+  "source_sha256": "9bd6b0395fd95e5fa4ee690dfd3d09719f74a0137d018163852087b6609b80a0",
+  "reviewer": "Vriddhi Goenka",
+  "timestamp": "2026-12-05T01:51:46.170Z",
+  "summary": {
+    "graded": 24,
+    "agreements": 21,
+    "uncertain_or_unreviewed": 0
+  },
+  "scope": "Actual student/non-expert audit of selected train/validation pairs only. Frozen labels and experiment outputs unchanged.",
+  "items": [
+    {
+      "id": "v2-databases-1|csv-1377",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1377",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers database design, concurrency control, and recovery, the core of schema design and reliable concurrent transactions.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1377",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1377,
+        "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-databases-1|csv-1355",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1355",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides foundations in structured data, databases, and querying, but does not explicitly cover transaction reliability or concurrency control.",
+      "reviewed_grade_numeric": 2,
+      "agreement": true,
+      "source": {
+        "id": "csv-1355",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1355,
+        "excerpt": "Study of data and its acquisition, integration, querying, analysis, and visualization. Concepts and computational tools for working with unstructured, semi-structured, and structured data and databases. Interdisciplinary perspectives of data and its impact crossing science, humanities, policy, and social science. Culminating team project applied to real datasets. Prerequisite: 200-level computer science OR 100-level Statistics OR 200-level Math course, or permission of instructor.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-databases-1|csv-1846",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1846",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Fields and Waves is a physics class. Physical fields and wave propagation do not address database design or transactions.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1846",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1846,
+        "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-language-1|csv-1398",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1398",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Directly teaches computational methods for processing language, including word representations, transformers, and language modeling.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1398",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1398,
+        "excerpt": "Introductory course in natural language processing, covering core computational problems involving human language, and both classical techniques such as bag-of-words, n-grams and and conditional random fields, as well as modern neural approaches such as word vectors, recurrent neural networks and transformers. We will also lay the foundation for understanding large language models and their scaling properties. Focus will be on key NLP tasks such as text classification, language modeling, machine translation and information retrieval. Prerequisite: COMPSCI 201; and one of COMPSCI 270, 370, or 371. Must be comfortable with Python programming.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-language-1|csv-1347",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1347",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "This is a software course, but building an AI Chatbot doesn't have much to do with linguistic structures. Building conversational agents applies language processing, but the description does not establish substantial coverage of linguistic structure or sentence meaning.",
+      "reviewed_grade_numeric": 2,
+      "agreement": true,
+      "source": {
+        "id": "csv-1347",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1347,
+        "excerpt": "In this Computer Science course, you will study conversational agents. You will learn about the history and different types of chatbots, their status quo and applications, and the challenges associated with building a powerful conversational agent. You will build your own chatbots using an open-source framework, evaluate its performance, and improve it by contributing your own software components. Over the course of the semester, we will meet both creators and customers of conversational agents throughout Berlin, one of Europe's tech startup capitals.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-language-1|csv-1875",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1875",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Energy conversion and circuit design do not address language processing.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1875",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1875,
+        "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1867",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1867",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers stability, feedback control, and modifying dynamic system responses.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1867",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1867,
+        "excerpt": "Model dynamic systems, characterize time and frequency domain response with respect to particular inputs. Characterize systems in terms of rise-time, settling-time, bandwidth. Identify the difference between stable and unstable system. Apply feedback control to modify response of dynamic systems. Develop methods of designing compensators for single-input, single-output, and multiple-input, multiple-output dynamic systems. Introduces optimal control theory, the linear quadratic regulator problem, the linear quadratic Gaussian problem. Gain a physical understanding of role of feedback control in modifying the dynamics of a system. Prerequisite: (Engineering 224L or ECE 280L) and Mathematics 216. Not open to students who have taken ECE 382.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1847",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1847",
+      "original_grade": 2,
+      "reviewed_grade": "1",
+      "comment": "This course can theoretically help with understanding the goal better, but it's directly going to give skills on answering the question the student needs to answer.",
+      "reviewed_grade_numeric": 1,
+      "agreement": false,
+      "source": {
+        "id": "csv-1847",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1847,
+        "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1365",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1365",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Cyber policy is cyber security and policy related. This doesn't relate to physical systems.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1365",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1365,
+        "excerpt": "Policy and technical elements of activity in cyberspace will continue to impact and shape global society. Provide a basic understanding of fundamental of cyber technologies and threats, national and international cyber policies and frameworks, and key topical issues in cyber. Students will be required to complete a written mid-term based on lectures and readings, present short classroom briefings, and engage in class discussions. The final will be a capstone written and oral presentation on a realistic cyber scenario applying knowledge from classwork and their own research. No prior skills or knowledge is required.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-optics-1|csv-1855",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1855",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches light propagation, optics, and photonic systems.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1855",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1855,
+        "excerpt": "Ray optics, wave optics, beam optics, resonators, atom-photons, interaction, interference, diffraction, polarization, lasers, light detection, electromagnetic optics. Laboratory experiments apply concepts in basic optics. Prerequisite: Electrical and Computer Engineering 270L or equivalent.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-optics-1|csv-1846",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1846",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides foundations in waves and electromagnetics for subsequent optics study.",
+      "reviewed_grade_numeric": 2,
+      "agreement": true,
+      "source": {
+        "id": "csv-1846",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1846,
+        "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-optics-1|csv-1377",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1377",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Database design does not address optical or photonic systems.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1377",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1377,
+        "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1866",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1866",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers sampled signals, frequency-domain transforms, and digital filters.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1866",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1866,
+        "excerpt": "An introduction to theory and applications of digital signal processing. Concepts, analytical tools and design techniques to process signals in digital form. Signal sampling and reconstruction, discrete-time transforms including the z-transform, discrete-time Fourier transform, and discrete Fourier transform. Discrete systems including the analysis and design of FIR and IIR filters. Introduction to applications of digital signal processing such as image processing, and optimal detection of signals in noise. Discrete system simulations using MATLAB. Prerequisite: Electrical and Computer Engineering 280L.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1847",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1847",
+      "original_grade": 2,
+      "reviewed_grade": "3",
+      "comment": "Directly covers filtering, sampling, and time/frequency-domain analysis.",
+      "reviewed_grade_numeric": 3,
+      "agreement": false,
+      "source": {
+        "id": "csv-1847",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1847,
+        "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1365",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1365",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Cyber policy does not address signal filtering or frequency analysis.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1365",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1365,
+        "excerpt": "Policy and technical elements of activity in cyberspace will continue to impact and shape global society. Provide a basic understanding of fundamental of cyber technologies and threats, national and international cyber policies and frameworks, and key topical issues in cyber. Students will be required to complete a written mid-term based on lectures and readings, present short classroom briefings, and engage in class discussions. The final will be a capstone written and oral presentation on a realistic cyber scenario applying knowledge from classwork and their own research. No prior skills or knowledge is required.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-networks-1|csv-1392",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1392",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches routing, TCP/IP, BGP, and Internet protocol architecture.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1392",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1392,
+        "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-networks-1|csv-1376",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1376",
+      "original_grade": 2,
+      "reviewed_grade": "1",
+      "comment": "Processes and interprocess communication provide adjacent systems knowledge, but the description does not cover Internet routing or transport protocols.",
+      "reviewed_grade_numeric": 1,
+      "agreement": false,
+      "source": {
+        "id": "csv-1376",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1376,
+        "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-networks-1|csv-1851",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1851",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Thermodynamics does not address Internet protocols.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1851",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1851,
+        "excerpt": "Thermal properties of matter treated using the basic concepts of entropy, temperature, chemical potential, partition function, and free energy. Topics include the laws of thermodynamics, ideal gases, thermal radiation and electrical noise, heat engines, Fermi-Dirac and Bose-Einstein distributions, semiconductor statistics, kinetic theory, and phase transformations. Prerequisite: Physics 264L.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1396",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1396",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Supervised learning directly addresses learning predictive models from labeled examples.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1396",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1396,
+        "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1409",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1409",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides applied modeling and tuning experience, but its variable competition content does not guarantee instruction in supervised learning and generalization.",
+      "reviewed_grade_numeric": 2,
+      "agreement": true,
+      "source": {
+        "id": "csv-1409",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1409,
+        "excerpt": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1875",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1875",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Energy conversion and circuit design do not address training predictive models.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1875",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1875,
+        "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-user-research-1|csv-1356",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1356",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches user research and analysis of user attitudes and behavior.",
+      "reviewed_grade_numeric": 3,
+      "agreement": true,
+      "source": {
+        "id": "csv-1356",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1356,
+        "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-user-research-1|csv-1406",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1406",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Client needs and usability testing support evidence-based product design, within a broader software delivery course.",
+      "reviewed_grade_numeric": 2,
+      "agreement": true,
+      "source": {
+        "id": "csv-1406",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1406,
+        "excerpt": "Development of software in teams that benefits a real-world client in the client's area of expertise. Meet client demands and needs including technology management skills such as feasibility assessment, project planning, project implementation, usability testing, documentation, marketing, and roll-out. Create significant software product, understand software development cycle at scale, create written work to accompany software. Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+        "cohort": "Not specified in CSV"
+      }
+    },
+    {
+      "id": "v2-user-research-1|csv-1851",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1851",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Thermal physics does not address user research or interface evaluation.",
+      "reviewed_grade_numeric": 0,
+      "agreement": true,
+      "source": {
+        "id": "csv-1851",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1851,
+        "excerpt": "Thermal properties of matter treated using the basic concepts of entropy, temperature, chemical potential, partition function, and free energy. Topics include the laws of thermodynamics, ideal gases, thermal radiation and electrical noise, heat engines, Fermi-Dirac and Bose-Einstein distributions, semiconductor statistics, kinetic theory, and phase transformations. Prerequisite: Physics 264L.",
+        "cohort": "Not specified in CSV"
+      }
+    }
+  ]
+}

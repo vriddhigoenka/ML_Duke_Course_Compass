@@ -1,0 +1,32 @@
+{
+  "status": "Prepared ungraded packets; not a frozen reviewed benchmark",
+  "seed": 20261208,
+  "query_count": 240,
+  "intent_families": 120,
+  "judgment_count": 2880,
+  "family_counts": {
+    "train": 72,
+    "validation": 24,
+    "test": 24
+  },
+  "goal_type_counts": {
+    "explore-a-career": 30,
+    "build-a-project": 30,
+    "prepare-for-research": 30,
+    "strengthen-foundations": 30
+  },
+  "skill_vocabulary": 24,
+  "skill_course_opportunities": 229,
+  "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+  "packet_hashes": {
+    "skills-test.packet.json": "3d9bcca359d2aef490654d504a698bdc93e4c61ce6fba4d5c643cc5f0c6dd60e",
+    "skills-train.packet.json": "3433f16af3dc6e6b87420c2fae27262da47e5470558ada9d197e4b19fc33840e",
+    "skills-validation.packet.json": "565754e584b3fdb1c8099b3b8e3c66609d19333d58deb6e3282a59f8543b4031",
+    "test.packet.json": "1c1c71169f131539a323b3ad447d58a629ef0b49355b4120d8e5b22b496e078b",
+    "train.packet.json": "120d0b120ab1a43760e6ccc38d7da2c155c09f6cb44adf71c32b127f5059567e",
+    "validation.packet.json": "65fd122556ec71f2c4a1bfb458c79d9639f9f1771194d0c2620dba4942eb5ab3"
+  },
+  "test_evaluation_locked": true,
+  "label_policy": "All targets start null. No human review, label accuracy, or model-quality claims. Independent test review required.",
+  "family_review": "AI-authored grouping; independent near-duplicate intent screening still required before freezing."
+}

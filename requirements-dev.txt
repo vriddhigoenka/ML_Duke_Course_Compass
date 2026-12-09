@@ -1,0 +1,2 @@
+# Optional: regenerate saved failure-analysis figures; not needed by the app.
+matplotlib==3.11.2

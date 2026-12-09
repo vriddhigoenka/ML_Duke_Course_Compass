@@ -1,0 +1,272 @@
+<!doctype html>
+<!-- AI-generated working client; exact source data comes from the typed local API. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Duke Course Compass · Goal first</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        ><img
+          class="duke-logo"
+          src="/assets/duke-university-logo.webp"
+          alt="Duke University"
+        /><span class="brand-title">COURSE COMPASS</span></a
+      ><span class="prototype"
+        >Independent student prototype · Goal-first edition</span
+      >
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">YOUR GOAL. YOUR NEXT STEP.</p>
+        <h1>Turn a goal into a learning pathway.</h1>
+        <p class="intro">
+          Explore Computer Science, ECE, Mathematics and Statistics with
+          source-backed preparation checks.
+        </p>
+      </section>
+      <nav aria-label="Workspace">
+        <button data-view="explore" class="active">Explore</button
+        ><button data-view="shortlist">
+          My shortlist <span id="count">0</span></button
+        ><button data-view="pathway">My pathway</button
+        ><button data-view="map">Course map</button
+        ><button data-view="how">How it works</button>
+      </nav>
+      <p id="boot" role="status">Loading the catalog and goal choices…</p>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section id="migration" class="panel" hidden>
+        <h2>Bring your existing profile forward</h2>
+        <p>
+          The original browser profile stays separate. Export it from its
+          original browser address, then use Import profile below. Ports have
+          separate browser storage.
+        </p>
+        <p>
+          <a
+            href="http://127.0.0.1:8501/profile-export"
+            target="_blank"
+            rel="noopener"
+            >Open the original-profile export page</a
+          >
+        </p>
+        <button id="migrate">Copy original profile</button
+        ><button id="dismissMigration">Start fresh here</button>
+      </section>
+      <div id="exploreView" class="workspace" hidden>
+        <aside class="profile panel">
+          <div class="panelHeading">
+            <h2>What would you like to accomplish?</h2>
+            <p class="muted">
+              Your own words lead the search. Role and industry add optional
+              context.
+            </p>
+          </div>
+          <fieldset class="profileGroup">
+            <legend>Your direction</legend>
+            <div
+              id="goalTypes"
+              class="goalTypes"
+              role="group"
+              aria-label="Goal type"
+            ></div>
+            <label for="category"
+              >Career category
+              <span id="categoryOptional" class="optional"></span></label
+            ><select id="category"></select>
+            <label for="role"
+              >Role <span class="optional">optional specialization</span></label
+            ><select id="role"></select>
+            <label for="industry"
+              >Industry
+              <span class="optional"
+                >application context, not a course filter</span
+              ></label
+            ><select id="industry"></select>
+            <label for="goal">Your goal</label
+            ><textarea
+              id="goal"
+              rows="5"
+              placeholder="I want to build AI tools that help hospital staff make operational decisions…"
+            ></textarea>
+            <p id="selectionSummary" class="selectionSummary"></p>
+            <div class="goalSuggestion">
+              <p id="suggestionText"></p>
+              <button id="replaceGoal" type="button">Use suggested goal</button
+              ><small
+                >Selections never replace your writing automatically.</small
+              >
+            </div>
+          </fieldset>
+          <fieldset class="profileGroup">
+            <legend>Academic background and preferences</legend>
+            <label for="courseSearch">Completed courses</label
+            ><input
+              id="courseSearch"
+              placeholder="Search exact codes or titles"
+              autocomplete="off"
+            />
+            <div id="courseOptions" class="searchResults"></div>
+            <div id="completed" class="tags"></div>
+            <small
+              >Exact suffixes are preserved. Add only completed courses;
+              grade-dependent checks remain unknown without grades.</small
+            >
+            <div class="profileGrid">
+              <div>
+                <label for="term">Preferred term</label
+                ><select id="term">
+                  <option value="">Any term</option>
+                  <option>Fall</option>
+                  <option>Spring</option>
+                  <option>Summer</option>
+                </select>
+              </div>
+              <div>
+                <label for="method">Ranking method</label
+                ><select id="method">
+                  <option value="hybrid">Words + meaning</option>
+                  <option value="semantic">Meaning</option>
+                  <option value="lexical">Words only</option>
+                  <option value="learned">Reviewed learned ranker</option>
+                </select>
+              </div>
+            </div>
+            <label class="checkLabel"
+              ><input id="graduate" type="checkbox" /> Include graduate-level
+              records where available</label
+            ><small
+              >Current snapshot has no eligible graduate-level records. Typical
+              term is not verified availability.</small
+            >
+            <details class="planDetails">
+              <summary>
+                Degree context
+                <span class="optional"
+                  >optional; multiple majors stay separate</span
+                >
+              </summary>
+              <div id="plans"></div>
+              <button id="addPlan" type="button">Add academic plan</button
+              ><small
+                >Selected mappings only. No complete degree audit or cross-major
+                double-counting.</small
+              >
+            </details>
+          </fieldset>
+          <div class="profileActions">
+            <button id="discover" class="primary">Find courses</button>
+            <p class="saveState">Profile and shortlist saved in this browser</p>
+            <div class="buttonRow">
+              <button id="exportProfile">Export profile</button
+              ><label class="fileButton" for="importProfile"
+                >Import profile<input
+                  id="importProfile"
+                  type="file"
+                  accept="application/json"
+                  hidden
+              /></label>
+            </div>
+          </div>
+        </aside>
+        <section class="results">
+          <div class="resultsHead">
+            <div>
+              <p class="eyebrow">GOAL-ALIGNED DISCOVERY</p>
+              <h2 id="resultTitle">A few details. A clearer direction.</h2>
+            </div>
+            <span id="mode" class="mode">Words + meaning</span>
+          </div>
+          <p id="resultNote" class="muted">
+            Write a goal or use a suggestion, then find courses.
+          </p>
+          <p id="timing" class="muted"></p>
+          <div id="groups"></div>
+          <div id="coverage"></div>
+        </section>
+      </div>
+      <section id="shortlistView" hidden>
+        <div class="viewHeading">
+          <h2>Your shortlist</h2>
+          <p class="muted">
+            Keep courses, add a reason, compare preparation and export an
+            advising summary.
+          </p>
+        </div>
+        <div class="buttonRow">
+          <button id="exportCsv">Download CSV</button
+          ><button id="exportSummary">Download advising summary</button>
+        </div>
+        <div id="shortlistRows"></div>
+        <div id="compareControls"></div>
+        <div id="comparison"></div>
+      </section>
+      <section id="pathwayView" class="panel" hidden>
+        <h2>Your preparation pathway</h2>
+        <p class="muted">
+          Follow known prerequisites up to three levels. Alternatives and
+          unknowns stay visible. This is not a semester schedule.
+        </p>
+        <label for="target">Target course code</label
+        ><input
+          id="target"
+          list="targetOptions"
+          placeholder="COMPSCI 316"
+        /><datalist id="targetOptions"></datalist
+        ><button id="buildPathway" class="primary">Build pathway</button>
+        <div id="pathway"></div>
+      </section>
+      <section id="mapView" class="panel" hidden>
+        <h2>Explore catalog topics</h2>
+        <p class="muted">
+          An exploratory topic browser based on literal catalog terms. These are
+          not learned skill tags, PCA coordinates or clusters.
+        </p>
+        <label for="topicFilter">Topic</label
+        ><select id="topicFilter"></select>
+        <div id="mapRows"></div>
+      </section>
+      <section id="howView" class="panel how" hidden>
+        <h2>Evidence and model coverage</h2>
+        <p>
+          Relevance, preparation, degree applicability and live availability are
+          separate questions. “Core skills” describes goal relevance, not an
+          official degree-core requirement.
+        </p>
+        <h3>Current pipeline</h3>
+        <p>
+          Free-text lexical/semantic scoring with bounded optional role and
+          industry context, exact-text duplicate grouping, independent readiness
+          rules, and source excerpts. The new context and grouping policies are
+          provisional heuristics awaiting benchmark review.
+        </p>
+        <div id="modelInfo"></div>
+        <h3>Sources and coverage</h3>
+        <div id="sourceInfo"></div>
+        <h3>New experiments</h3>
+        <div id="experiments"></div>
+        <h3>Privacy</h3>
+        <p>
+          Profiles, saved courses and notes stay in this browser until you
+          export them. The local server processes the profile to answer
+          requests. Explicit feedback is stored locally for future review;
+          saving a course does not retrain anything. No external language-model
+          API is used in this edition.
+        </p>
+        <p><a href="/review">Open the local annotation workspace</a></p>
+      </section>
+      <footer>
+        <span>Duke Course Compass</span>
+        <p>
+          Explore here. Verify plans, eligibility and requirements with your
+          advisor.
+        </p>
+        <small>Independent prototype · Catalog snapshot Dec 4, 2026</small>
+      </footer>
+    </main>
+  </body>
+</html>

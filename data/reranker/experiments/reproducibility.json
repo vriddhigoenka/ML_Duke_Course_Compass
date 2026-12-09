@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "Train/validation-only reproduction in distinct output directories; no repeated held-out evaluation",
+  "matched": [
+    "configuration",
+    "best epoch",
+    "validation metrics",
+    "all exported weights and scaler arrays"
+  ],
+  "portability": "Verified on this environment only"
+}

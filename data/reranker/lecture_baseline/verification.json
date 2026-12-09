@@ -1,0 +1,29 @@
+{
+  "original_files_unchanged": 17,
+  "protected_sha256": {
+    "models/reranker/weights.npz": "3b844eec8b3b6904fc9348cf4d4dec990d2214aaccf98bcf6c276e1726186205",
+    "models/reranker/metadata.json": "e652d74e61159e3a80cfa5cefe0888b6469ec659f863cbfe8d473731bc44b95e",
+    "models/reranker/checkpoint.pt": "d172542c2c901b91b7c1c884200bfffa1c2438aa1a349bc105efd02a5b937e1c",
+    "data/reranker/experiments/wide.pt": "31fe3a07c4765e43cfa4a8c212b04ce6a5f1ccee691c585f3fe414b8792d2b74",
+    "data/reranker/experiments/summary.csv": "4290fe45898888ea919a23b56b3ddca159ef22ed929c21137f26dc469b0001ad",
+    "data/reranker/experiments/small.pt": "4f6f464f8488b3b2cbb7efe928381cde36aa0226908a7c45a520fbc73dffeeb4",
+    "data/reranker/experiments/results.json": "67d666c2bfa0e7ef80efd33be094f54c62bca4c3b05e705c37dd19941cce1429",
+    "data/reranker/experiments/selection.json": "e1f5e0f90d8c441ef7ffb367123d56c0ebcf0af7fd65e2576a69d1688cf56960",
+    "data/reranker/experiments/histories.json": "ee1fe42736963822e7ac355071754207ff6a7e601e45744acbc0734dadfe5cf8",
+    "data/reranker/experiments/medium.pt": "a52dcf6e70ae3f1cc6b966dfe632b1181b70f2758da4adb3ad24cb2918744c24",
+    "data/reranker/experiments/reproducibility.json": "6a8fc4e5bdd621b4d74527fefba7be32f050eac0c4c8ef1c2d6686515a4928fe",
+    "data/evaluation/results.json": "e24780f742942bd0c6012f452f75b46b71eb369e94e98223a8f43a4973773761",
+    "data/evaluation/summary.csv": "11ec322f0b3b9aa1312931f34f0fd4d2f7c2c088e3e8aad8b9859adbf4b060ca",
+    "data/reranker/experiment_plan.json": "091824b896a1de834c0df01cfd444fb1ce294284cfd4808b55fd6b1d55a72900",
+    "data/reranker/train.json": "d55276515d77b44e348ea5e703446361bf05079eadfc9aca1dbf3a2ab217be0d",
+    "data/reranker/validation.json": "954c14123fb7c98e0f5b931c470c5427f7c609c22a4db2808ca8c28fea4884d2",
+    "data/reranker/test.json": "946f9f9d7ff2933b96e44e6a57b4ac88673f779c45f5850b77903bb8ab4aebd5"
+  },
+  "regression_tests": 26,
+  "regression_status": "passed",
+  "http_status": "passed: restarted local server with updated code",
+  "reproduction": "Train/validation-only: selected configuration and every weight/scaler array exactly equal to original.",
+  "heldout_evaluation": "Not rerun for this refinement; original saved report preserved.",
+  "lecture_comparator": "Seven-parameter linear-logit model; validation only; not promoted to app.",
+  "scope": "Finite-value/shape/artifact protections, gradient math and export parity checked. No new browser visual QA or deployment."
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Course Compass annotation workspace</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/review.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">Duke Course Compass</a
+      ><span>Local annotation workspace</span>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Review the evidence. Supply the labels.</h1>
+        <p>
+          Prepared candidates are ungraded. Unreviewed means unknown. Nothing
+          here retrains a model or changes historical experiments.
+        </p>
+      </section>
+      <div id="reviewNotice" role="status"></div>
+      <section class="panel">
+        <div class="profileGrid">
+          <div>
+            <label for="task">Task</label
+            ><select id="task">
+              <option value="relevance">Goal–course relevance</option>
+              <option value="skills">Course skill labels</option>
+            </select>
+          </div>
+          <div>
+            <label for="split">Packet</label
+            ><select id="split">
+              <option>train</option>
+              <option>validation</option>
+              <option>test</option>
+            </select>
+          </div>
+          <div>
+            <label for="reviewer">Actual reviewer name</label
+            ><input id="reviewer" placeholder="Enter your own name" />
+          </div>
+          <div>
+            <label for="reviewerRole">Reviewer role</label
+            ><select id="reviewerRole">
+              <option>Student</option>
+              <option>Advisor</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <label class="checkLabel"
+          ><input id="independent" type="checkbox" /> For a test packet: I am an
+          independent reviewer who did not fit or select the models.</label
+        ><label class="checkLabel"
+          ><input id="familyReviewed" type="checkbox" /> For relevance packets:
+          I reviewed the intent-family grouping and checked for near-duplicate
+          scenarios across splits.</label
+        >
+        <p class="muted">
+          Only select this if true. No advisor expertise is assumed. Test
+          packets require every judgment before import; training/validation
+          allow unknowns.
+        </p>
+        <div class="buttonRow">
+          <button id="load">Load packet / restore draft</button
+          ><button id="export">Download reviewed JSON</button
+          ><button id="import">Import into local review registry</button
+          ><a
+            href="/api/v2/review/packet?task=relevance&amp;split=test"
+            download="relevance-test.packet.json"
+            >Download original independent test packet</a
+          >
+        </div>
+        <p id="progress"></p>
+        <label for="record">Goal or course</label
+        ><select id="record"></select>
+        <div class="buttonRow">
+          <button id="previous">Previous</button><button id="next">Next</button>
+        </div>
+        <div id="recordInfo"></div>
+        <div id="judgments"></div>
+      </section>
+      <footer>
+        <p>
+          Keep this workspace local. Arrange independent review before freezing
+          a new benchmark.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

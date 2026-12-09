@@ -1,0 +1,200 @@
+{
+  "schema": "duke-label-audit-v1",
+  "reviewer": "Vriddhi Goenka",
+  "timestamp": "2026-12-05T01:51:46.170Z",
+  "scope": "24 training/validation pairs; no held-out test review; original frozen results unchanged",
+  "items": [
+    {
+      "id": "v2-databases-1|csv-1377",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1377",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers database design, concurrency control, and recovery, the core of schema design and reliable concurrent transactions."
+    },
+    {
+      "id": "v2-databases-1|csv-1355",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1355",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides foundations in structured data, databases, and querying, but does not explicitly cover transaction reliability or concurrency control."
+    },
+    {
+      "id": "v2-databases-1|csv-1846",
+      "query_id": "v2-databases-1",
+      "course_id": "csv-1846",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Fields and Waves is a physics class. Physical fields and wave propagation do not address database design or transactions."
+    },
+    {
+      "id": "v2-language-1|csv-1398",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1398",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Directly teaches computational methods for processing language, including word representations, transformers, and language modeling."
+    },
+    {
+      "id": "v2-language-1|csv-1347",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1347",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "This is a software course, but building an AI Chatbot doesn't have much to do with linguistic structures. Building conversational agents applies language processing, but the description does not establish substantial coverage of linguistic structure or sentence meaning."
+    },
+    {
+      "id": "v2-language-1|csv-1875",
+      "query_id": "v2-language-1",
+      "course_id": "csv-1875",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Energy conversion and circuit design do not address language processing."
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1867",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1867",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers stability, feedback control, and modifying dynamic system responses."
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1847",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1847",
+      "original_grade": 2,
+      "reviewed_grade": "1",
+      "comment": "This course can theoretically help with understanding the goal better, but it's directly going to give skills on answering the question the student needs to answer."
+    },
+    {
+      "id": "v2-feedback-control-1|csv-1365",
+      "query_id": "v2-feedback-control-1",
+      "course_id": "csv-1365",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Cyber policy is cyber security and policy related. This doesn't relate to physical systems."
+    },
+    {
+      "id": "v2-optics-1|csv-1855",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1855",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches light propagation, optics, and photonic systems."
+    },
+    {
+      "id": "v2-optics-1|csv-1846",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1846",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides foundations in waves and electromagnetics for subsequent optics study."
+    },
+    {
+      "id": "v2-optics-1|csv-1377",
+      "query_id": "v2-optics-1",
+      "course_id": "csv-1377",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Database design does not address optical or photonic systems."
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1866",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1866",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly covers sampled signals, frequency-domain transforms, and digital filters."
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1847",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1847",
+      "original_grade": 2,
+      "reviewed_grade": "3",
+      "comment": "Directly covers filtering, sampling, and time/frequency-domain analysis."
+    },
+    {
+      "id": "v2-signal-processing-1|csv-1365",
+      "query_id": "v2-signal-processing-1",
+      "course_id": "csv-1365",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Cyber policy does not address signal filtering or frequency analysis."
+    },
+    {
+      "id": "v2-networks-1|csv-1392",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1392",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches routing, TCP/IP, BGP, and Internet protocol architecture."
+    },
+    {
+      "id": "v2-networks-1|csv-1376",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1376",
+      "original_grade": 2,
+      "reviewed_grade": "1",
+      "comment": "Processes and interprocess communication provide adjacent systems knowledge, but the description does not cover Internet routing or transport protocols."
+    },
+    {
+      "id": "v2-networks-1|csv-1851",
+      "query_id": "v2-networks-1",
+      "course_id": "csv-1851",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Thermodynamics does not address Internet protocols."
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1396",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1396",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Supervised learning directly addresses learning predictive models from labeled examples."
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1409",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1409",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Provides applied modeling and tuning experience, but its variable competition content does not guarantee instruction in supervised learning and generalization."
+    },
+    {
+      "id": "v2-machine-learning-1|csv-1875",
+      "query_id": "v2-machine-learning-1",
+      "course_id": "csv-1875",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Energy conversion and circuit design do not address training predictive models."
+    },
+    {
+      "id": "v2-user-research-1|csv-1356",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1356",
+      "original_grade": 3,
+      "reviewed_grade": "3",
+      "comment": "Explicitly teaches user research and analysis of user attitudes and behavior."
+    },
+    {
+      "id": "v2-user-research-1|csv-1406",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1406",
+      "original_grade": 2,
+      "reviewed_grade": "2",
+      "comment": "Client needs and usability testing support evidence-based product design, within a broader software delivery course."
+    },
+    {
+      "id": "v2-user-research-1|csv-1851",
+      "query_id": "v2-user-research-1",
+      "course_id": "csv-1851",
+      "original_grade": 0,
+      "reviewed_grade": "0",
+      "comment": "Thermal physics does not address user research or interface evaluation."
+    }
+  ]
+}

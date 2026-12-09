@@ -1,0 +1,782 @@
+{
+  "scope": "Development smoke examples, not held-out evaluation or hiring advice. Initial broad research wording attracted user-research courses; quant preset wording was clarified to technical tasks. Model weights/metrics unchanged. Initial outputs preserved in career_rehearsal_initial.json.",
+  "examples": [
+    {
+      "career": "quant-researcher",
+      "profile": {
+        "major": "ECE + CS",
+        "year": 2024,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to study probability, Bayesian inference, statistical learning and numerical methods for fitting predictive models to data. My goal is quantitative research in finance, with rigorous experiment design and out-of-sample evaluation.",
+        "interests": [],
+        "method": "hybrid"
+      },
+      "response": {
+        "results": [
+          {
+            "course": {
+              "id": "csv-1882",
+              "code": "ECE 480",
+              "subject": "ECE",
+              "number": "480",
+              "title": "Applied Probability for Statistical Learning",
+              "description": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201).",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1882",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1882,
+                "excerpt": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201).",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0327869,
+            "lexical_score": 0.29175,
+            "semantic_score": 0.52647,
+            "prerequisite": {
+              "status": "Known prerequisites missing",
+              "detail": "((MATH 216 OR MATH 218 OR MATH 221) AND (STA 130L OR STA 240L OR MATH 230 OR MATH 340 OR ECE 380 OR ECE 555 OR EGR 238L) AND (EGR 103L OR COMPSCI 101L OR COMPSCI 201)).  Exact catalog IDs only; unlisted equivalencies need review.",
+              "source": {
+                "id": "csv-1882",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1882,
+                "excerpt": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201).",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: bayesian, inference, learning, methods, probability, rigorous. ",
+              "quote": "The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques.",
+              "source_id": "csv-1882",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1379",
+              "code": "COMPSCI 320D",
+              "subject": "COMPSCI",
+              "number": "320D",
+              "title": "Numerical Data Analysis and Methods",
+              "description": "This course introduces numerical analysis and methods that are fundamental and relevant to modern data analysis. The students will get familiar with (1) the basic concepts and methods for data fitting or matching with linear and nonlinear models of continuous variables, (2) the basic numerical solution approaches (direct or iterative) for model solutions (or model-based simulation) and their analysis in approximation and stability, and (3) get numerical computation experience.",
+              "grading": "Graded",
+              "typical": "Fall and/or Spring",
+              "candidate": true,
+              "source": {
+                "id": "csv-1379",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1379,
+                "excerpt": "This course introduces numerical analysis and methods that are fundamental and relevant to modern data analysis. The students will get familiar with (1) the basic concepts and methods for data fitting or matching with linear and nonlinear models of continuous variables, (2) the basic numerical solution approaches (direct or iterative) for model solutions (or model-based simulation) and their analysis in approximation and stability, and (3) get numerical computation experience.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0312805,
+            "lexical_score": 0.15136,
+            "semantic_score": 0.39313,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "No explicit prerequisite condition was identified in this supplied description. Missing information is not proof of eligibility.",
+              "source": {
+                "id": "csv-1379",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1379,
+                "excerpt": "This course introduces numerical analysis and methods that are fundamental and relevant to modern data analysis. The students will get familiar with (1) the basic concepts and methods for data fitting or matching with linear and nonlinear models of continuous variables, (2) the basic numerical solution approaches (direct or iterative) for model solutions (or model-based simulation) and their analysis in approximation and stability, and (3) get numerical computation experience.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: data, fitting, methods, models, numerical. ",
+              "quote": "The students will get familiar with (1) the basic concepts and methods for data fitting or matching with linear and nonlinear models of continuous variables, (2) the basic numerical solution approaches (direct or iterative) for model solutions (or model-based simulation) and their analysis in approximation and stability, and (3) get numerical computation experience.",
+              "source_id": "csv-1379",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1342",
+              "code": "COMPSCI 116",
+              "subject": "COMPSCI",
+              "number": "116",
+              "title": "Foundations of Data Science",
+              "description": "Introduction to computer programming and statistical inference in the process of conducting analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. Exploration of data via visualization and descriptive statistics. Creating predictions with techniques from machine learning and optimization.Testing hypotheses and making statistical inferences. Learn basic Python programming skills to organize and manipulate data in tables, and to visualize data effectively. Discussion of social issues surrounding data analysis such as privacy and bias. No prior programming experience or statistics is required.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1342",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1342,
+                "excerpt": "Introduction to computer programming and statistical inference in the process of conducting analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. Exploration of data via visualization and descriptive statistics. Creating predictions with techniques from machine learning and optimization.Testing hypotheses and making statistical inferences. Learn basic Python programming skills to organize and manipulate data in tables, and to visualize data effectively. Discussion of social issues surrounding data analysis such as privacy and bias. No prior programming experience or statistics is required.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0310245,
+            "lexical_score": 0.07291,
+            "semantic_score": 0.40484,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "No explicit prerequisite condition was identified in this supplied description. Missing information is not proof of eligibility.",
+              "source": {
+                "id": "csv-1342",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1342,
+                "excerpt": "Introduction to computer programming and statistical inference in the process of conducting analysis of real-world datasets, including economic data, document collections, geographical data, and social networks. Exploration of data via visualization and descriptive statistics. Creating predictions with techniques from machine learning and optimization.Testing hypotheses and making statistical inferences. Learn basic Python programming skills to organize and manipulate data in tables, and to visualize data effectively. Discussion of social issues surrounding data analysis such as privacy and bias. No prior programming experience or statistics is required.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: data, inference, statistical. ",
+              "quote": "Introduction to computer programming and statistical inference in the process of conducting analysis of real-world datasets, including economic data, document collections, geographical data, and social networks.",
+              "source_id": "csv-1342",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1396",
+              "code": "COMPSCI 371",
+              "subject": "COMPSCI",
+              "number": "371",
+              "title": "Elements of Machine Learning",
+              "description": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1396",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1396,
+                "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0310096,
+            "lexical_score": 0.09453,
+            "semantic_score": 0.39992,
+            "prerequisite": {
+              "status": "Appears satisfied",
+              "detail": "COMPSCI 201. Recommended math/statistics preparation is additional guidance, not a mandatory gate; read the excerpt. Exact catalog IDs only; unlisted equivalencies need review.",
+              "source": {
+                "id": "csv-1396",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1396,
+                "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: learning, sample. ",
+              "quote": "Fundamental concepts of supervised machine learning, with sample algorithms and applications.",
+              "source_id": "csv-1396",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1409",
+              "code": "COMPSCI 474",
+              "subject": "COMPSCI",
+              "number": "474",
+              "title": "Data Science Competition",
+              "description": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+              "grading": "Graded",
+              "typical": "Spring Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1409",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1409,
+                "excerpt": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0304147,
+            "lexical_score": 0.062,
+            "semantic_score": 0.45285,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+              "source": {
+                "id": "csv-1409",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1409,
+                "excerpt": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: data, learning, probability, statistical. ",
+              "quote": "Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+              "source_id": "csv-1409",
+              "api_status": "disabled"
+            }
+          }
+        ],
+        "coverage": [
+          "CS: definitive mappings disabled. Supplied revised rules explicitly cover Fall 2026 entrants; older rules are elsewhere and future applicability is unverified.",
+          "ECE: selected core mappings active for 2021\u20132024 entrants.",
+          "Program matches are shown separately. Overlap, substitutions, and double-counting are unresolved; independent BS and BSE totals are not combined."
+        ],
+        "supported": [
+          {
+            "code": "COMPSCI 201",
+            "matches": [
+              {
+                "id": "ece-cs201",
+                "program": "ECE",
+                "title": "ECE programming: COMPSCI 201",
+                "courses": [
+                  "COMPSCI 201"
+                ],
+                "min_year": 2021,
+                "max_year": 2024,
+                "source": {
+                  "id": "ece-p10",
+                  "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+                  "page": 10,
+                  "excerpt": "All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201.",
+                  "url": null,
+                  "cohort": "Cover: Summer 2025 or before; some check sheets conflict. Year-only 2025 is ambiguous."
+                }
+              }
+            ]
+          }
+        ],
+        "latency_ms": 118.9,
+        "method": "hybrid"
+      }
+    },
+    {
+      "career": "quant-developer",
+      "profile": {
+        "major": "ECE + CS",
+        "year": 2024,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to prepare for quantitative development: implement efficient algorithms, database-backed data processing, concurrent programs, operating systems and networking. I want to build reliable software infrastructure for systematic trading.",
+        "interests": [],
+        "method": "hybrid"
+      },
+      "response": {
+        "results": [
+          {
+            "course": {
+              "id": "csv-1375",
+              "code": "COMPSCI 308",
+              "subject": "COMPSCI",
+              "number": "308",
+              "title": "Advanced Software Design and Implementation",
+              "description": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+              "grading": "Graded",
+              "typical": "Spring Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1375",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1375,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0313188,
+            "lexical_score": 0.06264,
+            "semantic_score": 0.48206,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D).",
+              "source": {
+                "id": "csv-1375",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1375,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: reliable, software, systems. ",
+              "quote": "Techniques for design and construction of reliable, maintainable and useful software systems.",
+              "source_id": "csv-1375",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1374",
+              "code": "COMPSCI 307D",
+              "subject": "COMPSCI",
+              "number": "307D",
+              "title": "Software Design and Implementation",
+              "description": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+              "grading": "Graded",
+              "typical": "Spring Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1374",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1374,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0312805,
+            "lexical_score": 0.0831,
+            "semantic_score": 0.46666,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250).",
+              "source": {
+                "id": "csv-1374",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1374,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: development, reliable, software, systems. ",
+              "quote": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams.",
+              "source_id": "csv-1374",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1378",
+              "code": "COMPSCI 316D",
+              "subject": "COMPSCI",
+              "number": "316D",
+              "title": "Introduction to Database Systems",
+              "description": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1378",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1378,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0305504,
+            "lexical_score": 0.11504,
+            "semantic_score": 0.39704,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+              "source": {
+                "id": "csv-1378",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1378,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: data, database, processing, systems. ",
+              "quote": "Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces.",
+              "source_id": "csv-1378",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1377",
+              "code": "COMPSCI 316",
+              "subject": "COMPSCI",
+              "number": "316",
+              "title": "Introduction to Database Systems",
+              "description": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1377",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1377,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0300905,
+            "lexical_score": 0.11375,
+            "semantic_score": 0.39257,
+            "prerequisite": {
+              "status": "Known prerequisites missing",
+              "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+              "source": {
+                "id": "csv-1377",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1377,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: data, database, processing, systems. ",
+              "quote": "Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces.",
+              "source_id": "csv-1377",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1376",
+              "code": "COMPSCI 310",
+              "subject": "COMPSCI",
+              "number": "310",
+              "title": "Introduction to Operating Systems",
+              "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1376",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1376,
+                "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0297268,
+            "lexical_score": 0.11987,
+            "semantic_score": 0.35386,
+            "prerequisite": {
+              "status": "Known prerequisites missing",
+              "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+              "source": {
+                "id": "csv-1376",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1376,
+                "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: operating, systems. ",
+              "quote": "Basic concepts and principles of multiprogrammed operating systems.",
+              "source_id": "csv-1376",
+              "api_status": "disabled"
+            }
+          }
+        ],
+        "coverage": [
+          "CS: definitive mappings disabled. Supplied revised rules explicitly cover Fall 2026 entrants; older rules are elsewhere and future applicability is unverified.",
+          "ECE: selected core mappings active for 2021\u20132024 entrants.",
+          "Program matches are shown separately. Overlap, substitutions, and double-counting are unresolved; independent BS and BSE totals are not combined."
+        ],
+        "supported": [
+          {
+            "code": "COMPSCI 201",
+            "matches": [
+              {
+                "id": "ece-cs201",
+                "program": "ECE",
+                "title": "ECE programming: COMPSCI 201",
+                "courses": [
+                  "COMPSCI 201"
+                ],
+                "min_year": 2021,
+                "max_year": 2024,
+                "source": {
+                  "id": "ece-p10",
+                  "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+                  "page": 10,
+                  "excerpt": "All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201.",
+                  "url": null,
+                  "cohort": "Cover: Summer 2025 or before; some check sheets conflict. Year-only 2025 is ambiguous."
+                }
+              }
+            ]
+          }
+        ],
+        "latency_ms": 9.91,
+        "method": "hybrid"
+      }
+    },
+    {
+      "career": "forward-deployed-engineer",
+      "profile": {
+        "major": "ECE + CS",
+        "year": 2024,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to prepare for forward-deployed engineering: understand client needs, turn ambiguous business problems into working software, integrate databases and data pipelines, test systems, and deliver maintainable applications with real users.",
+        "interests": [],
+        "method": "hybrid"
+      },
+      "response": {
+        "results": [
+          {
+            "course": {
+              "id": "csv-1406",
+              "code": "COMPSCI 408",
+              "subject": "COMPSCI",
+              "number": "408",
+              "title": "Delivering Software: From Concept to Client",
+              "description": "Development of software in teams that benefits a real-world client in the client's area of expertise. Meet client demands and needs including technology management skills such as feasibility assessment, project planning, project implementation, usability testing, documentation, marketing, and roll-out. Create significant software product, understand software development cycle at scale, create written work to accompany software. Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+              "grading": "Graded",
+              "typical": "Fall and/or Spring",
+              "candidate": true,
+              "source": {
+                "id": "csv-1406",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1406,
+                "excerpt": "Development of software in teams that benefits a real-world client in the client's area of expertise. Meet client demands and needs including technology management skills such as feasibility assessment, project planning, project implementation, usability testing, documentation, marketing, and roll-out. Create significant software product, understand software development cycle at scale, create written work to accompany software. Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0327869,
+            "lexical_score": 0.17359,
+            "semantic_score": 0.50418,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+              "source": {
+                "id": "csv-1406",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1406,
+                "excerpt": "Development of software in teams that benefits a real-world client in the client's area of expertise. Meet client demands and needs including technology management skills such as feasibility assessment, project planning, project implementation, usability testing, documentation, marketing, and roll-out. Create significant software product, understand software development cycle at scale, create written work to accompany software. Recommended prerequisite: Computer Science 308 or similar team programming experience.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: client, real, software. ",
+              "quote": "Development of software in teams that benefits a real-world client in the client's area of expertise.",
+              "source_id": "csv-1406",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1374",
+              "code": "COMPSCI 307D",
+              "subject": "COMPSCI",
+              "number": "307D",
+              "title": "Software Design and Implementation",
+              "description": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+              "grading": "Graded",
+              "typical": "Spring Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1374",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1374,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.032002,
+            "lexical_score": 0.08572,
+            "semantic_score": 0.41558,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250).",
+              "source": {
+                "id": "csv-1374",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1374,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not open to students who have taken COMPSCI 308.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: maintainable, software, systems. ",
+              "quote": "Techniques for design and construction of reliable, maintainable and useful software systems development in teams.",
+              "source_id": "csv-1374",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1375",
+              "code": "COMPSCI 308",
+              "subject": "COMPSCI",
+              "number": "308",
+              "title": "Advanced Software Design and Implementation",
+              "description": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+              "grading": "Graded",
+              "typical": "Spring Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1375",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1375,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.031754,
+            "lexical_score": 0.08105,
+            "semantic_score": 0.4332,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D).",
+              "source": {
+                "id": "csv-1375",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1375,
+                "excerpt": "Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects: revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or COMPSCI 250D). Not open to students who have taken COMPSCI 307D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: maintainable, software, systems. ",
+              "quote": "Techniques for design and construction of reliable, maintainable and useful software systems.",
+              "source_id": "csv-1375",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1377",
+              "code": "COMPSCI 316",
+              "subject": "COMPSCI",
+              "number": "316",
+              "title": "Introduction to Database Systems",
+              "description": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1377",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1377,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0296313,
+            "lexical_score": 0.06024,
+            "semantic_score": 0.34281,
+            "prerequisite": {
+              "status": "Known prerequisites missing",
+              "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+              "source": {
+                "id": "csv-1377",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1377,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: databases, systems. ",
+              "quote": "Databases and relational database management systems.",
+              "source_id": "csv-1377",
+              "api_status": "disabled"
+            }
+          },
+          {
+            "course": {
+              "id": "csv-1378",
+              "code": "COMPSCI 316D",
+              "subject": "COMPSCI",
+              "number": "316D",
+              "title": "Introduction to Database Systems",
+              "description": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+              "grading": "Graded",
+              "typical": "Fall Only",
+              "candidate": true,
+              "source": {
+                "id": "csv-1378",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1378,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "score": 0.0296313,
+            "lexical_score": 0.06092,
+            "semantic_score": 0.33671,
+            "prerequisite": {
+              "status": "Needs verification",
+              "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+              "source": {
+                "id": "csv-1378",
+                "filename": "courses-report.2026-12-04.csv",
+                "row": 1378,
+                "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: Computer Science 201, and Computer Science 210D or 250D.",
+                "cohort": "Not specified in CSV"
+              }
+            },
+            "requirements": [],
+            "explanation": {
+              "label": "Evidence-based explanation (deterministic)",
+              "text": "Shared goal terms: databases, systems. ",
+              "quote": "Databases and relational database management systems.",
+              "source_id": "csv-1378",
+              "api_status": "disabled"
+            }
+          }
+        ],
+        "coverage": [
+          "CS: definitive mappings disabled. Supplied revised rules explicitly cover Fall 2026 entrants; older rules are elsewhere and future applicability is unverified.",
+          "ECE: selected core mappings active for 2021\u20132024 entrants.",
+          "Program matches are shown separately. Overlap, substitutions, and double-counting are unresolved; independent BS and BSE totals are not combined."
+        ],
+        "supported": [
+          {
+            "code": "COMPSCI 201",
+            "matches": [
+              {
+                "id": "ece-cs201",
+                "program": "ECE",
+                "title": "ECE programming: COMPSCI 201",
+                "courses": [
+                  "COMPSCI 201"
+                ],
+                "min_year": 2021,
+                "max_year": 2024,
+                "source": {
+                  "id": "ece-p10",
+                  "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+                  "page": 10,
+                  "excerpt": "All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201.",
+                  "url": null,
+                  "cohort": "Cover: Summer 2025 or before; some check sheets conflict. Year-only 2025 is ambiguous."
+                }
+              }
+            ]
+          }
+        ],
+        "latency_ms": 10.02,
+        "method": "hybrid"
+      }
+    }
+  ]
+}

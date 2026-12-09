@@ -1,0 +1,314 @@
+{
+  "profile": {
+    "major": "CS",
+    "year": 2026,
+    "completed": [
+      "COMPSCI 201"
+    ],
+    "goal": "I want to learn supervised machine learning and build predictive models.",
+    "interests": [],
+    "method": "hybrid",
+    "term": ""
+  },
+  "response": {
+    "results": [
+      {
+        "course": {
+          "id": "csv-1396",
+          "code": "COMPSCI 371",
+          "subject": "COMPSCI",
+          "number": "371",
+          "title": "Elements of Machine Learning",
+          "description": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1396",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1396,
+            "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0327869,
+        "lexical_score": 0.29696,
+        "semantic_score": 0.57834,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "COMPSCI 201. Recommended math/statistics preparation is additional guidance, not a mandatory gate; read the excerpt. Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1396",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1396,
+            "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-ai",
+            "program": "CS",
+            "title": "CS AI option (exact listed IDs only)",
+            "courses": [
+              "COMPSCI 370",
+              "COMPSCI 570",
+              "COMPSCI 371",
+              "COMPSCI 671",
+              "COMPSCI 372",
+              "COMPSCI 526",
+              "COMPSCI 527",
+              "COMPSCI 575"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Arti\ufb01cial Intelligence Course (1 unit) - one of the following:\nCOMPSCI 370 OR COMPSCI 570\nCOMPSCI 371 OR COMPSCI 671\nCOMPSCI 372\nCOMPSCI 526\nCOMPSCI 527\nCOMPSCI 575",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: learning, machine, supervised. ",
+          "quote": "Fundamental concepts of supervised machine learning, with sample algorithms and applications.",
+          "source_id": "csv-1396",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "subject": "COMPSCI",
+          "number": "372",
+          "title": "Introduction to Applied Machine Learning",
+          "description": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1397",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1397,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0322581,
+        "lexical_score": 0.20658,
+        "semantic_score": 0.55781,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1397",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1397,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-ai",
+            "program": "CS",
+            "title": "CS AI option (exact listed IDs only)",
+            "courses": [
+              "COMPSCI 370",
+              "COMPSCI 570",
+              "COMPSCI 371",
+              "COMPSCI 671",
+              "COMPSCI 372",
+              "COMPSCI 526",
+              "COMPSCI 527",
+              "COMPSCI 575"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Arti\ufb01cial Intelligence Course (1 unit) - one of the following:\nCOMPSCI 370 OR COMPSCI 570\nCOMPSCI 371 OR COMPSCI 671\nCOMPSCI 372\nCOMPSCI 526\nCOMPSCI 527\nCOMPSCI 575",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: learning, machine. ",
+          "quote": "Introduction to machine learning with software and applications.",
+          "source_id": "csv-1397",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "subject": "ECE",
+          "number": "386",
+          "title": "Introduction to Applied Machine Learning",
+          "description": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1870",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1870,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.031746,
+        "lexical_score": 0.20658,
+        "semantic_score": 0.55781,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1870",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1870,
+            "excerpt": "Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201. Recommend prerequisite: Math 111L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: learning, machine. ",
+          "quote": "Introduction to machine learning with software and applications.",
+          "source_id": "csv-1870",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1409",
+          "code": "COMPSCI 474",
+          "subject": "COMPSCI",
+          "number": "474",
+          "title": "Data Science Competition",
+          "description": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1409",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1409,
+            "excerpt": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.03125,
+        "lexical_score": 0.12861,
+        "semantic_score": 0.52743,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+          "source": {
+            "id": "csv-1409",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1409,
+            "excerpt": "In this course, students enter a data science competition. They learn any skills necessary to gain insight (data sleuthing). This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field. Students will work in teams, and during class they will have the opportunity to discuss possible stumbling blocks. Prerequisites: CS 671 (or STA 671D or ECE 687D - Theory and Algorithms for Machine Learning), STA 622 (Statistical Data Mining), Math 466 (Mathematics of Machine Learning), STA 231 (Advanced Introduction to Probability), STA 470S (Introduction to Statistical Consulting) or STA 440 (Case Studies in the Practice of Statistics)",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: learning, machine. ",
+          "quote": "This may include classical machine learning algorithms, time series analysis or point processes, multi-armed bandits, creating a new custom machine learning technique, handling imbalanced data, techniques for tuning parameters, any of a broad array of other techniques, or domain knowledge in another field.",
+          "source_id": "csv-1409",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1343",
+          "code": "COMPSCI 171CN",
+          "subject": "COMPSCI",
+          "number": "171CN",
+          "title": "Learning how to Learn with AI",
+          "description": "This course will explore how we can learn with generative AI (GenAI). GenAI is a general tool and, therefore, could be used to support learning. However, it may also hinder learning if used ineffectively. This course will explore these ideas by learning how humans learn and how GenAI works while applying that understanding by practicing learning.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1343",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1343,
+            "excerpt": "This course will explore how we can learn with generative AI (GenAI). GenAI is a general tool and, therefore, could be used to support learning. However, it may also hinder learning if used ineffectively. This course will explore these ideas by learning how humans learn and how GenAI works while applying that understanding by practicing learning.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0305361,
+        "lexical_score": 0.11204,
+        "semantic_score": 0.43553,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "No explicit prerequisite condition was identified in this supplied description. Missing information is not proof of eligibility.",
+          "source": {
+            "id": "csv-1343",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1343,
+            "excerpt": "This course will explore how we can learn with generative AI (GenAI). GenAI is a general tool and, therefore, could be used to support learning. However, it may also hinder learning if used ineffectively. This course will explore these ideas by learning how humans learn and how GenAI works while applying that understanding by practicing learning.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: learning. ",
+          "quote": "GenAI is a general tool and, therefore, could be used to support learning.",
+          "source_id": "csv-1343",
+          "api_status": "disabled"
+        }
+      }
+    ],
+    "coverage": [
+      "CS: selected Fall 2026 requirement mappings active."
+    ],
+    "supported": [
+      {
+        "code": "COMPSCI 201",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      }
+    ],
+    "latency_ms": 127.03,
+    "method": "hybrid"
+  },
+  "scope": "Backend rehearsal only; browser and recording not performed."
+}

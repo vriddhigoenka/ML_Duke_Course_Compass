@@ -1,0 +1,27 @@
+{
+  "desktop": {
+    "width": 1440,
+    "documentWidth": 1440,
+    "profileWidth": 529.03125,
+    "workspaceWidth": 1376,
+    "font": "Arial, Helvetica, sans-serif",
+    "bodyFont": "Arial, Helvetica, sans-serif",
+    "rows": 5
+  },
+  "mobile": {
+    "width": 390,
+    "documentWidth": 390
+  },
+  "errors": [],
+  "scope": "Actual headless Chrome with local HTTP; screenshots and real profile/shortlist persistence. No hosted deployment.",
+  "checks": [
+    "five actual recommendation rows",
+    "expandable catalog source evidence",
+    "two saved courses",
+    "attribute comparison table",
+    "profile and shortlist survive real browser reload",
+    "one consistent heading/body font family",
+    "no page-level horizontal overflow at desktop/mobile widths",
+    "no JavaScript page errors"
+  ]
+}

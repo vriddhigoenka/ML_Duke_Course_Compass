@@ -1,0 +1,2809 @@
+{
+  "version": "goal-first-v3-2026-12-08",
+  "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+  "total_records": 367,
+  "recommendation_candidates": 263,
+  "undergraduate_candidates": 263,
+  "subjects": {
+    "COMPSCI": 80,
+    "ECE": 56,
+    "EGR": 33,
+    "MATH": 93,
+    "PHYSICS": 62,
+    "STA": 43
+  },
+  "duplicate_text_groups": 40,
+  "duplicate_policy": "Exact full normalized title/description only; no global code aliases",
+  "unknowns": [
+    "Live course offerings",
+    "Credits",
+    "All-course prerequisite coverage",
+    "Complete degree audit",
+    "Catalog suffix to department-page equivalence"
+  ],
+  "eligibility": [
+    {
+      "course_id": "course:COMPSCI:20",
+      "code": "COMPSCI 20",
+      "eligible": false,
+      "reasons": [
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:89S",
+      "code": "COMPSCI 89S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:92L",
+      "code": "COMPSCI 92L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:93",
+      "code": "COMPSCI 93",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:94",
+      "code": "COMPSCI 94",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:94FS",
+      "code": "COMPSCI 94FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:101L",
+      "code": "COMPSCI 101L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:101LA",
+      "code": "COMPSCI 101LA",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:102L",
+      "code": "COMPSCI 102L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:103L",
+      "code": "COMPSCI 103L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:110",
+      "code": "COMPSCI 110",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:116",
+      "code": "COMPSCI 116",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:171CN",
+      "code": "COMPSCI 171CN",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:172CN",
+      "code": "COMPSCI 172CN",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:173CNL",
+      "code": "COMPSCI 173CNL",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:174CN",
+      "code": "COMPSCI 174CN",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:178A",
+      "code": "COMPSCI 178A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:190",
+      "code": "COMPSCI 190",
+      "eligible": false,
+      "reasons": [
+        "Missing course description"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:190A",
+      "code": "COMPSCI 190A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:190FS",
+      "code": "COMPSCI 190FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:190S",
+      "code": "COMPSCI 190S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:201",
+      "code": "COMPSCI 201",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:207",
+      "code": "COMPSCI 207",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:210D",
+      "code": "COMPSCI 210D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:216",
+      "code": "COMPSCI 216",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:226",
+      "code": "COMPSCI 226",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:230",
+      "code": "COMPSCI 230",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:231D",
+      "code": "COMPSCI 231D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:232",
+      "code": "COMPSCI 232",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:240",
+      "code": "COMPSCI 240",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:243",
+      "code": "COMPSCI 243",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:247S",
+      "code": "COMPSCI 247S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:249",
+      "code": "COMPSCI 249",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:250D",
+      "code": "COMPSCI 250D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:255",
+      "code": "COMPSCI 255",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:260",
+      "code": "COMPSCI 260",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:265S",
+      "code": "COMPSCI 265S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:270L",
+      "code": "COMPSCI 270L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:288",
+      "code": "COMPSCI 288",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:290",
+      "code": "COMPSCI 290",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:290A",
+      "code": "COMPSCI 290A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:290D",
+      "code": "COMPSCI 290D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:290S",
+      "code": "COMPSCI 290S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:307D",
+      "code": "COMPSCI 307D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:308",
+      "code": "COMPSCI 308",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:310",
+      "code": "COMPSCI 310",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:316",
+      "code": "COMPSCI 316",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:316D",
+      "code": "COMPSCI 316D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:320D",
+      "code": "COMPSCI 320D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:321",
+      "code": "COMPSCI 321",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:323",
+      "code": "COMPSCI 323",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:330",
+      "code": "COMPSCI 330",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:333",
+      "code": "COMPSCI 333",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:334",
+      "code": "COMPSCI 334",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:335",
+      "code": "COMPSCI 335",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:342",
+      "code": "COMPSCI 342",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:344",
+      "code": "COMPSCI 344",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:345",
+      "code": "COMPSCI 345",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:350L",
+      "code": "COMPSCI 350L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:351",
+      "code": "COMPSCI 351",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:354",
+      "code": "COMPSCI 354",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:356",
+      "code": "COMPSCI 356",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:362",
+      "code": "COMPSCI 362",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:364",
+      "code": "COMPSCI 364",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:370D",
+      "code": "COMPSCI 370D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:371",
+      "code": "COMPSCI 371",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:372",
+      "code": "COMPSCI 372",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:375",
+      "code": "COMPSCI 375",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:376",
+      "code": "COMPSCI 376",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:378A",
+      "code": "COMPSCI 378A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:390",
+      "code": "COMPSCI 390",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:390A",
+      "code": "COMPSCI 390A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:391",
+      "code": "COMPSCI 391",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:393",
+      "code": "COMPSCI 393",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:394",
+      "code": "COMPSCI 394",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:408",
+      "code": "COMPSCI 408",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:434",
+      "code": "COMPSCI 434",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:445",
+      "code": "COMPSCI 445",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:474",
+      "code": "COMPSCI 474",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:COMPSCI:487",
+      "code": "COMPSCI 487",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:110L",
+      "code": "ECE 110L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:230L",
+      "code": "ECE 230L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:250D",
+      "code": "ECE 250D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:253",
+      "code": "ECE 253",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:270DL",
+      "code": "ECE 270DL",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:280L",
+      "code": "ECE 280L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:290",
+      "code": "ECE 290",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:291",
+      "code": "ECE 291",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:292",
+      "code": "ECE 292",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:311D",
+      "code": "ECE 311D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:330L",
+      "code": "ECE 330L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:331L",
+      "code": "ECE 331L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:332",
+      "code": "ECE 332",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:340L",
+      "code": "ECE 340L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:341L",
+      "code": "ECE 341L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:350L",
+      "code": "ECE 350L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:351",
+      "code": "ECE 351",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:353",
+      "code": "ECE 353",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:356",
+      "code": "ECE 356",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:364",
+      "code": "ECE 364",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:365",
+      "code": "ECE 365",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:366A",
+      "code": "ECE 366A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:370D",
+      "code": "ECE 370D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:380",
+      "code": "ECE 380",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:381",
+      "code": "ECE 381",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:382L",
+      "code": "ECE 382L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:383L",
+      "code": "ECE 383L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:384LA",
+      "code": "ECE 384LA",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:386",
+      "code": "ECE 386",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:391",
+      "code": "ECE 391",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:392",
+      "code": "ECE 392",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:393A",
+      "code": "ECE 393A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:420",
+      "code": "ECE 420",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:431",
+      "code": "ECE 431",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:449",
+      "code": "ECE 449",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:458",
+      "code": "ECE 458",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:459",
+      "code": "ECE 459",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:461",
+      "code": "ECE 461",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:461A",
+      "code": "ECE 461A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:469",
+      "code": "ECE 469",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:480",
+      "code": "ECE 480",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:483",
+      "code": "ECE 483",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:485",
+      "code": "ECE 485",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:487",
+      "code": "ECE 487",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:488",
+      "code": "ECE 488",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:489",
+      "code": "ECE 489",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:490D",
+      "code": "ECE 490D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:490L",
+      "code": "ECE 490L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:493",
+      "code": "ECE 493",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:494",
+      "code": "ECE 494",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:495",
+      "code": "ECE 495",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:496",
+      "code": "ECE 496",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:110L9",
+      "code": "ECE 110L9",
+      "eligible": false,
+      "reasons": [
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:230L9",
+      "code": "ECE 230L9",
+      "eligible": false,
+      "reasons": [
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:270L9",
+      "code": "ECE 270L9",
+      "eligible": false,
+      "reasons": [
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:ECE:280L9",
+      "code": "ECE 280L9",
+      "eligible": false,
+      "reasons": [
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:79",
+      "code": "EGR 79",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:79D",
+      "code": "EGR 79D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:79S",
+      "code": "EGR 79S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:89S",
+      "code": "EGR 89S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:90L",
+      "code": "EGR 90L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:95FS",
+      "code": "EGR 95FS",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:101L",
+      "code": "EGR 101L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:102L",
+      "code": "EGR 102L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:103L",
+      "code": "EGR 103L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:105L",
+      "code": "EGR 105L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:121L",
+      "code": "EGR 121L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:190",
+      "code": "EGR 190",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:190A",
+      "code": "EGR 190A",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:190AS",
+      "code": "EGR 190AS",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:190L",
+      "code": "EGR 190L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:190S",
+      "code": "EGR 190S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:201L",
+      "code": "EGR 201L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:206",
+      "code": "EGR 206",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:224L",
+      "code": "EGR 224L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:238L",
+      "code": "EGR 238L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:244L",
+      "code": "EGR 244L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:283",
+      "code": "EGR 283",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:290",
+      "code": "EGR 290",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:291",
+      "code": "EGR 291",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:305",
+      "code": "EGR 305",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:355",
+      "code": "EGR 355",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:390",
+      "code": "EGR 390",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:390A",
+      "code": "EGR 390A",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:390L",
+      "code": "EGR 390L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:391",
+      "code": "EGR 391",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:393",
+      "code": "EGR 393",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:424L",
+      "code": "EGR 424L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:EGR:491",
+      "code": "EGR 491",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:21",
+      "code": "MATH 21",
+      "eligible": false,
+      "reasons": [
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:22",
+      "code": "MATH 22",
+      "eligible": false,
+      "reasons": [
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:75",
+      "code": "MATH 75",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:89S",
+      "code": "MATH 89S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:105L",
+      "code": "MATH 105L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:106L",
+      "code": "MATH 106L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:111L",
+      "code": "MATH 111L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:112L",
+      "code": "MATH 112L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:122L",
+      "code": "MATH 122L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:160CN",
+      "code": "MATH 160CN",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:161FS",
+      "code": "MATH 161FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:163FS",
+      "code": "MATH 163FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:165FS",
+      "code": "MATH 165FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:166CN",
+      "code": "MATH 166CN",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:167FS",
+      "code": "MATH 167FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:181CC",
+      "code": "MATH 181CC",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:185",
+      "code": "MATH 185",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:190",
+      "code": "MATH 190",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:190L",
+      "code": "MATH 190L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:190S",
+      "code": "MATH 190S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:191",
+      "code": "MATH 191",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:202",
+      "code": "MATH 202",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:202D",
+      "code": "MATH 202D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:212",
+      "code": "MATH 212",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:212A",
+      "code": "MATH 212A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:212D",
+      "code": "MATH 212D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:216",
+      "code": "MATH 216",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:216D",
+      "code": "MATH 216D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:218D",
+      "code": "MATH 218D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:218L",
+      "code": "MATH 218L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:219",
+      "code": "MATH 219",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:221",
+      "code": "MATH 221",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:221D",
+      "code": "MATH 221D",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:222",
+      "code": "MATH 222",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:228L",
+      "code": "MATH 228L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:230",
+      "code": "MATH 230",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:230S",
+      "code": "MATH 230S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:231",
+      "code": "MATH 231",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:232S",
+      "code": "MATH 232S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:238L",
+      "code": "MATH 238L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:240",
+      "code": "MATH 240",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:242",
+      "code": "MATH 242",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:245",
+      "code": "MATH 245",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:248S",
+      "code": "MATH 248S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:260",
+      "code": "MATH 260",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:270",
+      "code": "MATH 270",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:281S",
+      "code": "MATH 281S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:282S",
+      "code": "MATH 282S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:283S",
+      "code": "MATH 283S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:290",
+      "code": "MATH 290",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:290S",
+      "code": "MATH 290S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:298",
+      "code": "MATH 298",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:304",
+      "code": "MATH 304",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:305S",
+      "code": "MATH 305S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:323S",
+      "code": "MATH 323S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:333",
+      "code": "MATH 333",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:340",
+      "code": "MATH 340",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:343",
+      "code": "MATH 343",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:353",
+      "code": "MATH 353",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:353A",
+      "code": "MATH 353A",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:356",
+      "code": "MATH 356",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:361S",
+      "code": "MATH 361S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:363",
+      "code": "MATH 363",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:371",
+      "code": "MATH 371",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:375",
+      "code": "MATH 375",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:388",
+      "code": "MATH 388",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:390",
+      "code": "MATH 390",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:391",
+      "code": "MATH 391",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:392",
+      "code": "MATH 392",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:393",
+      "code": "MATH 393",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:394",
+      "code": "MATH 394",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:401",
+      "code": "MATH 401",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:403",
+      "code": "MATH 403",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:404",
+      "code": "MATH 404",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:411",
+      "code": "MATH 411",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:412",
+      "code": "MATH 412",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:421",
+      "code": "MATH 421",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:431",
+      "code": "MATH 431",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:451S",
+      "code": "MATH 451S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:453",
+      "code": "MATH 453",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:462",
+      "code": "MATH 462",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:465",
+      "code": "MATH 465",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:466",
+      "code": "MATH 466",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:477S",
+      "code": "MATH 477S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:487",
+      "code": "MATH 487",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:490",
+      "code": "MATH 490",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:491",
+      "code": "MATH 491",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:492",
+      "code": "MATH 492",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:493",
+      "code": "MATH 493",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:494",
+      "code": "MATH 494",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:218D-1",
+      "code": "MATH 218D-1",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:218D-2",
+      "code": "MATH 218D-2",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:MATH:290-1",
+      "code": "MATH 290-1",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:25",
+      "code": "PHYSICS 25",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:26",
+      "code": "PHYSICS 26",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:89S",
+      "code": "PHYSICS 89S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:121DL",
+      "code": "PHYSICS 121DL",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:122DL",
+      "code": "PHYSICS 122DL",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:123CN",
+      "code": "PHYSICS 123CN",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:130S",
+      "code": "PHYSICS 130S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:132",
+      "code": "PHYSICS 132",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:133",
+      "code": "PHYSICS 133",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:134",
+      "code": "PHYSICS 134",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:134CN",
+      "code": "PHYSICS 134CN",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:135CN",
+      "code": "PHYSICS 135CN",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:136",
+      "code": "PHYSICS 136",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:137S",
+      "code": "PHYSICS 137S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:139S",
+      "code": "PHYSICS 139S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:141D",
+      "code": "PHYSICS 141D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:141L",
+      "code": "PHYSICS 141L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:141LA",
+      "code": "PHYSICS 141LA",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:142L",
+      "code": "PHYSICS 142L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:142LA",
+      "code": "PHYSICS 142LA",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:151L",
+      "code": "PHYSICS 151L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:152L",
+      "code": "PHYSICS 152L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:161D",
+      "code": "PHYSICS 161D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:162D",
+      "code": "PHYSICS 162D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:163D",
+      "code": "PHYSICS 163D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:164L",
+      "code": "PHYSICS 164L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:165L",
+      "code": "PHYSICS 165L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:174",
+      "code": "PHYSICS 174",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:175",
+      "code": "PHYSICS 175",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:190",
+      "code": "PHYSICS 190",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:190A",
+      "code": "PHYSICS 190A",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:190S",
+      "code": "PHYSICS 190S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:264DL",
+      "code": "PHYSICS 264DL",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:305",
+      "code": "PHYSICS 305",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:320L",
+      "code": "PHYSICS 320L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:346",
+      "code": "PHYSICS 346",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:361",
+      "code": "PHYSICS 361",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:362D",
+      "code": "PHYSICS 362D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:363D",
+      "code": "PHYSICS 363D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:364L",
+      "code": "PHYSICS 364L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:365L",
+      "code": "PHYSICS 365L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:371L",
+      "code": "PHYSICS 371L",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:380",
+      "code": "PHYSICS 380",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:385",
+      "code": "PHYSICS 385",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:390A",
+      "code": "PHYSICS 390A",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:414",
+      "code": "PHYSICS 414",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:415",
+      "code": "PHYSICS 415",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:417S",
+      "code": "PHYSICS 417S",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:464",
+      "code": "PHYSICS 464",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:465",
+      "code": "PHYSICS 465",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:491",
+      "code": "PHYSICS 491",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:493",
+      "code": "PHYSICS 493",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:495",
+      "code": "PHYSICS 495",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:131-1",
+      "code": "PHYSICS 131-1",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:141L9",
+      "code": "PHYSICS 141L9",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:142L9",
+      "code": "PHYSICS 142L9",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:142L9D",
+      "code": "PHYSICS 142L9D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:151L9",
+      "code": "PHYSICS 151L9",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:151L9D",
+      "code": "PHYSICS 151L9D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:152L9",
+      "code": "PHYSICS 152L9",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject",
+        "Standalone lab-component suffix L9"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:152L9D",
+      "code": "PHYSICS 152L9D",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:PHYSICS:190S-1",
+      "code": "PHYSICS 190S-1",
+      "eligible": false,
+      "reasons": [
+        "Supporting preparation subject"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:20",
+      "code": "STA 20",
+      "eligible": false,
+      "reasons": [
+        "Transfer-only record"
+      ],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:101L",
+      "code": "STA 101L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:101LA",
+      "code": "STA 101LA",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:102L",
+      "code": "STA 102L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:102LA",
+      "code": "STA 102LA",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:110FS",
+      "code": "STA 110FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:113FS",
+      "code": "STA 113FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:115FS",
+      "code": "STA 115FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:119FS",
+      "code": "STA 119FS",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:190",
+      "code": "STA 190",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:198CNL",
+      "code": "STA 198CNL",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:198L",
+      "code": "STA 198L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:199CCL",
+      "code": "STA 199CCL",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:210L",
+      "code": "STA 210L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:221L",
+      "code": "STA 221L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:230",
+      "code": "STA 230",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:230S",
+      "code": "STA 230S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:231",
+      "code": "STA 231",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:240L",
+      "code": "STA 240L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:291",
+      "code": "STA 291",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:310L",
+      "code": "STA 310L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:313L",
+      "code": "STA 313L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:314",
+      "code": "STA 314",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:322",
+      "code": "STA 322",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:323L",
+      "code": "STA 323L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:325L",
+      "code": "STA 325L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:332",
+      "code": "STA 332",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:340",
+      "code": "STA 340",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:344L",
+      "code": "STA 344L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:345",
+      "code": "STA 345",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:360L",
+      "code": "STA 360L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:391",
+      "code": "STA 391",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:393",
+      "code": "STA 393",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:402L",
+      "code": "STA 402L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:410SL",
+      "code": "STA 410SL",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:440L",
+      "code": "STA 440L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:444L",
+      "code": "STA 444L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:450L",
+      "code": "STA 450L",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:465",
+      "code": "STA 465",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:470S",
+      "code": "STA 470S",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:490",
+      "code": "STA 490",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:491",
+      "code": "STA 491",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    },
+    {
+      "course_id": "course:STA:493",
+      "code": "STA 493",
+      "eligible": true,
+      "reasons": [],
+      "graduate": false
+    }
+  ]
+}

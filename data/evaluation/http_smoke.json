@@ -1,0 +1,1405 @@
+{
+  "status": "passed",
+  "catalog_count": 367,
+  "semantic": true,
+  "first": {
+    "results": [
+      {
+        "course": {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "subject": "COMPSCI",
+          "number": "310",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0327869,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1376",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "subject": "ECE",
+          "number": "353",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0322581,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1859",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "subject": "COMPSCI",
+          "number": "210D",
+          "title": "Introduction to Computer Systems",
+          "description": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.031746,
+        "lexical_score": 0.14917,
+        "semantic_score": 0.54929,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, systems. ",
+          "quote": "It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency.",
+          "source_id": "csv-1354",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "subject": "ECE",
+          "number": "250D",
+          "title": "Computer Architecture",
+          "description": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0310096,
+        "lexical_score": 0.08848,
+        "semantic_score": 0.33395,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "COMPSCI 201.  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, systems. ",
+          "quote": "Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces.",
+          "source_id": "csv-1844",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "subject": "COMPSCI",
+          "number": "350L",
+          "title": "Digital Systems",
+          "description": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0270715,
+        "lexical_score": 0.03255,
+        "semantic_score": 0.21383,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: systems. ",
+          "quote": "Design and implementation of combinational and sequential digital systems with special attention to digital computers.",
+          "source_id": "csv-1389",
+          "api_status": "disabled"
+        }
+      }
+    ],
+    "coverage": [
+      "CS: selected Fall 2026 requirement mappings active."
+    ],
+    "supported": [
+      {
+        "code": "COMPSCI 201",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      },
+      {
+        "code": "COMPSCI 250D",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      }
+    ],
+    "latency_ms": 119.98,
+    "method": "hybrid"
+  },
+  "after_completion": {
+    "results": [
+      {
+        "course": {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "subject": "ECE",
+          "number": "353",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0327869,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1859",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "subject": "COMPSCI",
+          "number": "210D",
+          "title": "Introduction to Computer Systems",
+          "description": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0322581,
+        "lexical_score": 0.14917,
+        "semantic_score": 0.54929,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, systems. ",
+          "quote": "It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency.",
+          "source_id": "csv-1354",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "subject": "ECE",
+          "number": "250D",
+          "title": "Computer Architecture",
+          "description": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.031498,
+        "lexical_score": 0.08848,
+        "semantic_score": 0.33395,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "COMPSCI 201.  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, systems. ",
+          "quote": "Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces.",
+          "source_id": "csv-1844",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "subject": "COMPSCI",
+          "number": "350L",
+          "title": "Digital Systems",
+          "description": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0274436,
+        "lexical_score": 0.03255,
+        "semantic_score": 0.21383,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: systems. ",
+          "quote": "Design and implementation of combinational and sequential digital systems with special attention to digital computers.",
+          "source_id": "csv-1389",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1340",
+          "code": "COMPSCI 103L",
+          "subject": "COMPSCI",
+          "number": "103L",
+          "title": "Computing and the Brain",
+          "description": "Introductory programming based on problems in neuroscience. Provides foundational skills for using computers to collect and analyze neuroscience data. Study of how computational processes are implemented by information-processing entities: both brains and computers. Python programming to generate sensory stimuli and collect/analyze behavioral and neural data. Scientific and Software Engineering best practices for conducting and verifying neuroscience experiments. Not open to students who have taken Computer Science 101. Prerequisite: Neuroscience 101/Psychology 106 or Neuroscience 102/Psychology 107.",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1340",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1340,
+            "excerpt": "Introductory programming based on problems in neuroscience. Provides foundational skills for using computers to collect and analyze neuroscience data. Study of how computational processes are implemented by information-processing entities: both brains and computers. Python programming to generate sensory stimuli and collect/analyze behavioral and neural data. Scientific and Software Engineering best practices for conducting and verifying neuroscience experiments. Not open to students who have taken Computer Science 101. Prerequisite: Neuroscience 101/Psychology 106 or Neuroscience 102/Psychology 107.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0273641,
+        "lexical_score": 0.0339,
+        "semantic_score": 0.20904,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Neuroscience 101/Psychology 106 or Neuroscience 102/Psychology 107.",
+          "source": {
+            "id": "csv-1340",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1340,
+            "excerpt": "Introductory programming based on problems in neuroscience. Provides foundational skills for using computers to collect and analyze neuroscience data. Study of how computational processes are implemented by information-processing entities: both brains and computers. Python programming to generate sensory stimuli and collect/analyze behavioral and neural data. Scientific and Software Engineering best practices for conducting and verifying neuroscience experiments. Not open to students who have taken Computer Science 101. Prerequisite: Neuroscience 101/Psychology 106 or Neuroscience 102/Psychology 107.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: processes. ",
+          "quote": "Study of how computational processes are implemented by information-processing entities: both brains and computers.",
+          "source_id": "csv-1340",
+          "api_status": "disabled"
+        }
+      }
+    ],
+    "coverage": [
+      "CS: selected Fall 2026 requirement mappings active."
+    ],
+    "supported": [
+      {
+        "code": "COMPSCI 201",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      },
+      {
+        "code": "COMPSCI 250D",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      },
+      {
+        "code": "COMPSCI 310",
+        "matches": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      }
+    ],
+    "latency_ms": 6.18,
+    "method": "hybrid"
+  },
+  "comparison": [
+    {
+      "course": {
+        "id": "csv-1376",
+        "code": "COMPSCI 310",
+        "subject": "COMPSCI",
+        "number": "310",
+        "title": "Introduction to Operating Systems",
+        "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+        "grading": "Graded",
+        "typical": "Fall Only",
+        "candidate": true,
+        "source": {
+          "id": "csv-1376",
+          "filename": "courses-report.2026-12-04.csv",
+          "row": 1376,
+          "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "cohort": "Not specified in CSV"
+        }
+      },
+      "prerequisite": {
+        "status": "Appears satisfied",
+        "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+        "source": {
+          "id": "csv-1376",
+          "filename": "courses-report.2026-12-04.csv",
+          "row": 1376,
+          "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "cohort": "Not specified in CSV"
+        }
+      },
+      "requirements": [
+        {
+          "id": "cs-systems",
+          "program": "CS",
+          "title": "CS systems option",
+          "courses": [
+            "COMPSCI 310",
+            "COMPSCI 510",
+            "COMPSCI 316",
+            "COMPSCI 516",
+            "COMPSCI 345",
+            "COMPSCI 350L",
+            "COMPSCI 550",
+            "COMPSCI 351",
+            "COMPSCI 581",
+            "COMPSCI 356",
+            "COMPSCI 514",
+            "COMPSCI 512"
+          ],
+          "min_year": 2026,
+          "max_year": 2026,
+          "source": {
+            "id": "cs-p2",
+            "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+            "page": 2,
+            "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+            "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+            "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+          }
+        }
+      ]
+    },
+    {
+      "course": {
+        "id": "csv-1859",
+        "code": "ECE 353",
+        "subject": "ECE",
+        "number": "353",
+        "title": "Introduction to Operating Systems",
+        "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+        "grading": "Graded",
+        "typical": "Fall Only",
+        "candidate": true,
+        "source": {
+          "id": "csv-1859",
+          "filename": "courses-report.2026-12-04.csv",
+          "row": 1859,
+          "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "cohort": "Not specified in CSV"
+        }
+      },
+      "prerequisite": {
+        "status": "Appears satisfied",
+        "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+        "source": {
+          "id": "csv-1859",
+          "filename": "courses-report.2026-12-04.csv",
+          "row": 1859,
+          "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "cohort": "Not specified in CSV"
+        }
+      },
+      "requirements": []
+    }
+  ],
+  "older_cohort": {
+    "results": [
+      {
+        "course": {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "subject": "COMPSCI",
+          "number": "310",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0327869,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1376",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "subject": "ECE",
+          "number": "353",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0322581,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1859",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "subject": "COMPSCI",
+          "number": "210D",
+          "title": "Introduction to Computer Systems",
+          "description": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.031746,
+        "lexical_score": 0.14917,
+        "semantic_score": 0.54929,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, systems. ",
+          "quote": "It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency.",
+          "source_id": "csv-1354",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "subject": "ECE",
+          "number": "250D",
+          "title": "Computer Architecture",
+          "description": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0310096,
+        "lexical_score": 0.08848,
+        "semantic_score": 0.33395,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "COMPSCI 201.  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, systems. ",
+          "quote": "Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces.",
+          "source_id": "csv-1844",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "subject": "COMPSCI",
+          "number": "350L",
+          "title": "Digital Systems",
+          "description": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.0270715,
+        "lexical_score": 0.03255,
+        "semantic_score": 0.21383,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: systems. ",
+          "quote": "Design and implementation of combinational and sequential digital systems with special attention to digital computers.",
+          "source_id": "csv-1389",
+          "api_status": "disabled"
+        }
+      }
+    ],
+    "coverage": [
+      "CS: definitive mappings disabled. Supplied revised rules explicitly cover Fall 2026 entrants; older rules are elsewhere and future applicability is unverified."
+    ],
+    "supported": [],
+    "latency_ms": 5.89,
+    "method": "hybrid"
+  },
+  "neural": {
+    "results": [
+      {
+        "course": {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "subject": "COMPSCI",
+          "number": "310",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.9957852,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1376",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "subject": "ECE",
+          "number": "353",
+          "title": "Introduction to Operating Systems",
+          "description": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.9956898,
+        "lexical_score": 0.34473,
+        "semantic_score": 0.55185,
+        "prerequisite": {
+          "status": "Appears satisfied",
+          "detail": "(COMPSCI 201 AND (COMPSCI 210D OR COMPSCI 250D OR ECE 250D)).  Exact catalog IDs only; unlisted equivalencies need review.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, processes, systems. ",
+          "quote": "Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms.",
+          "source_id": "csv-1859",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "subject": "COMPSCI",
+          "number": "210D",
+          "title": "Introduction to Computer Systems",
+          "description": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+          "grading": "Graded",
+          "typical": "Fall and/or Spring",
+          "candidate": true,
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.9321944,
+        "lexical_score": 0.14917,
+        "semantic_score": 0.54929,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Computer Science 201.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: memory, operating, systems. ",
+          "quote": "It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency.",
+          "source_id": "csv-1354",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "subject": "COMPSCI",
+          "number": "350L",
+          "title": "Digital Systems",
+          "description": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "grading": "Graded",
+          "typical": "Spring Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.7928178,
+        "lexical_score": 0.03255,
+        "semantic_score": 0.21383,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "source": {
+            "id": "csv-1389",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [
+          {
+            "id": "cs-systems",
+            "program": "CS",
+            "title": "CS systems option",
+            "courses": [
+              "COMPSCI 310",
+              "COMPSCI 510",
+              "COMPSCI 316",
+              "COMPSCI 516",
+              "COMPSCI 345",
+              "COMPSCI 350L",
+              "COMPSCI 550",
+              "COMPSCI 351",
+              "COMPSCI 581",
+              "COMPSCI 356",
+              "COMPSCI 514",
+              "COMPSCI 512"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p2",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 2,
+              "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: systems. ",
+          "quote": "Design and implementation of combinational and sequential digital systems with special attention to digital computers.",
+          "source_id": "csv-1389",
+          "api_status": "disabled"
+        }
+      },
+      {
+        "course": {
+          "id": "csv-1878",
+          "code": "ECE 459",
+          "subject": "ECE",
+          "number": "459",
+          "title": "Introduction to Embedded Systems",
+          "description": "An introduction to hardware/software codesign of embedded computer systems. Structured programming techniques for high and low level programs. Hardware interfacing strategies for sensors, actuators, and displays. Detailed study of Motorola 68HC11 and 68HC12 microcomputers as applied to embedded system development. Hardware and simulation laboratory exercises with 68HC11 and 68HC12 development boards. Major design project. Prerequisite: ECE 230L and 250D and 270DL and 280L and (ECE 350L, 331L, or 330L) and (Mathematics 353 or 356) and (Physics 152L or 26) and (Chemistry 101DL, 20, or 21) and (Statistical Science 130, Mathematics 230, ECE 555, ECE 380, Statistical Science 240L, Engineering 238L, or Mathematics 340).",
+          "grading": "Graded",
+          "typical": "Fall Only",
+          "candidate": true,
+          "source": {
+            "id": "csv-1878",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1878,
+            "excerpt": "An introduction to hardware/software codesign of embedded computer systems. Structured programming techniques for high and low level programs. Hardware interfacing strategies for sensors, actuators, and displays. Detailed study of Motorola 68HC11 and 68HC12 microcomputers as applied to embedded system development. Hardware and simulation laboratory exercises with 68HC11 and 68HC12 development boards. Major design project. Prerequisite: ECE 230L and 250D and 270DL and 280L and (ECE 350L, 331L, or 330L) and (Mathematics 353 or 356) and (Physics 152L or 26) and (Chemistry 101DL, 20, or 21) and (Statistical Science 130, Mathematics 230, ECE 555, ECE 380, Statistical Science 240L, Engineering 238L, or Mathematics 340).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "score": 0.7919304,
+        "lexical_score": 0.02324,
+        "semantic_score": 0.25285,
+        "prerequisite": {
+          "status": "Needs verification",
+          "detail": "Catalog condition is not encoded as a complete rule: Prerequisite: ECE 230L and 250D and 270DL and 280L and (ECE 350L, 331L, or 330L) and (Mathematics 353 or 356) and (Physics 152L or 26) and (Chemistry 101DL, 20, or 21) and (Statistical Science 130, Mathematics 230, ECE 555, ECE 380, Statistical Science 240L, Engineering 238L, or Mathematics 340).",
+          "source": {
+            "id": "csv-1878",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1878,
+            "excerpt": "An introduction to hardware/software codesign of embedded computer systems. Structured programming techniques for high and low level programs. Hardware interfacing strategies for sensors, actuators, and displays. Detailed study of Motorola 68HC11 and 68HC12 microcomputers as applied to embedded system development. Hardware and simulation laboratory exercises with 68HC11 and 68HC12 development boards. Major design project. Prerequisite: ECE 230L and 250D and 270DL and 280L and (ECE 350L, 331L, or 330L) and (Mathematics 353 or 356) and (Physics 152L or 26) and (Chemistry 101DL, 20, or 21) and (Statistical Science 130, Mathematics 230, ECE 555, ECE 380, Statistical Science 240L, Engineering 238L, or Mathematics 340).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        "requirements": [],
+        "explanation": {
+          "label": "Evidence-based explanation (deterministic)",
+          "text": "Shared goal terms: systems. ",
+          "quote": "An introduction to hardware/software codesign of embedded computer systems.",
+          "source_id": "csv-1878",
+          "api_status": "disabled"
+        }
+      }
+    ],
+    "coverage": [
+      "CS: selected Fall 2026 requirement mappings active."
+    ],
+    "supported": [
+      {
+        "code": "COMPSCI 201",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      },
+      {
+        "code": "COMPSCI 250D",
+        "matches": [
+          {
+            "id": "cs-core",
+            "program": "CS",
+            "title": "CS core: selected explicit courses",
+            "courses": [
+              "COMPSCI 201",
+              "COMPSCI 230",
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "COMPSCI 330"
+            ],
+            "min_year": 2026,
+            "max_year": 2026,
+            "source": {
+              "id": "cs-p1",
+              "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+              "page": 1,
+              "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+              "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+              "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+            }
+          }
+        ]
+      }
+    ],
+    "latency_ms": 8.64,
+    "method": "neural"
+  },
+  "health": {
+    "status": "ok",
+    "semantic": true,
+    "neural": true
+  },
+  "scope": "Actual HTTP health, catalog, HTML, hybrid/neural recommendation, completed exclusion, comparison and cohort gates. Browser rendering/localStorage not verified by this script."
+}

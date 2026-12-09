@@ -1,0 +1,7 @@
+# Tested together on Python 3.14.7. Use Python 3.12–3.14 with available wheels.
+pypdf==7.2.0
+numpy==2.5.5
+scikit-learn==1.9.1
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.26.0

@@ -1,0 +1,578 @@
+[
+  {
+    "query_id": "test-systems",
+    "method": "lexical",
+    "ndcg": 1.0,
+    "ranking": [
+      {
+        "id": "csv-1376",
+        "code": "COMPSCI 310",
+        "score": 0.1957848
+      },
+      {
+        "id": "csv-1859",
+        "code": "ECE 353",
+        "score": 0.1957848
+      },
+      {
+        "id": "csv-1354",
+        "code": "COMPSCI 210D",
+        "score": 0.1299158
+      },
+      {
+        "id": "csv-1865",
+        "code": "ECE 380",
+        "score": 0.0753941
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.0668704
+      }
+    ]
+  },
+  {
+    "query_id": "test-data",
+    "method": "lexical",
+    "ndcg": 0.8838695436828513,
+    "ranking": [
+      {
+        "id": "csv-1378",
+        "code": "COMPSCI 316D",
+        "score": 0.1549994
+      },
+      {
+        "id": "csv-1377",
+        "code": "COMPSCI 316",
+        "score": 0.153268
+      },
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.0988052
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.0755268
+      },
+      {
+        "id": "csv-1346",
+        "code": "COMPSCI 174CN",
+        "score": 0.0719879
+      }
+    ]
+  },
+  {
+    "query_id": "test-language",
+    "method": "lexical",
+    "ndcg": 0.9505808121311283,
+    "ranking": [
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.1691256
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.1659874
+      },
+      {
+        "id": "csv-1399",
+        "code": "COMPSCI 376",
+        "score": 0.1509684
+      },
+      {
+        "id": "csv-1398",
+        "code": "COMPSCI 375",
+        "score": 0.149385
+      },
+      {
+        "id": "csv-1397",
+        "code": "COMPSCI 372",
+        "score": 0.1398272
+      }
+    ]
+  },
+  {
+    "query_id": "test-hardware",
+    "method": "lexical",
+    "ndcg": 0.7428223494387413,
+    "ranking": [
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.1817675
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.1817675
+      },
+      {
+        "id": "csv-1853",
+        "code": "ECE 331L",
+        "score": 0.1157135
+      },
+      {
+        "id": "csv-1883",
+        "code": "ECE 483",
+        "score": 0.0939752
+      },
+      {
+        "id": "csv-1843",
+        "code": "ECE 230L",
+        "score": 0.0816657
+      }
+    ]
+  },
+  {
+    "query_id": "test-ambiguous",
+    "method": "lexical",
+    "ndcg": 0.0,
+    "ranking": [
+      {
+        "id": "csv-1878",
+        "code": "ECE 459",
+        "score": 0.1186677
+      },
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.0757947
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.0757947
+      },
+      {
+        "id": "csv-1340",
+        "code": "COMPSCI 103L",
+        "score": 0.0642815
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.0604865
+      }
+    ]
+  },
+  {
+    "query_id": "test-unsupported",
+    "method": "lexical",
+    "ndcg": 0,
+    "ranking": [
+      {
+        "id": "csv-1332",
+        "code": "COMPSCI 89S",
+        "score": 0.1363872
+      },
+      {
+        "id": "csv-1350",
+        "code": "COMPSCI 190FS",
+        "score": 0.0992907
+      },
+      {
+        "id": "csv-1383",
+        "code": "COMPSCI 333",
+        "score": 0.092061
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.0448854
+      },
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.0402995
+      }
+    ]
+  },
+  {
+    "query_id": "test-systems",
+    "method": "semantic",
+    "ndcg": 1.0,
+    "ranking": [
+      {
+        "id": "csv-1376",
+        "code": "COMPSCI 310",
+        "score": 0.5405527
+      },
+      {
+        "id": "csv-1859",
+        "code": "ECE 353",
+        "score": 0.5405527
+      },
+      {
+        "id": "csv-1354",
+        "code": "COMPSCI 210D",
+        "score": 0.5343451
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.3922725
+      },
+      {
+        "id": "csv-1373",
+        "code": "COMPSCI 290S",
+        "score": 0.3122321
+      }
+    ]
+  },
+  {
+    "query_id": "test-data",
+    "method": "semantic",
+    "ndcg": 0.9838988741111756,
+    "ranking": [
+      {
+        "id": "csv-1378",
+        "code": "COMPSCI 316D",
+        "score": 0.6657599
+      },
+      {
+        "id": "csv-1377",
+        "code": "COMPSCI 316",
+        "score": 0.659806
+      },
+      {
+        "id": "csv-1339",
+        "code": "COMPSCI 102L",
+        "score": 0.3842737
+      },
+      {
+        "id": "csv-1355",
+        "code": "COMPSCI 216",
+        "score": 0.3830872
+      },
+      {
+        "id": "csv-1375",
+        "code": "COMPSCI 308",
+        "score": 0.3621089
+      }
+    ]
+  },
+  {
+    "query_id": "test-language",
+    "method": "semantic",
+    "ndcg": 0.9505808121311283,
+    "ranking": [
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.6661974
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.6201103
+      },
+      {
+        "id": "csv-1399",
+        "code": "COMPSCI 376",
+        "score": 0.5550271
+      },
+      {
+        "id": "csv-1398",
+        "code": "COMPSCI 375",
+        "score": 0.4839489
+      },
+      {
+        "id": "csv-1373",
+        "code": "COMPSCI 290S",
+        "score": 0.414784
+      }
+    ]
+  },
+  {
+    "query_id": "test-hardware",
+    "method": "semantic",
+    "ndcg": 1.0,
+    "ranking": [
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.6730419
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.6730419
+      },
+      {
+        "id": "csv-1364",
+        "code": "COMPSCI 250D",
+        "score": 0.5189078
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.5189078
+      },
+      {
+        "id": "csv-1878",
+        "code": "ECE 459",
+        "score": 0.5021327
+      }
+    ]
+  },
+  {
+    "query_id": "test-ambiguous",
+    "method": "semantic",
+    "ndcg": 0.5531464700081438,
+    "ranking": [
+      {
+        "id": "csv-1364",
+        "code": "COMPSCI 250D",
+        "score": 0.4376305
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.4376305
+      },
+      {
+        "id": "csv-1878",
+        "code": "ECE 459",
+        "score": 0.4197294
+      },
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.4063954
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.4063954
+      }
+    ]
+  },
+  {
+    "query_id": "test-unsupported",
+    "method": "semantic",
+    "ndcg": 0,
+    "ranking": [
+      {
+        "id": "csv-1405",
+        "code": "COMPSCI 394",
+        "score": 0.2982187
+      },
+      {
+        "id": "csv-1359",
+        "code": "COMPSCI 232",
+        "score": 0.2740158
+      },
+      {
+        "id": "csv-1332",
+        "code": "COMPSCI 89S",
+        "score": 0.2622003
+      },
+      {
+        "id": "csv-1849",
+        "code": "ECE 291",
+        "score": 0.2564175
+      },
+      {
+        "id": "csv-1850",
+        "code": "ECE 292",
+        "score": 0.2564175
+      }
+    ]
+  },
+  {
+    "query_id": "test-systems",
+    "method": "hybrid",
+    "ndcg": 1.0,
+    "ranking": [
+      {
+        "id": "csv-1376",
+        "code": "COMPSCI 310",
+        "score": 0.0327869
+      },
+      {
+        "id": "csv-1859",
+        "code": "ECE 353",
+        "score": 0.0322581
+      },
+      {
+        "id": "csv-1354",
+        "code": "COMPSCI 210D",
+        "score": 0.031746
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.0310096
+      },
+      {
+        "id": "csv-1843",
+        "code": "ECE 230L",
+        "score": 0.0279124
+      }
+    ]
+  },
+  {
+    "query_id": "test-data",
+    "method": "hybrid",
+    "ndcg": 1.0,
+    "ranking": [
+      {
+        "id": "csv-1378",
+        "code": "COMPSCI 316D",
+        "score": 0.0327869
+      },
+      {
+        "id": "csv-1377",
+        "code": "COMPSCI 316",
+        "score": 0.0322581
+      },
+      {
+        "id": "csv-1355",
+        "code": "COMPSCI 216",
+        "score": 0.0299107
+      },
+      {
+        "id": "csv-1339",
+        "code": "COMPSCI 102L",
+        "score": 0.0285312
+      },
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.0277778
+      }
+    ]
+  },
+  {
+    "query_id": "test-language",
+    "method": "hybrid",
+    "ndcg": 0.9505808121311283,
+    "ranking": [
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.0327869
+      },
+      {
+        "id": "csv-1347",
+        "code": "COMPSCI 178A",
+        "score": 0.0322581
+      },
+      {
+        "id": "csv-1399",
+        "code": "COMPSCI 376",
+        "score": 0.031746
+      },
+      {
+        "id": "csv-1398",
+        "code": "COMPSCI 375",
+        "score": 0.03125
+      },
+      {
+        "id": "csv-1397",
+        "code": "COMPSCI 372",
+        "score": 0.03031
+      }
+    ]
+  },
+  {
+    "query_id": "test-hardware",
+    "method": "hybrid",
+    "ndcg": 0.9244875304510924,
+    "ranking": [
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.0327869
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.0322581
+      },
+      {
+        "id": "csv-1364",
+        "code": "COMPSCI 250D",
+        "score": 0.0310245
+      },
+      {
+        "id": "csv-1844",
+        "code": "ECE 250D",
+        "score": 0.0305504
+      },
+      {
+        "id": "csv-1887",
+        "code": "ECE 489",
+        "score": 0.0298574
+      }
+    ]
+  },
+  {
+    "query_id": "test-ambiguous",
+    "method": "hybrid",
+    "ndcg": 0.0,
+    "ranking": [
+      {
+        "id": "csv-1878",
+        "code": "ECE 459",
+        "score": 0.0322665
+      },
+      {
+        "id": "csv-1389",
+        "code": "COMPSCI 350L",
+        "score": 0.031754
+      },
+      {
+        "id": "csv-1857",
+        "code": "ECE 350L",
+        "score": 0.0312576
+      },
+      {
+        "id": "csv-1887",
+        "code": "ECE 489",
+        "score": 0.029236
+      },
+      {
+        "id": "csv-1375",
+        "code": "COMPSCI 308",
+        "score": 0.0291986
+      }
+    ]
+  },
+  {
+    "query_id": "test-unsupported",
+    "method": "hybrid",
+    "ndcg": 0,
+    "ranking": [
+      {
+        "id": "csv-1332",
+        "code": "COMPSCI 89S",
+        "score": 0.0322665
+      },
+      {
+        "id": "csv-1383",
+        "code": "COMPSCI 333",
+        "score": 0.0290309
+      },
+      {
+        "id": "csv-1874",
+        "code": "ECE 420",
+        "score": 0.0288501
+      },
+      {
+        "id": "csv-1400",
+        "code": "COMPSCI 378A",
+        "score": 0.0278846
+      },
+      {
+        "id": "csv-1350",
+        "code": "COMPSCI 190FS",
+        "score": 0.0274927
+      }
+    ]
+  }
+]

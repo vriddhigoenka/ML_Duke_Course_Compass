@@ -1,0 +1,42 @@
+{
+  "seed": 20261204,
+  "configs": [
+    {
+      "id": "small",
+      "hidden": [
+        8,
+        4
+      ],
+      "lr": 0.01,
+      "dropout": 0.0,
+      "weight_decay": 0.0
+    },
+    {
+      "id": "medium",
+      "hidden": [
+        16,
+        8
+      ],
+      "lr": 0.003,
+      "dropout": 0.1,
+      "weight_decay": 0.001
+    },
+    {
+      "id": "wide",
+      "hidden": [
+        32,
+        16
+      ],
+      "lr": 0.001,
+      "dropout": 0.2,
+      "weight_decay": 0.01
+    }
+  ],
+  "max_epochs": 150,
+  "patience": 25,
+  "batch_size": 64,
+  "loss": "BCEWithLogitsLoss; targets = catalog grade / 3",
+  "selection": "Highest validation nDCG@5; ties use lower validation loss, then earlier epoch. Test opened only after selection.",
+  "protocol": "Fit scalers only on explicitly judged training pairs. Do not use unjudged courses as training negatives. Same 131 candidates and completion exclusions for all ranked comparisons. No term bonus.",
+  "human_review": "Review subset is audit only. Corrections create a separately versioned dataset/run, never silently overwrite this frozen experiment."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "small",
+  "hidden": [
+    8,
+    4
+  ],
+  "lr": 0.01,
+  "dropout": 0.0,
+  "weight_decay": 0.0,
+  "best_epoch": 65,
+  "epochs_run": 90,
+  "validation_ndcg": 0.8277579149300699,
+  "validation_loss": 0.3263210654258728,
+  "parameters": 97,
+  "feature_names": [
+    "semantic_cosine",
+    "tfidf_cosine",
+    "title_goal_coverage",
+    "description_goal_coverage",
+    "lexical_rank_percentile",
+    "semantic_rank_percentile"
+  ],
+  "corpus_sha256": "87db8ac0f5817de4ff70aeece3c64e42a48b1581c28d0b80375af7805159e5d6",
+  "weights_sha256": "3b844eec8b3b6904fc9348cf4d4dec990d2214aaccf98bcf6c276e1726186205",
+  "dataset_hashes": {
+    "train.json": "d55276515d77b44e348ea5e703446361bf05079eadfc9aca1dbf3a2ab217be0d",
+    "validation.json": "954c14123fb7c98e0f5b931c470c5427f7c609c22a4db2808ca8c28fea4884d2",
+    "test.json": "946f9f9d7ff2933b96e44e6a57b4ac88673f779c45f5850b77903bb8ab4aebd5"
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "seed": 20261204,
+  "trained_at": "2026-12-05T00:42:08.935233+00:00",
+  "label_provenance": "AI-authored; human audit pending; not expert truth",
+  "selection": "Validation-only; test file not opened by training module",
+  "prediction": "Bounded relevance score, not calibrated probability or eligibility"
+}

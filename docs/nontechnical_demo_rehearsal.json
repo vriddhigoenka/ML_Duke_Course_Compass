@@ -1,0 +1,562 @@
+{
+  "scope": "Actual local HTTP rehearsal of specified profiles; not browser visual QA, a new held-out evaluation, or promised course availability.",
+  "scenarios": [
+    {
+      "name": "initial",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to learn supervised machine learning and build predictive models.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 371",
+          "title": "Elements of Machine Learning",
+          "prerequisite": "Appears satisfied",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "COMPSCI 372",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "ECE 386",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 474",
+          "title": "Data Science Competition",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 171CN",
+          "title": "Learning how to Learn with AI",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "completed_371",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201",
+          "COMPSCI 371"
+        ],
+        "goal": "I want to learn supervised machine learning and build predictive models.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 372",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "ECE 386",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 474",
+          "title": "Data Science Competition",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 171CN",
+          "title": "Learning how to Learn with AI",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 370D",
+          "title": "Introduction to Artificial Intelligence",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "older_cohort",
+      "profile": {
+        "major": "CS",
+        "year": 2024,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to learn supervised machine learning and build predictive models.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 371",
+          "title": "Elements of Machine Learning",
+          "prerequisite": "Appears satisfied",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 372",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "ECE 386",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 474",
+          "title": "Data Science Competition",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 171CN",
+          "title": "Learning how to Learn with AI",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: definitive mappings disabled. Supplied revised rules explicitly cover Fall 2026 entrants; older rules are elsewhere and future applicability is unverified."
+      ]
+    },
+    {
+      "name": "quant-researcher",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to study probability, Bayesian inference, statistical learning and numerical methods for fitting predictive models to data. My goal is quantitative research in finance, with rigorous experiment design and out-of-sample evaluation.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "ECE 480",
+          "title": "Applied Probability for Statistical Learning",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 320D",
+          "title": "Numerical Data Analysis and Methods",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 116",
+          "title": "Foundations of Data Science",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 371",
+          "title": "Elements of Machine Learning",
+          "prerequisite": "Appears satisfied",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "COMPSCI 474",
+          "title": "Data Science Competition",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "quant-developer",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to prepare for quantitative development: implement efficient algorithms, database-backed data processing, concurrent programs, operating systems and networking. I want to build reliable software infrastructure for systematic trading.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": [
+            "CS systems option"
+          ]
+        },
+        {
+          "code": "COMPSCI 310",
+          "title": "Introduction to Operating Systems",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": [
+            "CS systems option"
+          ]
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "forward-deployed-engineer",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to prepare for forward-deployed engineering: understand client needs, turn ambiguous business problems into working software, integrate databases and data pipelines, test systems, and deliver maintainable applications with real users.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 408",
+          "title": "Delivering Software: From Concept to Client",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": [
+            "CS systems option"
+          ]
+        },
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "quant_developer_interests_term",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to prepare for quantitative development: implement efficient algorithms, database-backed data processing, concurrent programs, operating systems and networking. I want to build reliable software infrastructure for systematic trading.",
+        "interests": [
+          "systems"
+        ],
+        "term": "Fall",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": [
+            "CS systems option"
+          ]
+        },
+        {
+          "code": "COMPSCI 310",
+          "title": "Introduction to Operating Systems",
+          "prerequisite": "Known prerequisites missing",
+          "requirements": [
+            "CS systems option"
+          ]
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "quant_developer_prepared",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201",
+          "COMPSCI 250D"
+        ],
+        "goal": "I want to prepare for quantitative development: implement efficient algorithms, database-backed data processing, concurrent programs, operating systems and networking. I want to build reliable software infrastructure for systematic trading.",
+        "interests": [
+          "systems"
+        ],
+        "term": "Fall",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Appears satisfied",
+          "requirements": [
+            "CS systems option"
+          ]
+        },
+        {
+          "code": "COMPSCI 310",
+          "title": "Introduction to Operating Systems",
+          "prerequisite": "Appears satisfied",
+          "requirements": [
+            "CS systems option"
+          ]
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "neural_initial",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201"
+        ],
+        "goal": "I want to learn supervised machine learning and build predictive models.",
+        "interests": [],
+        "term": "",
+        "method": "neural"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 371",
+          "title": "Elements of Machine Learning",
+          "prerequisite": "Appears satisfied",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "COMPSCI 372",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": [
+            "CS AI option (exact listed IDs only)"
+          ]
+        },
+        {
+          "code": "ECE 386",
+          "title": "Introduction to Applied Machine Learning",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 171CN",
+          "title": "Learning how to Learn with AI",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        },
+        {
+          "code": "COMPSCI 474",
+          "title": "Data Science Competition",
+          "prerequisite": "Needs verification",
+          "requirements": []
+        }
+      ],
+      "coverage": [
+        "CS: selected Fall 2026 requirement mappings active."
+      ]
+    },
+    {
+      "name": "final_forward_deployed_hybrid",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201",
+          "COMPSCI 250D"
+        ],
+        "goal": "I want to prepare for forward-deployed engineering: understand client needs, turn ambiguous business problems into working software, integrate databases and data pipelines, test systems, and deliver maintainable applications with real users.",
+        "interests": [],
+        "term": "",
+        "method": "hybrid"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 408",
+          "title": "Delivering Software: From Concept to Client",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Appears satisfied"
+        },
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification"
+        }
+      ]
+    },
+    {
+      "name": "final_forward_deployed_neural",
+      "profile": {
+        "major": "CS",
+        "year": 2026,
+        "completed": [
+          "COMPSCI 201",
+          "COMPSCI 250D"
+        ],
+        "goal": "I want to prepare for forward-deployed engineering: understand client needs, turn ambiguous business problems into working software, integrate databases and data pipelines, test systems, and deliver maintainable applications with real users.",
+        "interests": [],
+        "term": "",
+        "method": "neural"
+      },
+      "courses": [
+        {
+          "code": "COMPSCI 408",
+          "title": "Delivering Software: From Concept to Client",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 307D",
+          "title": "Software Design and Implementation",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 308",
+          "title": "Advanced Software Design and Implementation",
+          "prerequisite": "Needs verification"
+        },
+        {
+          "code": "COMPSCI 316",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Appears satisfied"
+        },
+        {
+          "code": "COMPSCI 316D",
+          "title": "Introduction to Database Systems",
+          "prerequisite": "Needs verification"
+        }
+      ]
+    }
+  ]
+}

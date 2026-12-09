@@ -1,0 +1,25 @@
+{
+  "status": "Predeclared implementation plan; execution requires actual frozen reviews",
+  "seed": 20261208,
+  "batch_size": 64,
+  "epochs": 150,
+  "patience": 25,
+  "rank_configs": [
+    {"id":"small","hidden":[8,4],"lr":0.01,"dropout":0.0,"weight_decay":0.0},
+    {"id":"medium","hidden":[16,8],"lr":0.003,"dropout":0.1,"weight_decay":0.001},
+    {"id":"wide","hidden":[32,16],"lr":0.001,"dropout":0.2,"weight_decay":0.01}
+  ],
+  "skill_configs": [
+    {"id":"linear","hidden":[],"lr":0.01,"dropout":0.0,"weight_decay":0.001},
+    {"id":"small","hidden":[32],"lr":0.003,"dropout":0.1,"weight_decay":0.001},
+    {"id":"wide","hidden":[64],"lr":0.001,"dropout":0.2,"weight_decay":0.01}
+  ],
+  "feature_order": ["semantic_cosine","tfidf_cosine","title_coverage","description_coverage","lexical_rank_percentile","semantic_rank_percentile","role_semantic","industry_semantic","goal_skill_overlap","role_skill_overlap"],
+  "selection": "Highest validation nDCG for rankers; lowest masked validation BCE for neural skill models; thresholds on validation only",
+  "skill_oof_folds": 3,
+  "minimum_skill_training_support": {"positive":3,"negative":3},
+  "factorial": "Fixed selected pointwise configuration, role context absent/present x learned skills absent/present, industry held fixed",
+  "optimizer_experiment": "Same selected architecture, data and budget; momentum SGD versus AdamW",
+  "optional_scheduler": "Not included without a separately motivated comparison",
+  "final_test": "Explicit one-time gate only after reviewed test seal, frozen model/threshold selection and source/corpus verification"
+}

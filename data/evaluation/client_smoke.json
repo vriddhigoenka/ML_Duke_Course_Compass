@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "catalog initialization",
+    "preset goal",
+    "completed searchable selection",
+    "five tabular results with expandable source evidence",
+    "two-column saved-course table",
+    "attribute comparison table with row/column headers",
+    "shortlist save/remove",
+    "comparison with preparation",
+    "profile/shortlist restoration from localStorage",
+    "actual evaluation table rendering",
+    "explicit lexical-only controls"
+  ],
+  "scope": "jsdom DOM emulation with mocked HTTP fixtures from actual HTTP smoke. Not a visual/browser test or proof of real browser persistence."
+}

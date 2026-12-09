@@ -1,0 +1,13 @@
+{
+  "seed": 20261204,
+  "configs": [
+    {"id": "linear", "hidden": [], "lr": 0.01, "dropout": 0.0, "weight_decay": 0.0}
+  ],
+  "max_epochs": 150,
+  "patience": 25,
+  "batch_size": 64,
+  "loss": "BCEWithLogitsLoss; targets = catalog grade / 3",
+  "selection": "Highest validation nDCG@5; ties use lower validation loss, then earlier epoch.",
+  "protocol": "Lecture-inspired development comparator only. Same six features, train-only scaler, explicit training labels, seed, AdamW learning rate, batch size and stopping rule as the original small network. No hidden layers. Do not open the held-out test or replace the application model.",
+  "limitation": "Added after the original test report existed; this is a validation-only diagnostic, not a new unbiased test comparison. Soft grade targets make this a logistic-style relevance scorer, not hard-label logistic classification."
+}

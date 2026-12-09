@@ -1,0 +1,3527 @@
+{
+  "timestamp": "2026-12-05T01:03:13.733117+00:00",
+  "summary": [
+    {
+      "split": "validation",
+      "method": "lexical",
+      "n": 10,
+      "precision": 0.44,
+      "recall": 0.52,
+      "ndcg": 0.7148479471187092,
+      "warm_ms": 0.36770409788005054
+    },
+    {
+      "split": "validation",
+      "method": "semantic",
+      "n": 10,
+      "precision": 0.52,
+      "recall": 0.6183333333333333,
+      "ndcg": 0.7628544835031178,
+      "warm_ms": 5.964891628051798
+    },
+    {
+      "split": "validation",
+      "method": "hybrid",
+      "n": 10,
+      "precision": 0.48,
+      "recall": 0.5566666666666666,
+      "ndcg": 0.7775165737904164,
+      "warm_ms": 5.859981964264686
+    },
+    {
+      "split": "validation",
+      "method": "neural",
+      "n": 10,
+      "precision": 0.5800000000000001,
+      "recall": 0.6716666666666666,
+      "ndcg": 0.82775791493007,
+      "warm_ms": 7.732437539380044
+    },
+    {
+      "split": "test",
+      "method": "lexical",
+      "n": 10,
+      "precision": 0.5,
+      "recall": 0.545,
+      "ndcg": 0.6154030925709223,
+      "warm_ms": 0.3347624015683929
+    },
+    {
+      "split": "test",
+      "method": "semantic",
+      "n": 10,
+      "precision": 0.64,
+      "recall": 0.695,
+      "ndcg": 0.7785513188110629,
+      "warm_ms": 5.9198723077618824
+    },
+    {
+      "split": "test",
+      "method": "hybrid",
+      "n": 10,
+      "precision": 0.58,
+      "recall": 0.64,
+      "ndcg": 0.7216273943698557,
+      "warm_ms": 5.905045830877498
+    },
+    {
+      "split": "test",
+      "method": "neural",
+      "n": 10,
+      "precision": 0.64,
+      "recall": 0.695,
+      "ndcg": 0.8099899294902259,
+      "warm_ms": 7.6295916573144495
+    }
+  ],
+  "raw": [
+    {
+      "split": "validation",
+      "query_id": "v2-networks-1",
+      "family": "networks",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.8034963425372434,
+      "warm_ms": 0.3858613199554384,
+      "latencies_ms": [
+        0.42579200817272067,
+        0.37274998612701893,
+        0.3590419655665755
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.198986
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.198986
+        },
+        {
+          "id": "csv-1390",
+          "code": "COMPSCI 351",
+          "score": 0.1095456
+        },
+        {
+          "id": "csv-1386",
+          "code": "COMPSCI 342",
+          "score": 0.0676352
+        },
+        {
+          "id": "csv-1333",
+          "code": "COMPSCI 92L",
+          "score": 0.0601672
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-2",
+      "family": "networks",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.5571655791252315,
+      "warm_ms": 0.35695832533140975,
+      "latencies_ms": [
+        0.3595409798435867,
+        0.3566250088624656,
+        0.354708987288177
+      ],
+      "ranking": [
+        {
+          "id": "csv-1350",
+          "code": "COMPSCI 190FS",
+          "score": 0.2013633
+        },
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.1427426
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.1427426
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.0390151
+        },
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.038942
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-1",
+      "family": "software",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.781304342235672,
+      "warm_ms": 0.3574866762695213,
+      "latencies_ms": [
+        0.35916699562221766,
+        0.3582090139389038,
+        0.3550840192474425
+      ],
+      "ranking": [
+        {
+          "id": "csv-1858",
+          "code": "ECE 351",
+          "score": 0.3554319
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.0957671
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.0905513
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.0779751
+        },
+        {
+          "id": "csv-1400",
+          "code": "COMPSCI 378A",
+          "score": 0.0700084
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-2",
+      "family": "software",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.4983676033246967,
+      "warm_ms": 0.34947198582813144,
+      "latencies_ms": [
+        0.352167000528425,
+        0.34866598434746265,
+        0.3475829726085067
+      ],
+      "ranking": [
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.2582272
+        },
+        {
+          "id": "csv-1346",
+          "code": "COMPSCI 174CN",
+          "score": 0.0828333
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.0728242
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.0707904
+        },
+        {
+          "id": "csv-1862",
+          "code": "ECE 365",
+          "score": 0.0480299
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-1",
+      "family": "machine-learning",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "ndcg": 0.6572885561341879,
+      "warm_ms": 0.3483053102778892,
+      "latencies_ms": [
+        0.3494579577818513,
+        0.34737499663606286,
+        0.34808297641575336
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.0699906
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.0699906
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.0575957
+        },
+        {
+          "id": "csv-1879",
+          "code": "ECE 461",
+          "score": 0.0562515
+        },
+        {
+          "id": "csv-1880",
+          "code": "ECE 461A",
+          "score": 0.0544447
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-2",
+      "family": "machine-learning",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "ndcg": 0.6572885561341879,
+      "warm_ms": 0.35137498828892905,
+      "latencies_ms": [
+        0.3531249822117388,
+        0.35149999894201756,
+        0.3494999837130308
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.2799498
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.2799498
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.1386281
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.1217887
+        },
+        {
+          "id": "csv-1393",
+          "code": "COMPSCI 362",
+          "score": 0.093473
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-1",
+      "family": "games",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8267614993006938,
+      "warm_ms": 0.35659701097756624,
+      "latencies_ms": [
+        0.35508302971720695,
+        0.35562500124797225,
+        0.3590830019675195
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.1553981
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.0915556
+        },
+        {
+          "id": "csv-1388",
+          "code": "COMPSCI 345",
+          "score": 0.0812376
+        },
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.0799715
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.0684832
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-2",
+      "family": "games",
+      "method": "lexical",
+      "precision": 0.2,
+      "recall": 0.25,
+      "ndcg": 0.5990679050294765,
+      "warm_ms": 0.3491386887617409,
+      "latencies_ms": [
+        0.35104103153571486,
+        0.3476249985396862,
+        0.3487500362098217
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.144015
+        },
+        {
+          "id": "csv-1881",
+          "code": "ECE 469",
+          "score": 0.0812048
+        },
+        {
+          "id": "csv-1887",
+          "code": "ECE 489",
+          "score": 0.0796833
+        },
+        {
+          "id": "csv-1381",
+          "code": "COMPSCI 323",
+          "score": 0.0644331
+        },
+        {
+          "id": "csv-1842",
+          "code": "ECE 110L",
+          "score": 0.0594029
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-1",
+      "family": "user-research",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 0.45599966930846375,
+      "latencies_ms": [
+        0.4004579968750477,
+        0.5535829695872962,
+        0.41395804146304727
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.0724717
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.0724717
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.0649189
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.0649189
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.0639661
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-2",
+      "family": "user-research",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 0.3658470038014154,
+      "latencies_ms": [
+        0.3731250180862844,
+        0.3660829970613122,
+        0.3583329962566495
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.1488966
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.1488966
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.0516272
+        },
+        {
+          "id": "csv-1873",
+          "code": "ECE 393A",
+          "score": 0.0507664
+        },
+        {
+          "id": "csv-1362",
+          "code": "COMPSCI 247S",
+          "score": 0.0480345
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-1",
+      "family": "networks",
+      "method": "semantic",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.8034963425372434,
+      "warm_ms": 6.099819690765192,
+      "latencies_ms": [
+        6.489792023785412,
+        5.839667050167918,
+        5.969999998342246
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.3787954
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.3787954
+        },
+        {
+          "id": "csv-1400",
+          "code": "COMPSCI 378A",
+          "score": 0.2447605
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.2356776
+        },
+        {
+          "id": "csv-1333",
+          "code": "COMPSCI 92L",
+          "score": 0.2351716
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-2",
+      "family": "networks",
+      "method": "semantic",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "warm_ms": 6.037069309968501,
+      "latencies_ms": [
+        5.940000002738088,
+        6.2321669538505375,
+        5.939040973316878
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.5603595
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.5603595
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.4330663
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.4330663
+        },
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.4172574
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-1",
+      "family": "software",
+      "method": "semantic",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9392116896542794,
+      "warm_ms": 5.988999657953779,
+      "latencies_ms": [
+        6.061457970645279,
+        5.973291001282632,
+        5.932250001933426
+      ],
+      "ranking": [
+        {
+          "id": "csv-1858",
+          "code": "ECE 351",
+          "score": 0.4774908
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.4485936
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.4389589
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.429548
+        },
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.4055031
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-2",
+      "family": "software",
+      "method": "semantic",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.7296976860197629,
+      "warm_ms": 5.917597329244018,
+      "latencies_ms": [
+        5.9035419835709035,
+        6.026999966707081,
+        5.822250037454069
+      ],
+      "ranking": [
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.5128174
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.3652837
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.2835073
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.2819654
+        },
+        {
+          "id": "csv-1885",
+          "code": "ECE 487",
+          "score": 0.2389931
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-1",
+      "family": "machine-learning",
+      "method": "semantic",
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "ndcg": 0.40301463303053875,
+      "warm_ms": 5.861930646157513,
+      "latencies_ms": [
+        6.108124973252416,
+        5.759582971222699,
+        5.718083993997425
+      ],
+      "ranking": [
+        {
+          "id": "csv-1396",
+          "code": "COMPSCI 371",
+          "score": 0.3633046
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.3126697
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.3062449
+        },
+        {
+          "id": "csv-1343",
+          "code": "COMPSCI 171CN",
+          "score": 0.2398884
+        },
+        {
+          "id": "csv-1366",
+          "code": "COMPSCI 260",
+          "score": 0.2193079
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-2",
+      "family": "machine-learning",
+      "method": "semantic",
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "ndcg": 0.6572885561341879,
+      "warm_ms": 5.798166326712817,
+      "latencies_ms": [
+        5.805041000712663,
+        5.850500019732863,
+        5.738957959692925
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.5056473
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.5056473
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.4238529
+        },
+        {
+          "id": "csv-1343",
+          "code": "COMPSCI 171CN",
+          "score": 0.4089908
+        },
+        {
+          "id": "csv-1393",
+          "code": "COMPSCI 362",
+          "score": 0.4045466
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-1",
+      "family": "games",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8894266414041431,
+      "warm_ms": 5.808416695799679,
+      "latencies_ms": [
+        5.868583044502884,
+        5.717916996218264,
+        5.838750046677887
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.645443
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.4457269
+        },
+        {
+          "id": "csv-1388",
+          "code": "COMPSCI 345",
+          "score": 0.4032173
+        },
+        {
+          "id": "csv-1339",
+          "code": "COMPSCI 102L",
+          "score": 0.3921911
+        },
+        {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "score": 0.377985
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-2",
+      "family": "games",
+      "method": "semantic",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.7096412636253336,
+      "warm_ms": 5.816833659385641,
+      "latencies_ms": [
+        5.705124989617616,
+        5.768834031186998,
+        5.97654195735231
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.7618845
+        },
+        {
+          "id": "csv-1338",
+          "code": "COMPSCI 101LA",
+          "score": 0.5189847
+        },
+        {
+          "id": "csv-1363",
+          "code": "COMPSCI 249",
+          "score": 0.5036318
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.5000195
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.4857444
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-1",
+      "family": "user-research",
+      "method": "semantic",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.6128984789428379,
+      "warm_ms": 6.062513644186159,
+      "latencies_ms": [
+        5.810124974232167,
+        5.996165971737355,
+        6.381249986588955
+      ],
+      "ranking": [
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.4269345
+        },
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.4021432
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.4021432
+        },
+        {
+          "id": "csv-1332",
+          "code": "COMPSCI 89S",
+          "score": 0.3723202
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.3503502
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-2",
+      "family": "user-research",
+      "method": "semantic",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 6.257569320344676,
+      "latencies_ms": [
+        6.246874982025474,
+        6.409083027392626,
+        6.11674995161593
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.5121738
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.5121738
+        },
+        {
+          "id": "csv-1362",
+          "code": "COMPSCI 247S",
+          "score": 0.4023835
+        },
+        {
+          "id": "csv-1360",
+          "code": "COMPSCI 240",
+          "score": 0.3900135
+        },
+        {
+          "id": "csv-1861",
+          "code": "ECE 364",
+          "score": 0.3658839
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-1",
+      "family": "networks",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.8034963425372434,
+      "warm_ms": 5.8676946597794695,
+      "latencies_ms": [
+        5.900624964851886,
+        5.815292010083795,
+        5.887167004402727
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.0322581
+        },
+        {
+          "id": "csv-1333",
+          "code": "COMPSCI 92L",
+          "score": 0.0307692
+        },
+        {
+          "id": "csv-1386",
+          "code": "COMPSCI 342",
+          "score": 0.0303309
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.028125
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-2",
+      "family": "networks",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.8034963425372434,
+      "warm_ms": 5.848735978361219,
+      "latencies_ms": [
+        5.785291956271976,
+        5.738208012189716,
+        6.022707966621965
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.0325225
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1384",
+          "code": "COMPSCI 334",
+          "score": 0.0270715
+        },
+        {
+          "id": "csv-1353",
+          "code": "COMPSCI 207",
+          "score": 0.0263339
+        },
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.0260211
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-1",
+      "family": "software",
+      "method": "hybrid",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9392116896542794,
+      "warm_ms": 5.967472660510491,
+      "latencies_ms": [
+        5.834749958012253,
+        6.296209001448005,
+        5.7714590220712125
+      ],
+      "ranking": [
+        {
+          "id": "csv-1858",
+          "code": "ECE 351",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.0322581
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.031498
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.0310245
+        },
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.0300905
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-2",
+      "family": "software",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.5717903386011555,
+      "warm_ms": 5.86479133926332,
+      "latencies_ms": [
+        5.953708023298532,
+        5.834249954205006,
+        5.806416040286422
+      ],
+      "ranking": [
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.031754
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.031746
+        },
+        {
+          "id": "csv-1346",
+          "code": "COMPSCI 174CN",
+          "score": 0.0310544
+        },
+        {
+          "id": "csv-1353",
+          "code": "COMPSCI 207",
+          "score": 0.027972
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-1",
+      "family": "machine-learning",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.5,
+      "ndcg": 0.743648834640732,
+      "warm_ms": 5.931388994213194,
+      "latencies_ms": [
+        5.795875040348619,
+        5.918124981690198,
+        6.080166960600764
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.0313188
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.0308349
+        },
+        {
+          "id": "csv-1882",
+          "code": "ECE 480",
+          "score": 0.029236
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.029116
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.0285312
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-2",
+      "family": "machine-learning",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "ndcg": 0.6572885561341879,
+      "warm_ms": 5.858902334390829,
+      "latencies_ms": [
+        5.943791009485722,
+        5.890458007343113,
+        5.742457986343652
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.0322581
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.031498
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.0310245
+        },
+        {
+          "id": "csv-1393",
+          "code": "COMPSCI 362",
+          "score": 0.0307692
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-1",
+      "family": "games",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8894266414041431,
+      "warm_ms": 5.83806965732947,
+      "latencies_ms": [
+        5.761833977885544,
+        5.786707974039018,
+        5.965667020063847
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1388",
+          "code": "COMPSCI 345",
+          "score": 0.031746
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.0315136
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.0306218
+        },
+        {
+          "id": "csv-1339",
+          "code": "COMPSCI 102L",
+          "score": 0.0295139
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-2",
+      "family": "games",
+      "method": "hybrid",
+      "precision": 0.2,
+      "recall": 0.25,
+      "ndcg": 0.5990679050294765,
+      "warm_ms": 5.842194679037978,
+      "latencies_ms": [
+        5.74762502219528,
+        6.022166984621435,
+        5.75679203029722
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.0294691
+        },
+        {
+          "id": "csv-1338",
+          "code": "COMPSCI 101LA",
+          "score": 0.0294624
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.0290404
+        },
+        {
+          "id": "csv-1337",
+          "code": "COMPSCI 101L",
+          "score": 0.028624
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-1",
+      "family": "user-research",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 5.823750339914113,
+      "latencies_ms": [
+        5.810542032122612,
+        5.831999995280057,
+        5.828708992339671
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.0325225
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.031545
+        },
+        {
+          "id": "csv-1881",
+          "code": "ECE 469",
+          "score": 0.0285948
+        },
+        {
+          "id": "csv-1885",
+          "code": "ECE 487",
+          "score": 0.0284848
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-2",
+      "family": "user-research",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 5.756818999846776,
+      "latencies_ms": [
+        5.796374985948205,
+        5.794040975160897,
+        5.680041038431227
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.0322581
+        },
+        {
+          "id": "csv-1362",
+          "code": "COMPSCI 247S",
+          "score": 0.0312576
+        },
+        {
+          "id": "csv-1400",
+          "code": "COMPSCI 378A",
+          "score": 0.0300769
+        },
+        {
+          "id": "csv-1347",
+          "code": "COMPSCI 178A",
+          "score": 0.0297619
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-1",
+      "family": "networks",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.8034963425372434,
+      "warm_ms": 7.724847334126632,
+      "latencies_ms": [
+        7.619875017553568,
+        7.715084007941186,
+        7.83958297688514
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.9452114
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.943155
+        },
+        {
+          "id": "csv-1333",
+          "code": "COMPSCI 92L",
+          "score": 0.8437688
+        },
+        {
+          "id": "csv-1386",
+          "code": "COMPSCI 342",
+          "score": 0.8432713
+        },
+        {
+          "id": "csv-1400",
+          "code": "COMPSCI 378A",
+          "score": 0.742816
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-networks-2",
+      "family": "networks",
+      "method": "neural",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "warm_ms": 7.807930659813185,
+      "latencies_ms": [
+        7.9474999802187085,
+        7.747334020677954,
+        7.728957978542894
+      ],
+      "ranking": [
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.9320377
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.9303207
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.8797558
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.8572896
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.8320038
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-1",
+      "family": "software",
+      "method": "neural",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9392116896542794,
+      "warm_ms": 7.767319330014288,
+      "latencies_ms": [
+        7.717666041571647,
+        7.679083966650069,
+        7.90520798182115
+      ],
+      "ranking": [
+        {
+          "id": "csv-1858",
+          "code": "ECE 351",
+          "score": 0.9972064
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.9136663
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.9009377
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.8563743
+        },
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.8086553
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-software-2",
+      "family": "software",
+      "method": "neural",
+      "precision": 1.0,
+      "recall": 1.0,
+      "ndcg": 0.8715370768264441,
+      "warm_ms": 7.807500020135194,
+      "latencies_ms": [
+        7.818332989700139,
+        7.723625050857663,
+        7.8805420198477805
+      ],
+      "ranking": [
+        {
+          "id": "csv-1406",
+          "code": "COMPSCI 408",
+          "score": 0.9908156
+        },
+        {
+          "id": "csv-1374",
+          "code": "COMPSCI 307D",
+          "score": 0.8588732
+        },
+        {
+          "id": "csv-1375",
+          "code": "COMPSCI 308",
+          "score": 0.8250932
+        },
+        {
+          "id": "csv-1877",
+          "code": "ECE 458",
+          "score": 0.7300562
+        },
+        {
+          "id": "csv-1858",
+          "code": "ECE 351",
+          "score": 0.7134975
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-1",
+      "family": "machine-learning",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.5,
+      "ndcg": 0.8587958726494572,
+      "warm_ms": 7.770680686614166,
+      "latencies_ms": [
+        7.688667043112218,
+        7.845707994420081,
+        7.777667022310197
+      ],
+      "ranking": [
+        {
+          "id": "csv-1396",
+          "code": "COMPSCI 371",
+          "score": 0.8276181
+        },
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.7978362
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.7914689
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.7773216
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.7616246
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-machine-learning-2",
+      "family": "machine-learning",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.3333333333333333,
+      "ndcg": 0.6572885561341879,
+      "warm_ms": 7.7866526747432845,
+      "latencies_ms": [
+        7.839583035092801,
+        7.800458988640457,
+        7.719916000496596
+      ],
+      "ranking": [
+        {
+          "id": "csv-1397",
+          "code": "COMPSCI 372",
+          "score": 0.98437
+        },
+        {
+          "id": "csv-1870",
+          "code": "ECE 386",
+          "score": 0.9839523
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.9413224
+        },
+        {
+          "id": "csv-1399",
+          "code": "COMPSCI 376",
+          "score": 0.9069045
+        },
+        {
+          "id": "csv-1393",
+          "code": "COMPSCI 362",
+          "score": 0.880791
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-1",
+      "family": "games",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8894266414041431,
+      "warm_ms": 7.601805671583861,
+      "latencies_ms": [
+        7.567125023342669,
+        7.621042022947222,
+        7.617249968461692
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.9494592
+        },
+        {
+          "id": "csv-1388",
+          "code": "COMPSCI 345",
+          "score": 0.9138627
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.9052696
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.8866178
+        },
+        {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "score": 0.7912328
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-games-2",
+      "family": "games",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.7610549474692552,
+      "warm_ms": 7.684499995472531,
+      "latencies_ms": [
+        7.672874955460429,
+        7.654374989215285,
+        7.726250041741878
+      ],
+      "ranking": [
+        {
+          "id": "csv-1394",
+          "code": "COMPSCI 364",
+          "score": 0.9795129
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.8386557
+        },
+        {
+          "id": "csv-1409",
+          "code": "COMPSCI 474",
+          "score": 0.8221945
+        },
+        {
+          "id": "csv-1363",
+          "code": "COMPSCI 249",
+          "score": 0.8136227
+        },
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.8032591
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-1",
+      "family": "user-research",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.6128984789428379,
+      "warm_ms": 7.671249991593261,
+      "latencies_ms": [
+        7.722874986939132,
+        7.604125014040619,
+        7.686749973800033
+      ],
+      "ranking": [
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.9087076
+        },
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.8451257
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.8399491
+        },
+        {
+          "id": "csv-1861",
+          "code": "ECE 364",
+          "score": 0.8243881
+        },
+        {
+          "id": "csv-1888",
+          "code": "ECE 490D",
+          "score": 0.8120906
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "query_id": "v2-user-research-2",
+      "family": "user-research",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "ndcg": 0.8838695436828513,
+      "warm_ms": 7.701889029704034,
+      "latencies_ms": [
+        7.70150002790615,
+        7.677125046029687,
+        7.727042015176266
+      ],
+      "ranking": [
+        {
+          "id": "csv-1356",
+          "code": "COMPSCI 226",
+          "score": 0.9694468
+        },
+        {
+          "id": "csv-1845",
+          "code": "ECE 253",
+          "score": 0.9686432
+        },
+        {
+          "id": "csv-1362",
+          "code": "COMPSCI 247S",
+          "score": 0.8619012
+        },
+        {
+          "id": "csv-1861",
+          "code": "ECE 364",
+          "score": 0.8547701
+        },
+        {
+          "id": "csv-1885",
+          "code": "ECE 487",
+          "score": 0.8501628
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-1",
+      "family": "algorithms",
+      "method": "lexical",
+      "precision": 0.2,
+      "recall": 0.25,
+      "ndcg": 0.492661526824024,
+      "warm_ms": 0.345805330046763,
+      "latencies_ms": [
+        0.3594579757191241,
+        0.34320802660658956,
+        0.33474998781457543
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.2300391
+        },
+        {
+          "id": "csv-1396",
+          "code": "COMPSCI 371",
+          "score": 0.0640104
+        },
+        {
+          "id": "csv-1380",
+          "code": "COMPSCI 321",
+          "score": 0.0569948
+        },
+        {
+          "id": "csv-1379",
+          "code": "COMPSCI 320D",
+          "score": 0.0442196
+        },
+        {
+          "id": "csv-1353",
+          "code": "COMPSCI 207",
+          "score": 0.0426333
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-2",
+      "family": "algorithms",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.6258764478439752,
+      "warm_ms": 0.33612533782919246,
+      "latencies_ms": [
+        0.3369589685462415,
+        0.33850001636892557,
+        0.33291702857241035
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.2226409
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.0996193
+        },
+        {
+          "id": "csv-1398",
+          "code": "COMPSCI 375",
+          "score": 0.0848491
+        },
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.0787739
+        },
+        {
+          "id": "csv-1393",
+          "code": "COMPSCI 362",
+          "score": 0.0667855
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-1",
+      "family": "operating-systems",
+      "method": "lexical",
+      "precision": 0.0,
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "warm_ms": 0.33599964808672667,
+      "latencies_ms": [
+        0.33666600938886404,
+        0.33733295276761055,
+        0.3339999821037054
+      ],
+      "ranking": [
+        {
+          "id": "csv-1340",
+          "code": "COMPSCI 103L",
+          "score": 0.0676776
+        },
+        {
+          "id": "csv-1868",
+          "code": "ECE 383L",
+          "score": 0.0654794
+        },
+        {
+          "id": "csv-1387",
+          "code": "COMPSCI 344",
+          "score": 0.060479
+        },
+        {
+          "id": "csv-1337",
+          "code": "COMPSCI 101L",
+          "score": 0.0575024
+        },
+        {
+          "id": "csv-1338",
+          "code": "COMPSCI 101LA",
+          "score": 0.0556126
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-2",
+      "family": "operating-systems",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.25717765056125874,
+      "warm_ms": 0.3395413514226675,
+      "latencies_ms": [
+        0.3405000315979123,
+        0.34270802279934287,
+        0.33541599987074733
+      ],
+      "ranking": [
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.1541631
+        },
+        {
+          "id": "csv-1335",
+          "code": "COMPSCI 94",
+          "score": 0.1422912
+        },
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.1246038
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.0623041
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.0623041
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-1",
+      "family": "semiconductors",
+      "method": "lexical",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "warm_ms": 0.3397639957256615,
+      "latencies_ms": [
+        0.34070899710059166,
+        0.3392079961486161,
+        0.3393749939277768
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.2695373
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.210031
+        },
+        {
+          "id": "csv-1856",
+          "code": "ECE 341L",
+          "score": 0.1274553
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.1103506
+        },
+        {
+          "id": "csv-1851",
+          "code": "ECE 311D",
+          "score": 0.0697344
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-2",
+      "family": "semiconductors",
+      "method": "lexical",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.583594857110204,
+      "warm_ms": 0.327347331525137,
+      "latencies_ms": [
+        0.3273750189691782,
+        0.3292079782113433,
+        0.3254589973948896
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.2117613
+        },
+        {
+          "id": "csv-1334",
+          "code": "COMPSCI 93",
+          "score": 0.0959591
+        },
+        {
+          "id": "csv-1875",
+          "code": "ECE 431",
+          "score": 0.0909282
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.070725
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.0684751
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-1",
+      "family": "communications",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 0.33323600655421615,
+      "latencies_ms": [
+        0.3352080238983035,
+        0.33058301778510213,
+        0.3339169779792428
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.1043062
+        },
+        {
+          "id": "csv-1392",
+          "code": "COMPSCI 356",
+          "score": 0.0742312
+        },
+        {
+          "id": "csv-1860",
+          "code": "ECE 356",
+          "score": 0.0742312
+        },
+        {
+          "id": "csv-1333",
+          "code": "COMPSCI 92L",
+          "score": 0.0580523
+        },
+        {
+          "id": "csv-1864",
+          "code": "ECE 370D",
+          "score": 0.0561529
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-2",
+      "family": "communications",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 0.3285830025561154,
+      "latencies_ms": [
+        0.3287910367362201,
+        0.325749977491796,
+        0.33120799344033003
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.2159077
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.1634683
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.1001327
+        },
+        {
+          "id": "csv-1869",
+          "code": "ECE 384LA",
+          "score": 0.0968316
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.0927328
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-1",
+      "family": "proofs",
+      "method": "lexical",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9331825676523733,
+      "warm_ms": 0.330638683711489,
+      "latencies_ms": [
+        0.3321660333313048,
+        0.3303749836049974,
+        0.32937503419816494
+      ],
+      "ranking": [
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.2068309
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.1566955
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.1345709
+        },
+        {
+          "id": "csv-1410",
+          "code": "COMPSCI 487",
+          "score": 0.1154798
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.0924616
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-2",
+      "family": "proofs",
+      "method": "lexical",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.6434010203849695,
+      "warm_ms": 0.3305833282259603,
+      "latencies_ms": [
+        0.3308749874122441,
+        0.3285830025561154,
+        0.33229199470952153
+      ],
+      "ranking": [
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.2275052
+        },
+        {
+          "id": "csv-1348",
+          "code": "COMPSCI 190",
+          "score": 0.142638
+        },
+        {
+          "id": "csv-1882",
+          "code": "ECE 480",
+          "score": 0.1318221
+        },
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.1223015
+        },
+        {
+          "id": "csv-1369",
+          "code": "COMPSCI 288",
+          "score": 0.1191066
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-1",
+      "family": "algorithms",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8206726450938913,
+      "warm_ms": 5.832861332843701,
+      "latencies_ms": [
+        5.805958993732929,
+        5.9788340004161,
+        5.713791004382074
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.5463284
+        },
+        {
+          "id": "csv-1380",
+          "code": "COMPSCI 321",
+          "score": 0.4504917
+        },
+        {
+          "id": "csv-1383",
+          "code": "COMPSCI 333",
+          "score": 0.396977
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.3159532
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.310886
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-2",
+      "family": "algorithms",
+      "method": "semantic",
+      "precision": 0.2,
+      "recall": 0.25,
+      "ndcg": 0.246330763412012,
+      "warm_ms": 6.552319663266341,
+      "latencies_ms": [
+        6.35749998036772,
+        6.723124999552965,
+        6.576334009878337
+      ],
+      "ranking": [
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.544031
+        },
+        {
+          "id": "csv-1335",
+          "code": "COMPSCI 94",
+          "score": 0.528334
+        },
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.5228127
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.5101774
+        },
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.4966345
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-1",
+      "family": "operating-systems",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.8404208004991284,
+      "warm_ms": 5.880542002463092,
+      "latencies_ms": [
+        6.213916989509016,
+        5.778749997261912,
+        5.648959020618349
+      ],
+      "ranking": [
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.4628542
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.4628542
+        },
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.446115
+        },
+        {
+          "id": "csv-1348",
+          "code": "COMPSCI 190",
+          "score": 0.3345597
+        },
+        {
+          "id": "csv-1373",
+          "code": "COMPSCI 290S",
+          "score": 0.3239639
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-2",
+      "family": "operating-systems",
+      "method": "semantic",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9159332700480359,
+      "warm_ms": 5.7638337020762265,
+      "latencies_ms": [
+        5.778084043413401,
+        5.699459055904299,
+        5.81395800691098
+      ],
+      "ranking": [
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.5080124
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.5080124
+        },
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.4858436
+        },
+        {
+          "id": "csv-1372",
+          "code": "COMPSCI 290D",
+          "score": 0.4040709
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.3924597
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-1",
+      "family": "semiconductors",
+      "method": "semantic",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 0.9631405415421671,
+      "warm_ms": 5.730458690474431,
+      "latencies_ms": [
+        5.6889590341597795,
+        5.810583999846131,
+        5.691833037417382
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.6607174
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.6076667
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.5097464
+        },
+        {
+          "id": "csv-1856",
+          "code": "ECE 341L",
+          "score": 0.4405105
+        },
+        {
+          "id": "csv-1851",
+          "code": "ECE 311D",
+          "score": 0.4309279
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-2",
+      "family": "semiconductors",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.90906666971382,
+      "warm_ms": 5.8404023487431305,
+      "latencies_ms": [
+        6.042500026524067,
+        5.800791026558727,
+        5.677915993146598
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.5325043
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.3891271
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.3537209
+        },
+        {
+          "id": "csv-1334",
+          "code": "COMPSCI 93",
+          "score": 0.3503563
+        },
+        {
+          "id": "csv-1881",
+          "code": "ECE 469",
+          "score": 0.3240558
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-1",
+      "family": "communications",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.782643234472413,
+      "warm_ms": 5.77580532990396,
+      "latencies_ms": [
+        5.812874995172024,
+        5.774040997494012,
+        5.740499997045845
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.6045115
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.4525788
+        },
+        {
+          "id": "csv-1884",
+          "code": "ECE 485",
+          "score": 0.4353657
+        },
+        {
+          "id": "csv-1866",
+          "code": "ECE 381",
+          "score": 0.41945
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.4158528
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-2",
+      "family": "communications",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 5.752430685485403,
+      "latencies_ms": [
+        5.778459017165005,
+        5.719583015888929,
+        5.759250023402274
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.4298515
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.4012814
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.3248022
+        },
+        {
+          "id": "csv-1846",
+          "code": "ECE 270DL",
+          "score": 0.3110885
+        },
+        {
+          "id": "csv-1866",
+          "code": "ECE 381",
+          "score": 0.3023656
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-1",
+      "family": "proofs",
+      "method": "semantic",
+      "precision": 1.0,
+      "recall": 1.0,
+      "ndcg": 0.8126787091526164,
+      "warm_ms": 6.269527676825722,
+      "latencies_ms": [
+        5.807834037113935,
+        6.284416012931615,
+        6.716332980431616
+      ],
+      "ranking": [
+        {
+          "id": "csv-1410",
+          "code": "COMPSCI 487",
+          "score": 0.6537814
+        },
+        {
+          "id": "csv-1369",
+          "code": "COMPSCI 288",
+          "score": 0.6119972
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.5774165
+        },
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.524423
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.5028213
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-2",
+      "family": "proofs",
+      "method": "semantic",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.6855581265103353,
+      "warm_ms": 5.80054164553682,
+      "latencies_ms": [
+        5.878500000108033,
+        5.854374961927533,
+        5.668749974574894
+      ],
+      "ranking": [
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.5777793
+        },
+        {
+          "id": "csv-1369",
+          "code": "COMPSCI 288",
+          "score": 0.5244514
+        },
+        {
+          "id": "csv-1384",
+          "code": "COMPSCI 334",
+          "score": 0.5013636
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.4944134
+        },
+        {
+          "id": "csv-1391",
+          "code": "COMPSCI 354",
+          "score": 0.4726759
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-1",
+      "family": "algorithms",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.829925620522216,
+      "warm_ms": 5.806694331113249,
+      "latencies_ms": [
+        5.801042017992586,
+        5.8217079495079815,
+        5.79733302583918
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1380",
+          "code": "COMPSCI 321",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1383",
+          "code": "COMPSCI 333",
+          "score": 0.0299575
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.0296703
+        },
+        {
+          "id": "csv-1395",
+          "code": "COMPSCI 370D",
+          "score": 0.0288501
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-2",
+      "family": "algorithms",
+      "method": "hybrid",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.5743418816818793,
+      "warm_ms": 5.716555654847373,
+      "latencies_ms": [
+        5.653416970744729,
+        5.820083024445921,
+        5.6761669693514705
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.0322665
+        },
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.0310096
+        },
+        {
+          "id": "csv-1335",
+          "code": "COMPSCI 94",
+          "score": 0.0308349
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.0305504
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.0287873
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-1",
+      "family": "operating-systems",
+      "method": "hybrid",
+      "precision": 0.2,
+      "recall": 0.2,
+      "ndcg": 0.19519690212077423,
+      "warm_ms": 5.835222002739708,
+      "latencies_ms": [
+        5.834707990288734,
+        5.774207995273173,
+        5.896750022657216
+      ],
+      "ranking": [
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.0305789
+        },
+        {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "score": 0.029236
+        },
+        {
+          "id": "csv-1857",
+          "code": "ECE 350L",
+          "score": 0.0288143
+        },
+        {
+          "id": "csv-1337",
+          "code": "COMPSCI 101L",
+          "score": 0.028612
+        },
+        {
+          "id": "csv-1878",
+          "code": "ECE 459",
+          "score": 0.0281914
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-2",
+      "family": "operating-systems",
+      "method": "hybrid",
+      "precision": 1.0,
+      "recall": 1.0,
+      "ndcg": 0.851826437108253,
+      "warm_ms": 6.0404859832488,
+      "latencies_ms": [
+        6.32554100593552,
+        5.915541958529502,
+        5.880374985281378
+      ],
+      "ranking": [
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.031746
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.0313188
+        },
+        {
+          "id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "score": 0.0310096
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.0308349
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.0305361
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-1",
+      "family": "semiconductors",
+      "method": "hybrid",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "warm_ms": 5.849416658747941,
+      "latencies_ms": [
+        5.868292006198317,
+        5.675291991792619,
+        6.004665978252888
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.031754
+        },
+        {
+          "id": "csv-1856",
+          "code": "ECE 341L",
+          "score": 0.031498
+        },
+        {
+          "id": "csv-1851",
+          "code": "ECE 311D",
+          "score": 0.0307692
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-2",
+      "family": "semiconductors",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.8104096246683538,
+      "warm_ms": 5.962722352705896,
+      "latencies_ms": [
+        5.8568750391714275,
+        5.834000010509044,
+        6.197292008437216
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1334",
+          "code": "COMPSCI 93",
+          "score": 0.031754
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.031498
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.0310544
+        },
+        {
+          "id": "csv-1881",
+          "code": "ECE 469",
+          "score": 0.0305361
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-1",
+      "family": "communications",
+      "method": "hybrid",
+      "precision": 0.2,
+      "recall": 0.2,
+      "ndcg": 0.5449431188864663,
+      "warm_ms": 6.050152995157987,
+      "latencies_ms": [
+        5.915416986681521,
+        6.292749952990562,
+        5.942292045801878
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "score": 0.0294372
+        },
+        {
+          "id": "csv-1341",
+          "code": "COMPSCI 110",
+          "score": 0.0294181
+        },
+        {
+          "id": "csv-1857",
+          "code": "ECE 350L",
+          "score": 0.0290099
+        },
+        {
+          "id": "csv-1866",
+          "code": "ECE 381",
+          "score": 0.0289583
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-2",
+      "family": "communications",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 6.091152996911357,
+      "latencies_ms": [
+        6.13416702253744,
+        6.037208018824458,
+        6.102083949372172
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.032002
+        },
+        {
+          "id": "csv-1866",
+          "code": "ECE 381",
+          "score": 0.0296703
+        },
+        {
+          "id": "csv-1886",
+          "code": "ECE 488",
+          "score": 0.0280833
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-1",
+      "family": "proofs",
+      "method": "hybrid",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.8870654430256046,
+      "warm_ms": 5.998527320722739,
+      "latencies_ms": [
+        5.996374995447695,
+        5.879915959667414,
+        6.119291007053107
+      ],
+      "ranking": [
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.0320184
+        },
+        {
+          "id": "csv-1410",
+          "code": "COMPSCI 487",
+          "score": 0.0320184
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.031746
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.0315136
+        },
+        {
+          "id": "csv-1882",
+          "code": "ECE 480",
+          "score": 0.0300769
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-2",
+      "family": "proofs",
+      "method": "hybrid",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.7134964880188006,
+      "warm_ms": 5.699528012579928,
+      "latencies_ms": [
+        5.8091250248253345,
+        5.651084007695317,
+        5.638375005219132
+      ],
+      "ranking": [
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.0327869
+        },
+        {
+          "id": "csv-1369",
+          "code": "COMPSCI 288",
+          "score": 0.0315136
+        },
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.0307765
+        },
+        {
+          "id": "csv-1391",
+          "code": "COMPSCI 354",
+          "score": 0.0305361
+        },
+        {
+          "id": "csv-1384",
+          "code": "COMPSCI 334",
+          "score": 0.0301587
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-1",
+      "family": "algorithms",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.75,
+      "ndcg": 0.829925620522216,
+      "warm_ms": 7.665819313842803,
+      "latencies_ms": [
+        7.676665962208062,
+        7.745874987449497,
+        7.57491699187085
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.9873013
+        },
+        {
+          "id": "csv-1380",
+          "code": "COMPSCI 321",
+          "score": 0.8879384
+        },
+        {
+          "id": "csv-1383",
+          "code": "COMPSCI 333",
+          "score": 0.8284317
+        },
+        {
+          "id": "csv-1352",
+          "code": "COMPSCI 201",
+          "score": 0.8036869
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.7433824
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-algorithms-2",
+      "family": "algorithms",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.5743418816818793,
+      "warm_ms": 7.544764007131259,
+      "latencies_ms": [
+        7.527791021857411,
+        7.617708994075656,
+        7.488792005460709
+      ],
+      "ranking": [
+        {
+          "id": "csv-1382",
+          "code": "COMPSCI 330",
+          "score": 0.978217
+        },
+        {
+          "id": "csv-1335",
+          "code": "COMPSCI 94",
+          "score": 0.8691673
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.8680554
+        },
+        {
+          "id": "csv-1361",
+          "code": "COMPSCI 243",
+          "score": 0.8625188
+        },
+        {
+          "id": "csv-1385",
+          "code": "COMPSCI 335",
+          "score": 0.8292869
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-1",
+      "family": "operating-systems",
+      "method": "neural",
+      "precision": 0.8,
+      "recall": 0.8,
+      "ndcg": 0.9244875304510924,
+      "warm_ms": 7.580596992435555,
+      "latencies_ms": [
+        7.591040979605168,
+        7.625958998687565,
+        7.524790999013931
+      ],
+      "ranking": [
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.8946722
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.8659151
+        },
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.8543783
+        },
+        {
+          "id": "csv-1844",
+          "code": "ECE 250D",
+          "score": 0.7811937
+        },
+        {
+          "id": "csv-1348",
+          "code": "COMPSCI 190",
+          "score": 0.7465953
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-operating-systems-2",
+      "family": "operating-systems",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.5991223835424618,
+      "warm_ms": 7.850124985755731,
+      "latencies_ms": [
+        7.88783299503848,
+        7.662874995730817,
+        7.999666966497898
+      ],
+      "ranking": [
+        {
+          "id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "score": 0.9423727
+        },
+        {
+          "id": "csv-1336",
+          "code": "COMPSCI 94FS",
+          "score": 0.8801602
+        },
+        {
+          "id": "csv-1376",
+          "code": "COMPSCI 310",
+          "score": 0.8794066
+        },
+        {
+          "id": "csv-1335",
+          "code": "COMPSCI 94",
+          "score": 0.8779418
+        },
+        {
+          "id": "csv-1859",
+          "code": "ECE 353",
+          "score": 0.876536
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-1",
+      "family": "semiconductors",
+      "method": "neural",
+      "precision": 0.8,
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "warm_ms": 7.680083353382845,
+      "latencies_ms": [
+        7.822457992006093,
+        7.585250015836209,
+        7.632542052306235
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.9928253
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.9720952
+        },
+        {
+          "id": "csv-1854",
+          "code": "ECE 332",
+          "score": 0.9291061
+        },
+        {
+          "id": "csv-1856",
+          "code": "ECE 341L",
+          "score": 0.9167408
+        },
+        {
+          "id": "csv-1892",
+          "code": "ECE 495",
+          "score": 0.8737769
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-semiconductors-2",
+      "family": "semiconductors",
+      "method": "neural",
+      "precision": 0.4,
+      "recall": 0.5,
+      "ndcg": 0.738992290236036,
+      "warm_ms": 7.575374989149471,
+      "latencies_ms": [
+        7.540958002209663,
+        7.661416952032596,
+        7.523750013206154
+      ],
+      "ranking": [
+        {
+          "id": "csv-1843",
+          "code": "ECE 230L",
+          "score": 0.9810734
+        },
+        {
+          "id": "csv-1334",
+          "code": "COMPSCI 93",
+          "score": 0.8939574
+        },
+        {
+          "id": "csv-1852",
+          "code": "ECE 330L",
+          "score": 0.8611796
+        },
+        {
+          "id": "csv-1892",
+          "code": "ECE 495",
+          "score": 0.8419095
+        },
+        {
+          "id": "csv-1893",
+          "code": "ECE 496",
+          "score": 0.838206
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-1",
+      "family": "communications",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 7.594402666048457,
+      "latencies_ms": [
+        7.550624955911189,
+        7.645541045349091,
+        7.587041996885091
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.9296106
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.9004334
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.8622975
+        },
+        {
+          "id": "csv-1866",
+          "code": "ECE 381",
+          "score": 0.8465446
+        },
+        {
+          "id": "csv-1389",
+          "code": "COMPSCI 350L",
+          "score": 0.8401248
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-communications-2",
+      "family": "communications",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.809068427666209,
+      "warm_ms": 7.6075836550444365,
+      "latencies_ms": [
+        7.572041999083012,
+        7.681291957851499,
+        7.569417008198798
+      ],
+      "ranking": [
+        {
+          "id": "csv-1883",
+          "code": "ECE 483",
+          "score": 0.9869025
+        },
+        {
+          "id": "csv-1847",
+          "code": "ECE 280L",
+          "score": 0.9589639
+        },
+        {
+          "id": "csv-1865",
+          "code": "ECE 380",
+          "score": 0.8845243
+        },
+        {
+          "id": "csv-1884",
+          "code": "ECE 485",
+          "score": 0.8422121
+        },
+        {
+          "id": "csv-1846",
+          "code": "ECE 270DL",
+          "score": 0.8231347
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-1",
+      "family": "proofs",
+      "method": "neural",
+      "precision": 1.0,
+      "recall": 1.0,
+      "ndcg": 0.9840352219951628,
+      "warm_ms": 7.661471977674712,
+      "latencies_ms": [
+        7.678207999560982,
+        7.631582964677364,
+        7.674624968785793
+      ],
+      "ranking": [
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.9812304
+        },
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.9649858
+        },
+        {
+          "id": "csv-1410",
+          "code": "COMPSCI 487",
+          "score": 0.9605566
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.9466766
+        },
+        {
+          "id": "csv-1369",
+          "code": "COMPSCI 288",
+          "score": 0.890816
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query_id": "v2-proofs-2",
+      "family": "proofs",
+      "method": "neural",
+      "precision": 0.6,
+      "recall": 0.6,
+      "ndcg": 0.8308575111409919,
+      "warm_ms": 7.535694632679224,
+      "latencies_ms": [
+        7.46987498132512,
+        7.467708957847208,
+        7.6694999588653445
+      ],
+      "ranking": [
+        {
+          "id": "csv-1359",
+          "code": "COMPSCI 232",
+          "score": 0.9873711
+        },
+        {
+          "id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "score": 0.9685273
+        },
+        {
+          "id": "csv-1348",
+          "code": "COMPSCI 190",
+          "score": 0.9671841
+        },
+        {
+          "id": "csv-1357",
+          "code": "COMPSCI 230",
+          "score": 0.928097
+        },
+        {
+          "id": "csv-1384",
+          "code": "COMPSCI 334",
+          "score": 0.9026142
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "selected": {
+      "id": "small",
+      "hidden": [
+        8,
+        4
+      ],
+      "lr": 0.01,
+      "dropout": 0.0,
+      "weight_decay": 0.0,
+      "best_epoch": 65,
+      "epochs_run": 90,
+      "validation_ndcg": 0.8277579149300699,
+      "validation_loss": 0.3263210654258728,
+      "parameters": 97
+    },
+    "configurations": [
+      {
+        "id": "small",
+        "hidden": [
+          8,
+          4
+        ],
+        "lr": 0.01,
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "best_epoch": 65,
+        "epochs_run": 90,
+        "validation_ndcg": 0.8277579149300699,
+        "validation_loss": 0.3263210654258728,
+        "parameters": 97
+      },
+      {
+        "id": "medium",
+        "hidden": [
+          16,
+          8
+        ],
+        "lr": 0.003,
+        "dropout": 0.1,
+        "weight_decay": 0.001,
+        "best_epoch": 24,
+        "epochs_run": 49,
+        "validation_ndcg": 0.8228992196922459,
+        "validation_loss": 0.3440619111061096,
+        "parameters": 257
+      },
+      {
+        "id": "wide",
+        "hidden": [
+          32,
+          16
+        ],
+        "lr": 0.001,
+        "dropout": 0.2,
+        "weight_decay": 0.01,
+        "best_epoch": 41,
+        "epochs_run": 66,
+        "validation_ndcg": 0.7967822894478791,
+        "validation_loss": 0.30912119150161743,
+        "parameters": 769
+      }
+    ],
+    "split_counts": {
+      "train": {
+        "queries": 28,
+        "families": 14,
+        "pairs": 200
+      },
+      "validation": {
+        "queries": 10,
+        "families": 5,
+        "pairs": 74
+      },
+      "test": {
+        "queries": 10,
+        "families": 5,
+        "pairs": 76
+      }
+    },
+    "scaler_fit": "200 explicitly judged training pairs only",
+    "export_parity": "passed: PyTorch vs NumPy on 32 training rows",
+    "test_accessed": false,
+    "plan_sha256": "091824b896a1de834c0df01cfd444fb1ce294284cfd4808b55fd6b1d55a72900"
+  },
+  "test_protocol": "First v2 test evaluation after checkpoint selection; no post-test tuning permitted.",
+  "disclosure": "48 AI-authored goals in 24 intent families: 28 train, 10 validation, 10 test. Family groups disjoint; 200/74/76 explicitly judged pairs. Human audit pending. Unjudged records score zero only for evaluation and are not training negatives. Labels are incomplete and non-expert; no student outcome claim.",
+  "legacy": "v1 ten-query evaluation remains unchanged in data/evaluation/results.json."
+}

@@ -1,0 +1,376 @@
+{
+  "prerequisites": {
+    "COMPSCI 201": {
+      "tree": {
+        "any": [
+          "COMPSCI 101",
+          "COMPSCI 102",
+          "COMPSCI 116",
+          "EGR 103L",
+          {
+            "unknown": "or equivalent (approval unverified)"
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1352",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1352,
+        "excerpt": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": "Catalog lists 101/102 without L; 101L/102L are not automatically substituted."
+    },
+    "COMPSCI 250D": {
+      "tree": "COMPSCI 201",
+      "source": {
+        "id": "csv-1364",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1364,
+        "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 250D": {
+      "tree": "COMPSCI 201",
+      "source": {
+        "id": "csv-1844",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1844,
+        "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "COMPSCI 310": {
+      "tree": {
+        "all": [
+          "COMPSCI 201",
+          {
+            "any": [
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "ECE 250D"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1376",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1376,
+        "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 353": {
+      "tree": {
+        "all": [
+          "COMPSCI 201",
+          {
+            "any": [
+              "COMPSCI 210D",
+              "COMPSCI 250D",
+              "ECE 250D"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1859",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1859,
+        "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "COMPSCI 316": {
+      "tree": {
+        "all": [
+          "COMPSCI 201",
+          {
+            "any": [
+              "COMPSCI 210D",
+              "COMPSCI 250D"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1377",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1377,
+        "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "COMPSCI 330": {
+      "tree": {
+        "all": [
+          "COMPSCI 201",
+          {
+            "any": [
+              "COMPSCI 230",
+              "COMPSCI 231",
+              "COMPSCI 232"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1382",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1382,
+        "excerpt": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": "231D is not silently treated as 231."
+    },
+    "COMPSCI 371": {
+      "tree": "COMPSCI 201",
+      "source": {
+        "id": "csv-1396",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1396,
+        "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": "Recommended math/statistics preparation is additional guidance, not a mandatory gate; read the excerpt."
+    },
+    "COMPSCI 356": {
+      "tree": {
+        "any": [
+          "ECE 250D",
+          "COMPSCI 210D",
+          "COMPSCI 250D"
+        ]
+      },
+      "source": {
+        "id": "csv-1392",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1392,
+        "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 356": {
+      "tree": {
+        "any": [
+          "ECE 250D",
+          "COMPSCI 210D",
+          "COMPSCI 250D"
+        ]
+      },
+      "source": {
+        "id": "csv-1860",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1860,
+        "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 351": {
+      "tree": {
+        "any": [
+          "COMPSCI 210D",
+          "COMPSCI 250D",
+          "ECE 250D"
+        ]
+      },
+      "source": {
+        "id": "csv-1858",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1858,
+        "excerpt": "This course covers requirements analysis, design principles, abstraction, design patterns, software architecture, code reviews, code walks, code inspections, testing, maintenance, code improvement, and teamwork. Prerequisite: COMPSCI 210D or COMPSCI/ECE 250D.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 270DL": {
+      "tree": {
+        "all": [
+          "PHYSICS 152L",
+          {
+            "any": [
+              "MATH 212",
+              "MATH 219",
+              "MATH 222"
+            ]
+          },
+          "ECE 110L"
+        ]
+      },
+      "source": {
+        "id": "csv-1846",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1846,
+        "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    },
+    "ECE 480": {
+      "tree": {
+        "all": [
+          {
+            "any": [
+              "MATH 216",
+              "MATH 218",
+              "MATH 221"
+            ]
+          },
+          {
+            "any": [
+              "STA 130L",
+              "STA 240L",
+              "MATH 230",
+              "MATH 340",
+              "ECE 380",
+              "ECE 555",
+              "EGR 238L"
+            ]
+          },
+          {
+            "any": [
+              "EGR 103L",
+              "COMPSCI 101L",
+              "COMPSCI 201"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "csv-1882",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1882,
+        "excerpt": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201).",
+        "cohort": "Not specified in CSV"
+      },
+      "note": ""
+    }
+  },
+  "requirements": [
+    {
+      "id": "cs-core",
+      "program": "CS",
+      "title": "CS core: selected explicit courses",
+      "courses": [
+        "COMPSCI 201",
+        "COMPSCI 230",
+        "COMPSCI 210D",
+        "COMPSCI 250D",
+        "COMPSCI 330"
+      ],
+      "min_year": 2026,
+      "max_year": 2026,
+      "source": {
+        "id": "cs-p1",
+        "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+        "page": 1,
+        "excerpt": "1. COMPSCI 201\n2. COMPSCI 230 OR COMPSCI 231D OR COMPSCI 232 substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)\n3. COMPSCI 210D OR COMPSCI 250D",
+        "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+        "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+      }
+    },
+    {
+      "id": "cs-systems",
+      "program": "CS",
+      "title": "CS systems option",
+      "courses": [
+        "COMPSCI 310",
+        "COMPSCI 510",
+        "COMPSCI 316",
+        "COMPSCI 516",
+        "COMPSCI 345",
+        "COMPSCI 350L",
+        "COMPSCI 550",
+        "COMPSCI 351",
+        "COMPSCI 581",
+        "COMPSCI 356",
+        "COMPSCI 514",
+        "COMPSCI 512"
+      ],
+      "min_year": 2026,
+      "max_year": 2026,
+      "source": {
+        "id": "cs-p2",
+        "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+        "page": 2,
+        "excerpt": "Systems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512",
+        "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+        "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+      }
+    },
+    {
+      "id": "cs-ai",
+      "program": "CS",
+      "title": "CS AI option (exact listed IDs only)",
+      "courses": [
+        "COMPSCI 370",
+        "COMPSCI 570",
+        "COMPSCI 371",
+        "COMPSCI 671",
+        "COMPSCI 372",
+        "COMPSCI 526",
+        "COMPSCI 527",
+        "COMPSCI 575"
+      ],
+      "min_year": 2026,
+      "max_year": 2026,
+      "source": {
+        "id": "cs-p2",
+        "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+        "page": 2,
+        "excerpt": "Arti\ufb01cial Intelligence Course (1 unit) - one of the following:\nCOMPSCI 370 OR COMPSCI 570\nCOMPSCI 371 OR COMPSCI 671\nCOMPSCI 372\nCOMPSCI 526\nCOMPSCI 527\nCOMPSCI 575",
+        "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+        "cohort": "Fall 2026 CS entrants; pre-2026 rules referenced elsewhere"
+      }
+    },
+    {
+      "id": "ece-core",
+      "program": "ECE",
+      "title": "ECE required core",
+      "courses": [
+        "ECE 110L",
+        "ECE 230L",
+        "ECE 250D",
+        "ECE 270DL",
+        "ECE 280L"
+      ],
+      "min_year": 2021,
+      "max_year": 2024,
+      "source": {
+        "id": "ece-p10",
+        "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+        "page": 10,
+        "excerpt": "The following five core courses are required for all ECE majors: ECE 110L, ECE 230L, ECE \n250D, ECE 270DL, ECE 280L.",
+        "url": null,
+        "cohort": "Cover: Summer 2025 or before; some check sheets conflict. Year-only 2025 is ambiguous."
+      }
+    },
+    {
+      "id": "ece-cs201",
+      "program": "ECE",
+      "title": "ECE programming: COMPSCI 201",
+      "courses": [
+        "COMPSCI 201"
+      ],
+      "min_year": 2021,
+      "max_year": 2024,
+      "source": {
+        "id": "ece-p10",
+        "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+        "page": 10,
+        "excerpt": "All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201.",
+        "url": null,
+        "cohort": "Cover: Summer 2025 or before; some check sheets conflict. Year-only 2025 is ambiguous."
+      }
+    }
+  ]
+}

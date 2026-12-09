@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "platform": "macOS-26.3-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7",
+  "tests": {
+    "rebuild": 23,
+    "legacy": 26,
+    "total": 49,
+    "status": "passed"
+  },
+  "dependencies": "pip check: No broken requirements found",
+  "protected_legacy_files": 53,
+  "browser": {
+    "status": "passed",
+    "desktop": {
+      "width": 1440,
+      "documentWidth": 1440,
+      "profileWidth": 529.03125,
+      "workspaceWidth": 1376,
+      "fonts": [
+        "Arial, Helvetica, sans-serif",
+        "Arial, Helvetica, sans-serif"
+      ],
+      "groups": 3
+    },
+    "tablet": {
+      "width": 1024,
+      "documentWidth": 1024
+    },
+    "mobile": {
+      "width": 390,
+      "documentWidth": 390
+    },
+    "errors": [],
+    "checks": [
+      "four goal types",
+      "12 categories and industries",
+      "four quant roles",
+      "free text survives context changes",
+      "real grouped recommendations",
+      "save/compare/annotate/export",
+      "real browser persistence",
+      "AND/OR pathway",
+      "topic browser",
+      "coverage and model disclosure",
+      "Statistics pre-2024 unknown plan",
+      "local annotation starts unknown",
+      "portable offline independent review works"
+    ]
+  },
+  "review_status": {
+    "relevance-train": {
+      "status": "Awaiting actual review"
+    },
+    "relevance-validation": {
+      "status": "Awaiting actual review"
+    },
+    "relevance-test": {
+      "status": "Awaiting actual review"
+    },
+    "skills-train": {
+      "status": "Awaiting actual review"
+    },
+    "skills-validation": {
+      "status": "Awaiting actual review"
+    },
+    "skills-test": {
+      "status": "Awaiting actual review"
+    }
+  },
+  "new_models_trained": false,
+  "new_final_test_evaluated": false,
+  "hosted": false,
+  "docker_built": false,
+  "clean_linux_install_verified": false,
+  "original_submission_sha256": "a7ac17f6a2b67deb882d1e9405c7626d6ba6e87ae93d6a7db40bb56c1533922b",
+  "release_archive_check": {
+    "integrity": "passed",
+    "extracted_fresh_path": "passed",
+    "packaged_source_fallback_without_original_downloads": "passed",
+    "typed_lexical_recommendation": "passed",
+    "environment": "Existing installed environment reused; not a clean dependency installation"
+  },
+  "cleanup_verification": "Formatting and offline review export checked; no new model training or final evaluation."
+}

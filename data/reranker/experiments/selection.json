@@ -1,0 +1,85 @@
+{
+  "selected": {
+    "id": "small",
+    "hidden": [
+      8,
+      4
+    ],
+    "lr": 0.01,
+    "dropout": 0.0,
+    "weight_decay": 0.0,
+    "best_epoch": 65,
+    "epochs_run": 90,
+    "validation_ndcg": 0.8277579149300699,
+    "validation_loss": 0.3263210654258728,
+    "parameters": 97
+  },
+  "configurations": [
+    {
+      "id": "small",
+      "hidden": [
+        8,
+        4
+      ],
+      "lr": 0.01,
+      "dropout": 0.0,
+      "weight_decay": 0.0,
+      "best_epoch": 65,
+      "epochs_run": 90,
+      "validation_ndcg": 0.8277579149300699,
+      "validation_loss": 0.3263210654258728,
+      "parameters": 97
+    },
+    {
+      "id": "medium",
+      "hidden": [
+        16,
+        8
+      ],
+      "lr": 0.003,
+      "dropout": 0.1,
+      "weight_decay": 0.001,
+      "best_epoch": 24,
+      "epochs_run": 49,
+      "validation_ndcg": 0.8228992196922459,
+      "validation_loss": 0.3440619111061096,
+      "parameters": 257
+    },
+    {
+      "id": "wide",
+      "hidden": [
+        32,
+        16
+      ],
+      "lr": 0.001,
+      "dropout": 0.2,
+      "weight_decay": 0.01,
+      "best_epoch": 41,
+      "epochs_run": 66,
+      "validation_ndcg": 0.7967822894478791,
+      "validation_loss": 0.30912119150161743,
+      "parameters": 769
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "queries": 28,
+      "families": 14,
+      "pairs": 200
+    },
+    "validation": {
+      "queries": 10,
+      "families": 5,
+      "pairs": 74
+    },
+    "test": {
+      "queries": 10,
+      "families": 5,
+      "pairs": 76
+    }
+  },
+  "scaler_fit": "200 explicitly judged training pairs only",
+  "export_parity": "passed: PyTorch vs NumPy on 32 training rows",
+  "test_accessed": false,
+  "plan_sha256": "091824b896a1de834c0df01cfd444fb1ce294284cfd4808b55fd6b1d55a72900"
+}

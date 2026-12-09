@@ -1,0 +1,1977 @@
+{
+  "version": "goal-first-v3-2026-12-08",
+  "prerequisites": {
+    "COMPSCI 201": {
+      "expression": {
+        "any": [
+          {
+            "course": "COMPSCI 101"
+          },
+          {
+            "course": "COMPSCI 102"
+          },
+          {
+            "course": "COMPSCI 116"
+          },
+          {
+            "course": "EGR 103L"
+          },
+          {
+            "unknown": "or equivalent (approval unverified)"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1352",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1352,
+        "excerpt": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent."
+      },
+      "note": "Catalog lists 101/102 without L; 101L/102L are not automatically substituted.",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 250D": {
+      "expression": {
+        "course": "COMPSCI 201"
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1364",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1364,
+        "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 250D": {
+      "expression": {
+        "course": "COMPSCI 201"
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1844",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1844,
+        "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 310": {
+      "expression": {
+        "all": [
+          {
+            "course": "COMPSCI 201"
+          },
+          {
+            "any": [
+              {
+                "course": "COMPSCI 210D"
+              },
+              {
+                "course": "COMPSCI 250D"
+              },
+              {
+                "course": "ECE 250D"
+              }
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1376",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1376,
+        "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 353": {
+      "expression": {
+        "all": [
+          {
+            "course": "COMPSCI 201"
+          },
+          {
+            "any": [
+              {
+                "course": "COMPSCI 210D"
+              },
+              {
+                "course": "COMPSCI 250D"
+              },
+              {
+                "course": "ECE 250D"
+              }
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1859",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1859,
+        "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 316": {
+      "expression": {
+        "all": [
+          {
+            "course": "COMPSCI 201"
+          },
+          {
+            "any": [
+              {
+                "course": "COMPSCI 210D"
+              },
+              {
+                "course": "COMPSCI 250D"
+              }
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1377",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1377,
+        "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 330": {
+      "expression": {
+        "all": [
+          {
+            "course": "COMPSCI 201"
+          },
+          {
+            "any": [
+              {
+                "course": "COMPSCI 230"
+              },
+              {
+                "course": "COMPSCI 231"
+              },
+              {
+                "course": "COMPSCI 232"
+              }
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1382",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1382,
+        "excerpt": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232."
+      },
+      "note": "231D is not silently treated as 231.",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 371": {
+      "expression": {
+        "course": "COMPSCI 201"
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1396",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1396,
+        "excerpt": "Fundamental concepts of supervised machine learning, with sample algorithms and applications. Focuses on how to think about machine learning problems and solutions, rather than on a systematic coverage of techniques. Serves as an introduction to the methods of machine learning. Prerequisite: Computer Science 201. Recommended Prerequisites: Mathematics 221, 218, or 216 or equivalent; Mathematics 212 or equivalent; and Mathematics 230, Statistical Science 230 or equivalent."
+      },
+      "note": "Recommended math/statistics preparation is additional guidance, not a mandatory gate; read the excerpt.",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "COMPSCI 356": {
+      "expression": {
+        "any": [
+          {
+            "course": "ECE 250D"
+          },
+          {
+            "course": "COMPSCI 210D"
+          },
+          {
+            "course": "COMPSCI 250D"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1392",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1392,
+        "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 356": {
+      "expression": {
+        "any": [
+          {
+            "course": "ECE 250D"
+          },
+          {
+            "course": "COMPSCI 210D"
+          },
+          {
+            "course": "COMPSCI 250D"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1860",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1860,
+        "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 351": {
+      "expression": {
+        "any": [
+          {
+            "course": "COMPSCI 210D"
+          },
+          {
+            "course": "COMPSCI 250D"
+          },
+          {
+            "course": "ECE 250D"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1858",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1858,
+        "excerpt": "This course covers requirements analysis, design principles, abstraction, design patterns, software architecture, code reviews, code walks, code inspections, testing, maintenance, code improvement, and teamwork. Prerequisite: COMPSCI 210D or COMPSCI/ECE 250D."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 270DL": {
+      "expression": {
+        "all": [
+          {
+            "course": "PHYSICS 152L"
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 212"
+              },
+              {
+                "course": "MATH 219"
+              },
+              {
+                "course": "MATH 222"
+              }
+            ]
+          },
+          {
+            "course": "ECE 110L"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1846",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1846,
+        "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "ECE 480": {
+      "expression": {
+        "all": [
+          {
+            "any": [
+              {
+                "course": "MATH 216"
+              },
+              {
+                "course": "MATH 218"
+              },
+              {
+                "course": "MATH 221"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "course": "STA 130L"
+              },
+              {
+                "course": "STA 240L"
+              },
+              {
+                "course": "MATH 230"
+              },
+              {
+                "course": "MATH 340"
+              },
+              {
+                "course": "ECE 380"
+              },
+              {
+                "course": "ECE 555"
+              },
+              {
+                "course": "EGR 238L"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "course": "EGR 103L"
+              },
+              {
+                "course": "COMPSCI 101L"
+              },
+              {
+                "course": "COMPSCI 201"
+              }
+            ]
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r1882",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 1882,
+        "excerpt": "This course discusses topics in Bayesian probability and its application to foundations of statistical learning. The primary objectives of the course are to provide a mathematically rigorous foundation in Bayesian probability and inference, develop strong intuition for Bayesian constructs, provide a foundation in statistical learning, and to show how Bayesian methods are fundamental to a variety of modern statistical learning techniques. Topics include probabilistic reasoning, Bayesian inference, linear models, mixture models, and model selection. Prerequisite: (Mathematics 216, 218, or 221) and (Statistical Science 130L, Statistical Science 240L, Mathematics 230, Mathematics 340, ECE 380, ECE 555, or EGR 238L) and (EGR 103L, Computer Science 101L, or Computer Science 201)."
+      },
+      "note": "",
+      "review_state": "AI-curated source check; not advisor validated"
+    },
+    "STA 402L": {
+      "expression": {
+        "all": [
+          {
+            "course": "STA 221L"
+          },
+          {
+            "course": "STA 332"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r7028",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 7028,
+        "excerpt": "Principles of data analysis and advanced statistical modeling. Bayesian inference, prior and posterior distributions. Linear, multivariate, and multi-level models. Model checking and selection. Stochastic simulation by Markov Chain Monte Carlo. Prerequisites: Regression (STA 221L) and Statistical Inference (STA 332). Not open to students with credit for STA 360L, STA 602L, or STA 702L."
+      },
+      "note": "Other restrictions in the full catalog description still need review.",
+      "review_state": "AI-curated exact catalog condition"
+    },
+    "STA 440L": {
+      "expression": {
+        "any": [
+          {
+            "course": "STA 360L"
+          },
+          {
+            "course": "STA 402L"
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r7030",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 7030,
+        "excerpt": "Students apply statistical analysis skills to in-depth data analysis projects ranging across diverse application areas including but not limited to energy, environmental sustainability, global health, information and culture, brain sciences, and social networks. Students practice cutting-edge statistical methods and communicate their results both technically and non-technically via presentations and written reports. Prerequisite: STA 360L or STA 402L."
+      },
+      "note": "Other restrictions in the full catalog description still need review.",
+      "review_state": "AI-curated exact catalog condition"
+    },
+    "STA 323L": {
+      "expression": {
+        "any": [
+          {
+            "any": [
+              {
+                "course": "STA 198CNL"
+              },
+              {
+                "course": "STA 198L"
+              },
+              {
+                "course": "STA 199CCL"
+              },
+              {
+                "course": "STA 199L"
+              }
+            ]
+          },
+          {
+            "subject_level": {
+              "subject": "STA",
+              "minimum": 200
+            }
+          }
+        ]
+      },
+      "source": {
+        "id": "course-catalog:3da2a7cb063e:r7019",
+        "document_id": "course-catalog",
+        "version": "3da2a7cb063e",
+        "filename": "courses-report.2026-12-04.csv",
+        "row": 7019,
+        "excerpt": "A practical introduction to statistical programming focusing on the R programming language. Students will engage with the programming challenges inherent in the various stages of modern statistical analyses, including everything from data collection/aggregation/cleaning to visualization and exploratory analysis to statistical model building and evaluation. This course places an emphasis on modern approaches/best practices for programming, including source control, collaborative coding, literate and reproducible programming, and distributed and multicore computing. Prerequisite: STA 198CNL, 198L, 199CCL, 199L, or an STA course 200-level and above."
+      },
+      "note": "Other restrictions in the full catalog description still need review.",
+      "review_state": "AI-curated exact catalog condition"
+    }
+  },
+  "requirements": [
+    {
+      "id": "ece-core",
+      "title": "ECE required core",
+      "expression": {
+        "any": [
+          {
+            "course": "ECE 110L"
+          },
+          {
+            "course": "ECE 230L"
+          },
+          {
+            "course": "ECE 250D"
+          },
+          {
+            "course": "ECE 270DL"
+          },
+          {
+            "course": "ECE 280L"
+          }
+        ]
+      },
+      "scope": {
+        "program": "ECE",
+        "degree": "BSE",
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "source": {
+        "id": "ece-handbook:28d5f32c2717:p10",
+        "document_id": "ece-handbook",
+        "version": "28d5f32c2717",
+        "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+        "page": 10,
+        "url": null,
+        "excerpt": "Version F25.1 10.15.2025  10 \nEngineering Computation and Computer Programming \nAll ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201. NOTE: Students who place into \nComputer Science 201 (e.g., by having CS AP credit) are not required to take EGR 103L or EGR \n105L. Either EGR 103L or EGR 105L or"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "ece-cs201",
+      "title": "ECE programming: COMPSCI 201",
+      "expression": {
+        "any": [
+          {
+            "course": "COMPSCI 201"
+          }
+        ]
+      },
+      "scope": {
+        "program": "ECE",
+        "degree": "BSE",
+        "min_year": 2021,
+        "max_year": 2024
+      },
+      "source": {
+        "id": "ece-handbook:28d5f32c2717:p10",
+        "document_id": "ece-handbook",
+        "version": "28d5f32c2717",
+        "filename": "20251015_ECEhandbook_F25_preF25.pdf",
+        "page": 10,
+        "url": null,
+        "excerpt": "Version F25.1 10.15.2025  10 \nEngineering Computation and Computer Programming \nAll ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if \nthey matriculated Fall 2024 or later) and Computer Science 201. NOTE: Students who place into \nComputer Science 201 (e.g., by having CS AP credit) are not required to take EGR 103L or EGR \n105L. Either EGR 103L or EGR 105L or"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "cs-ai",
+      "title": "CS AI option",
+      "expression": {
+        "any": [
+          {
+            "any": [
+              {
+                "course": "COMPSCI 370"
+              },
+              {
+                "course": "COMPSCI 570"
+              },
+              {
+                "course": "COMPSCI 371"
+              },
+              {
+                "course": "COMPSCI 671"
+              },
+              {
+                "course": "COMPSCI 372"
+              },
+              {
+                "course": "COMPSCI 526"
+              },
+              {
+                "course": "COMPSCI 527"
+              },
+              {
+                "course": "COMPSCI 575"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "topic": {
+                  "course": "COMPSCI 590",
+                  "value": "Machine Learning for Healthcare"
+                }
+              },
+              {
+                "term": {
+                  "course": "COMPSCI 590",
+                  "value": "Spring 2027"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "CS",
+        "degree": "BS",
+        "entry_year": 2026,
+        "entry_term": "Fall",
+        "plan": "cs-bs-2026"
+      },
+      "source": {
+        "id": "cs-bs-current:db03b7b65edf:p2",
+        "document_id": "cs-bs-current",
+        "version": "db03b7b65edf",
+        "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+        "page": 2,
+        "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+        "excerpt": " 570\nCOMPSCI 371 OR COMPSCI 671\nCOMPSCI 372\nCOMPSCI 526\nCOMPSCI 527\nCOMPSCI 575\nCOMPSCI 590 - Special Topics in Machine Learning for Healthcare (Spring 2027)\n■\n■\n■\n■\n■\n■\n■\nElectives (4 units)\n3 COMPSCI courses - 200-level or higher, with QC code, one of which MAY be a COMPSCI independent study course\n1 COMPSCI course - 200-level or higher and MAY be an independent study course which has a substantial emphasis on\ncomputer science topics within any department approved by the Di"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "cs-systems",
+      "title": "CS systems option",
+      "expression": {
+        "any": [
+          {
+            "course": "COMPSCI 310"
+          },
+          {
+            "course": "COMPSCI 510"
+          },
+          {
+            "course": "COMPSCI 316"
+          },
+          {
+            "course": "COMPSCI 516"
+          },
+          {
+            "course": "COMPSCI 345"
+          },
+          {
+            "course": "COMPSCI 350L"
+          },
+          {
+            "course": "COMPSCI 550"
+          },
+          {
+            "course": "COMPSCI 351"
+          },
+          {
+            "course": "COMPSCI 581"
+          },
+          {
+            "course": "COMPSCI 356"
+          },
+          {
+            "course": "COMPSCI 514"
+          },
+          {
+            "course": "COMPSCI 512"
+          }
+        ]
+      },
+      "scope": {
+        "program": "CS",
+        "degree": "BS",
+        "entry_year": 2026,
+        "entry_term": "Fall",
+        "plan": "cs-bs-2026"
+      },
+      "source": {
+        "id": "cs-bs-current:db03b7b65edf:p2",
+        "document_id": "cs-bs-current",
+        "version": "db03b7b65edf",
+        "filename": "Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+        "page": 2,
+        "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+        "excerpt": "ent of Computer Science\nPage 2 of 5https://cs.duke.edu/undergraduate/degrees/BS\nSystems Core Course (1 unit)\nArtiﬁcial Intelligence Core Course (1 unit)\nElectives (4 units)\nHow can I declare the BS in Computer Science major?\n5. COMPSCI 330\nSystems Course (1 unit) - one of the following:\nCOMPSCI 310 OR COMPSCI 510\nCOMPSCI 316 OR COMPSCI 516\nCOMPSCI 345\nCOMPSCI 350L OR COMPSCI 550\nCOMPSCI 351 OR COMPSCI 581\nCOMPSCI 356 OR COMPSCI 514\nCOMPSCI 512\n■\n■\n■\n■\n■\n■\n■\nArtiﬁcial Intellig"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "math-la-BS",
+      "title": "Math linear algebra and proof preparation",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 221"
+          },
+          {
+            "all": [
+              {
+                "course": "MATH 218"
+              },
+              {
+                "any": [
+                  {
+                    "course": "MATH 240"
+                  },
+                  {
+                    "course": "MATH 242"
+                  },
+                  {
+                    "course": "MATH 245"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "BS",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p1",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 1,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ation credit for Calculus II) OR\nMATH 122 (transfer credit for Calculus II)\nAND\nMATH 221: Linear Algebra and Applications OR\nMATH 218 Matrices and Vector Spaces AND one of:\nMATH 240: Introduction to Applied Mathematics:\nModeling, Equations and Proofs\nMATH 242: Discrete Mathematics and Proofs\nMATH 245 Introduction to Mathematics: Example,\nConjecture, and Proof\nAND\nMATH 212: Multivariable Calculus OR\nMATH 219: Multivariable Calculus OR\nMATH 222: Advanced Multivariable Calculus\n"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "note": "MATH 218 is an exact source code; 218D and 218D-1 are not silently aliased. Current supplied Math snapshot; cohort applicability unverified."
+    },
+    {
+      "id": "math-algebra-BS",
+      "title": "Math algebra requirement",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 401"
+          },
+          {
+            "course": "MATH 501"
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "BS",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ies as soon as possible.\nMath Courses\nFor B.S. Math Degree For A.B. Math Degree\nMATH 401: Introduction to Abstract Algebra OR\nMATH 501: Introduction to Algebraic Structures I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nSIX additional math courses numbered 226 or above, no\nmore of THREE of which may be at the 200 level,\nincluding at least one of the following courses:\nMATH 333: Complex Analysis\nMATH 343: Statistics\nMATH 411: Topology\nMATH 412: "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "math-analysis-BS",
+      "title": "Math analysis requirement",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 431"
+          },
+          {
+            "course": "MATH 531"
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "BS",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ion to Abstract Algebra OR\nMATH 501: Introduction to Algebraic Structures I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nSIX additional math courses numbered 226 or above, no\nmore of THREE of which may be at the 200 level,\nincluding at least one of the following courses:\nMATH 333: Complex Analysis\nMATH 343: Statistics\nMATH 411: Topology\nMATH 412: Topology with Applications\nMATH 421: Di!erential Geometry\nMATH 502: Introduction to Algebraic Struc"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "math-electives-BS",
+      "title": "Math additional courses (6)",
+      "expression": {
+        "unknown": "6 additional MATH courses numbered 226+; maximum three at 200 level, no S/U. BS also needs a listed breadth choice. Full count/grade/overlap audit is not implemented."
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "BS",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": " I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nSIX additional math courses numbered 226 or above, no\nmore of THREE of which may be at the 200 level,\nincluding at least one of the following courses:\nMATH 333: Complex Analysis\nMATH 343: Statistics\nMATH 411: Topology\nMATH 412: Topology with Applications\nMATH 421: Di!erential Geometry\nMATH 502: Introduction to Algebraic Structures II\nMATH 532: Real Analysis II\nMATH 541: Applied Stochastic Processe"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "required_additional_count": 6,
+      "maximum_200_level": 3
+    },
+    {
+      "id": "math-science-pair",
+      "title": "Math BS selected science-pair alternatives",
+      "expression": {
+        "any": [
+          {
+            "all": [
+              {
+                "course": "ECE 110L"
+              },
+              {
+                "course": "ECE 280L"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "course": "COMPSCI 330"
+              },
+              {
+                "any": [
+                  {
+                    "course": "COMPSCI 334"
+                  },
+                  {
+                    "course": "COMPSCI 335"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "any": [
+                  {
+                    "course": "STA 210L"
+                  },
+                  {
+                    "course": "STA 221L"
+                  }
+                ]
+              },
+              {
+                "any": [
+                  {
+                    "course": "STA 325L"
+                  },
+                  {
+                    "course": "STA 360L"
+                  },
+                  {
+                    "course": "STA 402L"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "unknown": "Other Physics/Economics/Biology/Chemistry alternatives exist in the source; advanced substitutions need DUS approval."
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "BS",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p3",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 3,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": " 301D) AND ECON 210D\nElectrical and Computer Engineering: ECE 110L AND ECE 280L\nComputer Science: COMPSCI 330 AND (COMPSCI 334 OR COMPSCI 335)\nBiology: BIOLOGY 201L AND BIOLOGY 202L\n       OR BIOLOGY 203L AND BIOLOGY 215\n       OR (BIOLOGY 201L OR BIOLOGY 203L) AND (BIOLOGY 329L OR BIOLOGY 329D)\n       OR (BIOLOGY 201L OR BIOLOGY 203L) AND (BIOLOGY 209 OR BIOLOGY 460)\nChemistry: CHEM 21 (AP), 101DL, OR 110DL\n      AND CHEM 201DL\nStudents who choose the PHYSICS 161D/162D seque"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "note": "Selected alternatives only; no science-pair requirement for AB."
+    },
+    {
+      "id": "math-la-AB",
+      "title": "Math linear algebra and proof preparation",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 221"
+          },
+          {
+            "all": [
+              {
+                "course": "MATH 218"
+              },
+              {
+                "any": [
+                  {
+                    "course": "MATH 240"
+                  },
+                  {
+                    "course": "MATH 242"
+                  },
+                  {
+                    "course": "MATH 245"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "AB",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p1",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 1,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ation credit for Calculus II) OR\nMATH 122 (transfer credit for Calculus II)\nAND\nMATH 221: Linear Algebra and Applications OR\nMATH 218 Matrices and Vector Spaces AND one of:\nMATH 240: Introduction to Applied Mathematics:\nModeling, Equations and Proofs\nMATH 242: Discrete Mathematics and Proofs\nMATH 245 Introduction to Mathematics: Example,\nConjecture, and Proof\nAND\nMATH 212: Multivariable Calculus OR\nMATH 219: Multivariable Calculus OR\nMATH 222: Advanced Multivariable Calculus\n"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "note": "MATH 218 is an exact source code; 218D and 218D-1 are not silently aliased. Current supplied Math snapshot; cohort applicability unverified."
+    },
+    {
+      "id": "math-algebra-AB",
+      "title": "Math algebra requirement",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 401"
+          },
+          {
+            "course": "MATH 501"
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "AB",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ies as soon as possible.\nMath Courses\nFor B.S. Math Degree For A.B. Math Degree\nMATH 401: Introduction to Abstract Algebra OR\nMATH 501: Introduction to Algebraic Structures I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nSIX additional math courses numbered 226 or above, no\nmore of THREE of which may be at the 200 level,\nincluding at least one of the following courses:\nMATH 333: Complex Analysis\nMATH 343: Statistics\nMATH 411: Topology\nMATH 412: "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "math-analysis-AB",
+      "title": "Math analysis requirement",
+      "expression": {
+        "any": [
+          {
+            "course": "MATH 431"
+          },
+          {
+            "course": "MATH 531"
+          }
+        ]
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "AB",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": "ion to Abstract Algebra OR\nMATH 501: Introduction to Algebraic Structures I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nSIX additional math courses numbered 226 or above, no\nmore of THREE of which may be at the 200 level,\nincluding at least one of the following courses:\nMATH 333: Complex Analysis\nMATH 343: Statistics\nMATH 411: Topology\nMATH 412: Topology with Applications\nMATH 421: Di!erential Geometry\nMATH 502: Introduction to Algebraic Struc"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "math-electives-AB",
+      "title": "Math additional courses (5)",
+      "expression": {
+        "unknown": "5 additional MATH courses numbered 226+; maximum three at 200 level, no S/U. BS also needs a listed breadth choice. Full count/grade/overlap audit is not implemented."
+      },
+      "scope": {
+        "program": "MATH",
+        "degree": "AB",
+        "plan": "math-current"
+      },
+      "source": {
+        "id": "mathematics-major:811149bed217:p2",
+        "document_id": "mathematics-major",
+        "version": "811149bed217",
+        "filename": "Math Major | Department of Mathematics.pdf",
+        "page": 2,
+        "url": "https://math.duke.edu/undergraduate/major",
+        "excerpt": " I\nAND\nMATH 431: Introduction to Real Analysis OR\nMATH 531: Real Analysis I\nAND\nFIVE additional math courses numbered 226 or above, no more of\nTHREE of which may be at the 200 level. Independent studies may\nbe counted toward the count of ﬁve courses.\n \nNote: Courses taken on an S/U basis may not be counted for the major.\nScience Courses\nFor B.S. Math Degree For A.B. Math Degree\nThe B.S. Math degree requires a pair of science courses from the following list: No science courses"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "required_additional_count": 5,
+      "maximum_200_level": 3
+    },
+    {
+      "id": "stats-BS-new-regression",
+      "title": "Statistics regression core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 221L"
+          },
+          {
+            "all": [
+              {
+                "course": "STA 210L"
+              },
+              {
+                "course": "STA 211"
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": " humans and natural systems interact in our complex world? Constellation).\nCore\nSTA 221L - Regression Analysis: Theory and Applications\nThe combination of STA 210L Regression Analysis and STA 211 Mathematics of Regression may also count. STA 211 was\ntaught for the last time in Fall 2024.\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduct"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-new-probability",
+      "title": "Statistics probability core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 240L"
+          },
+          {
+            "course": "STA 230"
+          },
+          {
+            "course": "MATH 230"
+          },
+          {
+            "course": "STA 230S"
+          },
+          {
+            "course": "MATH 230S"
+          },
+          {
+            "course": "STA 231"
+          },
+          {
+            "course": "MATH 340"
+          },
+          {
+            "course": "MATH 231"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "f Regression may also count. STA 211 was\ntaught for the last time in Fall 2024.\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability or MATH 231 - An Algorithmic\nIntroduction to Probability and its Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Stati"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-new-inference",
+      "title": "Statistics inference core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 332"
+          },
+          {
+            "course": "MATH 343"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ts Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-new-bayesian",
+      "title": "Statistics Bayesian modeling core",
+      "expression": {
+        "course": "STA 402L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElect"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-new-capstone",
+      "title": "Statistics senior-year capstone",
+      "expression": {
+        "all": [
+          {
+            "course": "STA 440L"
+          },
+          {
+            "unknown": "Senior-year completion must be verified."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "n\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Science: Three Statistical Science courses above STA 240L\nOne of these courses can be an advanced MATH or COMPSCI course, with pre-a"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-computing",
+      "title": "Statistics computing core",
+      "expression": {
+        "course": "STA 323L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "y or MATH 231 - An Algorithmic\nIntroduction to Probability and its Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the cours"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-new-electives",
+      "title": "Statistics electives (3)",
+      "expression": {
+        "unknown": "3 qualifying statistics electives; content, independent-study limits and approvals need review."
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p2",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 2,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Science: Three Statistical Science courses above STA 240L\nOne of these courses can be an advanced MATH or COMPSCI course, with pre-approval from the DUS. For example, for\nstudents pursuing the Mathematical Statistics concentration, "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "elective_count": 3
+    },
+    {
+      "id": "stats-new-mathematical-statistics",
+      "title": "Statistics mathematical-statistics concentration",
+      "expression": {
+        "all": [
+          {
+            "course": "MATH 221"
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 212"
+              },
+              {
+                "course": "MATH 219"
+              },
+              {
+                "course": "MATH 222"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 431"
+              },
+              {
+                "course": "MATH 531"
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new",
+        "concentration": "mathematical-statistics"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p3",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 3,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": " Science in Statistical Science may choose to focus their studies with either a\nConcentration in Mathematical Statistics or a Concentration in Data Science.  \nConcentration in Mathematical Statistics\nThe Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics or a closely related\nﬁeld.\nThis concentration can be completed through the following course selection as part of the major:\nThe linear algebra prerequisite must be MA"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-new-data-science",
+      "title": "Statistics data-science concentration",
+      "expression": {
+        "all": [
+          {
+            "any": [
+              {
+                "course": "MATH 218"
+              },
+              {
+                "course": "MATH 221"
+              }
+            ]
+          },
+          {
+            "unknown": "At least two concentration electives, one from the narrower subgroup; topic/approval conditions need review."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-new",
+        "concentration": "data-science"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p3",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 3,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "focus their studies with either a\nConcentration in Mathematical Statistics or a Concentration in Data Science.  \nConcentration in Mathematical Statistics\nThe Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics or a closely related\nﬁeld.\nThis concentration can be completed through the following course selection as part of the major:\nThe linear algebra prerequisite must be MATH 221.\nThe multivariable calculus prerequisit"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-regression",
+      "title": "Statistics regression core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 210L"
+          },
+          {
+            "course": "STA 221L"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ecommended to take STA 198L -\n Introduction to Global Health Data Science.\nCore\nSTA 210L - Regression Analysis or STA 221L - Regression Analysis: Theory and Applications\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statist"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-probability",
+      "title": "Statistics probability core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 240L"
+          },
+          {
+            "course": "STA 230"
+          },
+          {
+            "course": "MATH 230"
+          },
+          {
+            "course": "STA 230S"
+          },
+          {
+            "course": "MATH 230S"
+          },
+          {
+            "course": "STA 231"
+          },
+          {
+            "course": "MATH 340"
+          },
+          {
+            "course": "MATH 231"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": " Regression Analysis or STA 221L - Regression Analysis: Theory and Applications\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nFor students who have not t"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-inference",
+      "title": "Statistics inference core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 332"
+          },
+          {
+            "course": "MATH 343"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "iry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nFor students who have not taken STA 221L, this course requires STA 211 - Mathematics of Regression as a pre-requisite or a\nco-requisite. STA 211 has been o\"ered for the last time in Fall 2024 and will not be o\"ered in subsequent semester"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-bayesian",
+      "title": "Statistics Bayesian modeling core",
+      "expression": {
+        "course": "STA 402L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "bility\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nFor students who have not taken STA 221L, this course requires STA 211 - Mathematics of Regression as a pre-requisite or a\nco-requisite. STA 211 has been o\"ered for the last time in Fall 2024 and will not be o\"ered in subsequent semesters.\nStudents wishing to take STA 402L who have already completed STA 210L "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-capstone",
+      "title": "Statistics senior-year capstone",
+      "expression": {
+        "all": [
+          {
+            "course": "STA 440L"
+          },
+          {
+            "unknown": "Senior-year completion must be verified."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "n\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Science: Three Statistical Science courses above STA 240L plus one elective from an applied ﬁeld, such as\nengineering, mathematics, "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BS-old-electives",
+      "title": "Statistics electives (3)",
+      "expression": {
+        "unknown": "3 qualifying statistics electives; content, independent-study limits and approvals need review. Old BS additionally requires an approved applied elective."
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p6",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 6,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Science: Three Statistical Science courses above STA 240L plus one elective from an applied ﬁeld, such as\nengineering, mathematics, natural sciences, or one of the quantitative social sciences.\nApplied elective must come from the li"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "elective_count": 3
+    },
+    {
+      "id": "stats-old-mathematical-statistics",
+      "title": "Statistics mathematical-statistics concentration",
+      "expression": {
+        "all": [
+          {
+            "course": "MATH 221"
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 212"
+              },
+              {
+                "course": "MATH 219"
+              },
+              {
+                "course": "MATH 222"
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 431"
+              },
+              {
+                "course": "MATH 531"
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old",
+        "concentration": "mathematical-statistics"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p7",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 7,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "cience in Statistical Science may choose to focus their studies with either the\nConcentration in Mathematical Statistics or the Concentration in Data Science.  \nConcentration in Mathematical Statistics\nThe Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics or a closely related\nﬁeld.\nThis concentration can be completed through the following course selection as part of the major:\nThe linear algebra prerequisite must be "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-old-data-science",
+      "title": "Statistics data-science concentration",
+      "expression": {
+        "all": [
+          {
+            "any": [
+              {
+                "course": "MATH 218"
+              },
+              {
+                "course": "MATH 221"
+              }
+            ]
+          },
+          {
+            "unknown": "At least two concentration electives, one from the narrower subgroup; topic/approval conditions need review."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BS",
+        "plan": "stats-old",
+        "concentration": "data-science"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p7",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 7,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "s their studies with either the\nConcentration in Mathematical Statistics or the Concentration in Data Science.  \nConcentration in Mathematical Statistics\nThe Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics or a closely related\nﬁeld.\nThis concentration can be completed through the following course selection as part of the major:\nThe linear algebra prerequisite must be MATH 221.\nThe multivariable calculus prerequisit"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-regression",
+      "title": "Statistics regression core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 221L"
+          },
+          {
+            "all": [
+              {
+                "course": "STA 210L"
+              },
+              {
+                "course": "STA 211"
+              }
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": " humans and natural systems interact in our complex world? Constellation).\nCore\nSTA 221L - Regression Analysis: Theory and Applications\nThe combination of STA 210L Regression Analysis and STA 211 Mathematics of Regression may also count. STA 211 was\ntaught for the last time in Fall 2024.\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduct"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-probability",
+      "title": "Statistics probability core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 240L"
+          },
+          {
+            "course": "STA 230"
+          },
+          {
+            "course": "MATH 230"
+          },
+          {
+            "course": "STA 230S"
+          },
+          {
+            "course": "MATH 230S"
+          },
+          {
+            "course": "STA 231"
+          },
+          {
+            "course": "MATH 340"
+          },
+          {
+            "course": "MATH 231"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "f Regression may also count. STA 211 was\ntaught for the last time in Fall 2024.\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability or MATH 231 - An Algorithmic\nIntroduction to Probability and its Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Stati"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-inference",
+      "title": "Statistics inference core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 332"
+          },
+          {
+            "course": "MATH 343"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ts Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-bayesian",
+      "title": "Statistics Bayesian modeling core",
+      "expression": {
+        "course": "STA 402L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElect"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-capstone",
+      "title": "Statistics senior-year capstone",
+      "expression": {
+        "all": [
+          {
+            "course": "STA 440L"
+          },
+          {
+            "unknown": "Senior-year completion must be verified."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "n\npetition to the course instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Arts: Two Statistical Science courses above STA 240L\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-computing",
+      "title": "Statistics computing core",
+      "expression": {
+        "course": "STA 323L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "y or MATH 231 - An Algorithmic\nIntroduction to Probability and its Applications\nSTA 323L - Statistical Computing (previously numbered STA 323D)\nSTA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\nStudents wishing to take STA 402L who have already completed STA 210L without STA 211 must ﬁrst take STA 221L or can\npetition to the cours"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-new-electives",
+      "title": "Statistics electives (2)",
+      "expression": {
+        "unknown": "2 qualifying statistics electives; content, independent-study limits and approvals need review."
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-new"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p4",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 4,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Arts: Two Statistical Science courses above STA 240L\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "elective_count": 2
+    },
+    {
+      "id": "stats-BA-old-regression",
+      "title": "Statistics regression core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 210L"
+          },
+          {
+            "course": "STA 221L"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p8",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 8,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "ecommended to take STA 198L -\n Introduction to Global Health Data Science.\nCore\nSTA 210L - Regression Analysis or STA 221L - Regression Analysis: Theory and Applications\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statist"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-old-probability",
+      "title": "Statistics probability core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 240L"
+          },
+          {
+            "course": "STA 230"
+          },
+          {
+            "course": "MATH 230"
+          },
+          {
+            "course": "STA 230S"
+          },
+          {
+            "course": "MATH 230S"
+          },
+          {
+            "course": "STA 231"
+          },
+          {
+            "course": "MATH 340"
+          },
+          {
+            "course": "MATH 231"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p8",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 8,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": " Regression Analysis or STA 221L - Regression Analysis: Theory and Applications\nSTA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability\nInquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-old-inference",
+      "title": "Statistics inference core",
+      "expression": {
+        "any": [
+          {
+            "course": "STA 332"
+          },
+          {
+            "course": "MATH 343"
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p8",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 8,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "iry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-old-bayesian",
+      "title": "Statistics Bayesian modeling core",
+      "expression": {
+        "course": "STA 402L"
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p8",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 8,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "bility\nSTA 332 / MATH 343 - Statistical Inference (previously numbered STA 432)\nSTA 402L - Bayesian Statistical Modeling and Data Analysis (previously numbered STA 360L)\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■\n■"
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-old-capstone",
+      "title": "Statistics senior-year capstone",
+      "expression": {
+        "all": [
+          {
+            "course": "STA 440L"
+          },
+          {
+            "unknown": "Senior-year completion must be verified."
+          }
+        ]
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p9",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 9,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "n petition to the\ncourse instructor to take STA 221L and STA 402L concurrently.\nSTA 440L - Case Studies in the Practice of Statistics\nThis course must be taken in the senior year.\nElectives\nElectives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by\ndegree program.\nBachelor of Arts: Three Statistical Science courses above STA 240L\nAll electives must contain statistical content beyond what is covered in STA "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated"
+    },
+    {
+      "id": "stats-BA-old-electives",
+      "title": "Statistics electives (3)",
+      "expression": {
+        "unknown": "3 qualifying statistics electives; content, independent-study limits and approvals need review."
+      },
+      "scope": {
+        "program": "STA",
+        "degree": "BA",
+        "plan": "stats-old"
+      },
+      "source": {
+        "id": "statistics-major:6c356c6bebcb:p9",
+        "document_id": "statistics-major",
+        "version": "6c356c6bebcb",
+        "filename": "Majors in Statistical Science | Statistical Science.pdf",
+        "page": 9,
+        "url": "https://stat.duke.edu/undergraduate/major",
+        "excerpt": "applications. The number of elective courses required varies by\ndegree program.\nBachelor of Arts: Three Statistical Science courses above STA 240L\nAll electives must contain statistical content beyond what is covered in STA 240L. Exceptions to this rule:\nOne of  STA 198L, STA 198CNL,  or STA 199L can count toward this requirement.\nSTA 601, STA 602L, and STA 611 cannot count toward this requirement.\nUp to one independent study at the 300- or 400-level can be used towards this "
+      },
+      "review_state": "AI-curated; source page visually checked; not advisor validated",
+      "elective_count": 3
+    }
+  ],
+  "math_221_alternative": {
+    "any": [
+      {
+        "course": "MATH 221"
+      },
+      {
+        "all": [
+          {
+            "course": "MATH 218"
+          },
+          {
+            "any": [
+              {
+                "course": "MATH 240"
+              },
+              {
+                "course": "MATH 242"
+              },
+              {
+                "course": "MATH 245"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

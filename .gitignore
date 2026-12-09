@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+models/hf-cache/
+models/all-MiniLM-L6-v2/
+models/embeddings-*.npz
+# Original evidence files in data/processed are retained: the preservation
+# manifest verifies them, including on a fresh clone.
+
+# Local course handouts/templates and rendered study pages are not app inputs.
+docs/references/*.pdf
+docs/references/*.docx
+docs/references/*.txt
+docs/references/*.png
+data/evaluation/.matplotlib/
+
+# Generated visual QA and task-local template contracts.
+tmp/
+
+# Generated delivery archives should not be committed into the final repository.
+output/
+
+# Local-only explicit feedback; never a shipped training dataset.
+data/v3/runtime.sqlite3*
+data/v3/*.sqlite3-journal
+data/v3/*.sqlite3-wal
+data/v3/*.sqlite3-shm
+
+# Formatter, test and presentation scratch files.
+.chart-data-*/
+.ruff_cache/
+.pytest_cache/
+.coverage
+*.log
+
+# Personal coursework and reviewer submissions stay local.
+docs/Duke_Course_Compass_Self_Assessment.docx
+data/v3/reviews/
+data/v3/benchmark/frozen/

@@ -1,0 +1,1083 @@
+{
+  "author": "AI-generated; human review pending",
+  "queries": [
+    {
+      "id": "v2-algorithms-1",
+      "family": "algorithms",
+      "query": "How can I reason about the running time of graph algorithms and choose efficient solutions?",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1382",
+          "code": "COMPSCI 330",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1382",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1382,
+            "excerpt": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1383",
+          "code": "COMPSCI 333",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1383",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1383,
+            "excerpt": "Design and implementation of modern algorithms. Stresses application and project based development of algorithmic techniques. Emphasis on algorithmic ideas that have had substantial impact in the real world, including approximation, randomization, hashing, streaming, spectral techniques, optimization, and search. Project-driven: Several homework assignments as well as a larger student-driven course project researching, designing, and implementing algorithms for a substantive problem with real world applications. Prerequisite: Computer Science 201 and and Computer Science 230 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1352",
+          "code": "COMPSCI 201",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1352",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1352,
+            "excerpt": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1385",
+          "code": "COMPSCI 335",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1385",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1385,
+            "excerpt": "An introduction to computational complexity theory: Turing machines and computability, (non)deterministic polynomial time (classes P and NP), space complexity (classes L, NL, PSPACE), reductions and completeness, parallel and randomized computation, Boolean circuits, Kolmogorov complexity. Prerequisite: Computer Science 230, 231, 232 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1855",
+          "code": "ECE 340L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1855",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1855,
+            "excerpt": "Ray optics, wave optics, beam optics, resonators, atom-photons, interaction, interference, diffraction, polarization, lasers, light detection, electromagnetic optics. Laboratory experiments apply concepts in basic optics. Prerequisite: Electrical and Computer Engineering 270L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-algorithms-2",
+      "family": "algorithms",
+      "query": "I need techniques for dynamic programming and deciding which computational problems are hard.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1382",
+          "code": "COMPSCI 330",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1382",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1382,
+            "excerpt": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1383",
+          "code": "COMPSCI 333",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1383",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1383,
+            "excerpt": "Design and implementation of modern algorithms. Stresses application and project based development of algorithmic techniques. Emphasis on algorithmic ideas that have had substantial impact in the real world, including approximation, randomization, hashing, streaming, spectral techniques, optimization, and search. Project-driven: Several homework assignments as well as a larger student-driven course project researching, designing, and implementing algorithms for a substantive problem with real world applications. Prerequisite: Computer Science 201 and and Computer Science 230 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1352",
+          "code": "COMPSCI 201",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1352",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1352,
+            "excerpt": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1385",
+          "code": "COMPSCI 335",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1385",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1385,
+            "excerpt": "An introduction to computational complexity theory: Turing machines and computability, (non)deterministic polynomial time (classes P and NP), space complexity (classes L, NL, PSPACE), reductions and completeness, parallel and randomized computation, Boolean circuits, Kolmogorov complexity. Prerequisite: Computer Science 230, 231, 232 or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1855",
+          "code": "ECE 340L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1855",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1855,
+            "excerpt": "Ray optics, wave optics, beam optics, resonators, atom-photons, interaction, interference, diffraction, polarization, lasers, light detection, electromagnetic optics. Laboratory experiments apply concepts in basic optics. Prerequisite: Electrical and Computer Engineering 270L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for algorithms; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-operating-systems-1",
+      "family": "operating-systems",
+      "query": "How do computers isolate programs, coordinate threads, and avoid deadlock?",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1376",
+          "code": "COMPSCI 310",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1859",
+          "code": "ECE 353",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1364",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1364,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1844",
+          "code": "ECE 250D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1855",
+          "code": "ECE 340L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1855",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1855,
+            "excerpt": "Ray optics, wave optics, beam optics, resonators, atom-photons, interaction, interference, diffraction, polarization, lasers, light detection, electromagnetic optics. Laboratory experiments apply concepts in basic optics. Prerequisite: Electrical and Computer Engineering 270L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-operating-systems-2",
+      "family": "operating-systems",
+      "query": "I want to learn about virtual memory, filesystems, and the services underneath application programs.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1376",
+          "code": "COMPSCI 310",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1376",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1376,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1859",
+          "code": "ECE 353",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1859",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1859,
+            "excerpt": "Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks, memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1354",
+          "code": "COMPSCI 210D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1354",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1354,
+            "excerpt": "This course provides a programmer's view of how computer systems execute programs and store information. It examines key computational abstraction levels below modern high-level languages; introduction to C, number and data representations, computer memory, assembly language, memory management, the operating-system process model, high-level machine architecture including the memory hierarchy, and introduction to concurrency. Prerequisite: Computer Science 201. Not open to students who have taken Computer Science 250D. Insructor: Lebeck, Chase, Zhou, Fain, Wills",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1364",
+          "code": "COMPSCI 250D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1364",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1364,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1844",
+          "code": "ECE 250D",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1844",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1844,
+            "excerpt": "Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1855",
+          "code": "ECE 340L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1855",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1855,
+            "excerpt": "Ray optics, wave optics, beam optics, resonators, atom-photons, interaction, interference, diffraction, polarization, lasers, light detection, electromagnetic optics. Laboratory experiments apply concepts in basic optics. Prerequisite: Electrical and Computer Engineering 270L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for operating-systems; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-semiconductors-1",
+      "family": "semiconductors",
+      "query": "I want to understand semiconductor materials and the device physics behind modern electronics.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1852",
+          "code": "ECE 330L",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1852",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1852,
+            "excerpt": "Fundamentals of semiconductor device physics (semiconductor technology, dopants and carrier concentrations, carrier drift and diffusion, semiconductor equations, semiconductor device models). Principles of semiconductor device analysis (current-voltage and capacitance-voltage characteristics). Static, small-signal, and dynamic operation of semiconductor contacts, PN-junction diodes, MOS capacitors, MOS field-effect transistors (MOSFETs), and bipolar-junction transistors (BJTs). SPICE models and parameter extraction. Fabrication and electrical characterization of MOS capacitors in the Shared Materials Instrumentation Facility (SMIF). Prerequisite: ECE 230L.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1843",
+          "code": "ECE 230L",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1843",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1843,
+            "excerpt": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1854",
+          "code": "ECE 332",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1854",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1854,
+            "excerpt": "Explore the physics of solids\u2014how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1365",
+          "code": "COMPSCI 255",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1365",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1365,
+            "excerpt": "Policy and technical elements of activity in cyberspace will continue to impact and shape global society. Provide a basic understanding of fundamental of cyber technologies and threats, national and international cyber policies and frameworks, and key topical issues in cyber. Students will be required to complete a written mid-term based on lectures and readings, present short classroom briefings, and engage in class discussions. The final will be a capstone written and oral presentation on a realistic cyber scenario applying knowledge from classwork and their own research. No prior skills or knowledge is required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1399",
+          "code": "COMPSCI 376",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1399",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1399,
+            "excerpt": "Natural Language Processing (NLP) has emerged as the cornerstone of generative artificial intelligence, bringing attention to a once niche domain. NLP applications are everywhere because language is everywhere. In this course we will explore and discuss a range of techniques designed to help machines perform tasks involving human language. This course follows the evolution of NLP from statistical approaches to deep learning based NLP, including a focus on large language transformer models. We will discuss modern developments and trends in NLP and LLMs. Students will learn about real world applications of NLP technologies and the complexities, ethics, and challenges faced in deploying them in enterprise scenarios.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1377",
+          "code": "COMPSCI 316",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1377",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1377,
+            "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-semiconductors-2",
+      "family": "semiconductors",
+      "query": "How are electronic devices fabricated and how do material properties affect their operation?",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1852",
+          "code": "ECE 330L",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1852",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1852,
+            "excerpt": "Fundamentals of semiconductor device physics (semiconductor technology, dopants and carrier concentrations, carrier drift and diffusion, semiconductor equations, semiconductor device models). Principles of semiconductor device analysis (current-voltage and capacitance-voltage characteristics). Static, small-signal, and dynamic operation of semiconductor contacts, PN-junction diodes, MOS capacitors, MOS field-effect transistors (MOSFETs), and bipolar-junction transistors (BJTs). SPICE models and parameter extraction. Fabrication and electrical characterization of MOS capacitors in the Shared Materials Instrumentation Facility (SMIF). Prerequisite: ECE 230L.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1843",
+          "code": "ECE 230L",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1843",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1843,
+            "excerpt": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1854",
+          "code": "ECE 332",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1854",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1854,
+            "excerpt": "Explore the physics of solids\u2014how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1365",
+          "code": "COMPSCI 255",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1365",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1365,
+            "excerpt": "Policy and technical elements of activity in cyberspace will continue to impact and shape global society. Provide a basic understanding of fundamental of cyber technologies and threats, national and international cyber policies and frameworks, and key topical issues in cyber. Students will be required to complete a written mid-term based on lectures and readings, present short classroom briefings, and engage in class discussions. The final will be a capstone written and oral presentation on a realistic cyber scenario applying knowledge from classwork and their own research. No prior skills or knowledge is required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1399",
+          "code": "COMPSCI 376",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1399",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1399,
+            "excerpt": "Natural Language Processing (NLP) has emerged as the cornerstone of generative artificial intelligence, bringing attention to a once niche domain. NLP applications are everywhere because language is everywhere. In this course we will explore and discuss a range of techniques designed to help machines perform tasks involving human language. This course follows the evolution of NLP from statistical approaches to deep learning based NLP, including a focus on large language transformer models. We will discuss modern developments and trends in NLP and LLMs. Students will learn about real world applications of NLP technologies and the complexities, ethics, and challenges faced in deploying them in enterprise scenarios.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1377",
+          "code": "COMPSCI 316",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for semiconductors; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1377",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1377,
+            "excerpt": "Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite: CompSci 201, and either CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-communications-1",
+      "family": "communications",
+      "query": "I want to study digital modulation and the reliable transmission of information over noisy channels.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1883",
+          "code": "ECE 483",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1883",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1883,
+            "excerpt": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1865",
+          "code": "ECE 380",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1865",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1865,
+            "excerpt": "Introduction to probability and random processes with example applications to processing data with uncertainty. Probability, conditional probability, discrete & continuous random variables, expected values, characteristic functions, multiple random variables. Intro to random processes, random discrete-time signals, power spectrum, autocorrelation, analysis of linear systems driven by wide-sense stationary random processes. Gaussian random processes, band limited white Gaussian noise. Intro to binary hypothesis testing, Bayesian signal detection, applications involving uncertain & random signals & noise. Prerequisite: ECE 280L, Math 212 or 219.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1847",
+          "code": "ECE 280L",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1847",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1847,
+            "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1392",
+          "code": "COMPSCI 356",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1392",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1392,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1860",
+          "code": "ECE 356",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1860",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1860,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1366",
+          "code": "COMPSCI 260",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1366",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1366,
+            "excerpt": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-communications-2",
+      "family": "communications",
+      "query": "How do communication systems encode and recover data in the presence of noise?",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1883",
+          "code": "ECE 483",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1883",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1883,
+            "excerpt": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1865",
+          "code": "ECE 380",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1865",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1865,
+            "excerpt": "Introduction to probability and random processes with example applications to processing data with uncertainty. Probability, conditional probability, discrete & continuous random variables, expected values, characteristic functions, multiple random variables. Intro to random processes, random discrete-time signals, power spectrum, autocorrelation, analysis of linear systems driven by wide-sense stationary random processes. Gaussian random processes, band limited white Gaussian noise. Intro to binary hypothesis testing, Bayesian signal detection, applications involving uncertain & random signals & noise. Prerequisite: ECE 280L, Math 212 or 219.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1847",
+          "code": "ECE 280L",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1847",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1847,
+            "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1392",
+          "code": "COMPSCI 356",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1392",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1392,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1860",
+          "code": "ECE 356",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1860",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1860,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1366",
+          "code": "COMPSCI 260",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for communications; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1366",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1366,
+            "excerpt": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-proofs-1",
+      "family": "proofs",
+      "query": "I want to learn rigorous reasoning with logic, mathematical proofs, and discrete structures.",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1357",
+          "code": "COMPSCI 230",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1357",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1357,
+            "excerpt": "Mathematical notations, logic, and proof; linear and matrix algebra; graphs, digraphs, trees, representations, and algorithms; counting, permutations, combinations, discrete probability, Markov models; advanced topics from algebraic structures, geometric structures, combinatorial optimization, number theory. Pre/corequisite: Computer Science 201. Not open to students who have taken CompSci 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1358",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1358,
+            "excerpt": "Intro to mathematical computer science. Use the lens of functional programming to learn discrete math and to write mathematical proofs. Topics include: Computation From a Mathematical Viewpoint; Functional Abstraction; Substitution Model; Iteration, Recursion and Induction; Number theory, RSA/Cryptography; Graph Theory; Set theory, Types & Functions; Analysis of Algorithms, Algorithmic Complexity; Lists, Trees, hierarchical data: Mathematical Proofs; Structural Induction; Streams; MapReduce; Computability & the Halting Theorem; Countability, and Equinumerosity; Computational Geometry ; Turing Reductions; Probability; Hidden Markov Models; Lower bounds; Motion Planning for Robotics. Recommended prerequiste: Math 111 or equivalent, Computer Science 101 or equivalent. Cannot take if taken Computer Science 230 or 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1359",
+          "code": "COMPSCI 232",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1359",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1359,
+            "excerpt": "This course takes a theoretical approach to probability, directed graphs, and Markov chains. Students will engage with proofs (both understanding proofs and constructing their own proofs) to investigate topics including discrete distributions, conditional probability, graphs, directed graphs, and Markov chains. Students will apply Markov models to novel contexts. Not open to students who have taken Computer Science 230.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1369",
+          "code": "COMPSCI 288",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1369",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1369,
+            "excerpt": "Topics in proof theory, model theory, and recursion theory; applications to computer science, formal linguistics, mathematics, and philosophy. Usually taught jointly by faculty members from the departments of computer science, mathematics, and philosophy. Prerequisite: PHIL 150 or PHIL 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1410",
+          "code": "COMPSCI 487",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1410",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1410,
+            "excerpt": "An introduction to mathematical logic focusing on first-order logic and the relationship between truth and provability. Topics include Peano arithmetic, G\u00f6del's completeness and incompleteness theorems, and some elementary model theory. Recommended prerequisite: Mathematics 216, 218, or 221.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    },
+    {
+      "id": "v2-proofs-2",
+      "family": "proofs",
+      "query": "How do formal proofs and discrete mathematics provide foundations for computer science?",
+      "completed": [],
+      "judgments": [
+        {
+          "course_id": "csv-1357",
+          "code": "COMPSCI 230",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1357",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1357,
+            "excerpt": "Mathematical notations, logic, and proof; linear and matrix algebra; graphs, digraphs, trees, representations, and algorithms; counting, permutations, combinations, discrete probability, Markov models; advanced topics from algebraic structures, geometric structures, combinatorial optimization, number theory. Pre/corequisite: Computer Science 201. Not open to students who have taken CompSci 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1358",
+          "code": "COMPSCI 231D",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1358",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1358,
+            "excerpt": "Intro to mathematical computer science. Use the lens of functional programming to learn discrete math and to write mathematical proofs. Topics include: Computation From a Mathematical Viewpoint; Functional Abstraction; Substitution Model; Iteration, Recursion and Induction; Number theory, RSA/Cryptography; Graph Theory; Set theory, Types & Functions; Analysis of Algorithms, Algorithmic Complexity; Lists, Trees, hierarchical data: Mathematical Proofs; Structural Induction; Streams; MapReduce; Computability & the Halting Theorem; Countability, and Equinumerosity; Computational Geometry ; Turing Reductions; Probability; Hidden Markov Models; Lower bounds; Motion Planning for Robotics. Recommended prerequiste: Math 111 or equivalent, Computer Science 101 or equivalent. Cannot take if taken Computer Science 230 or 232.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1359",
+          "code": "COMPSCI 232",
+          "grade": 3,
+          "rationale": "AI-authored direct content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1359",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1359,
+            "excerpt": "This course takes a theoretical approach to probability, directed graphs, and Markov chains. Students will engage with proofs (both understanding proofs and constructing their own proofs) to investigate topics including discrete distributions, conditional probability, graphs, directed graphs, and Markov chains. Students will apply Markov models to novel contexts. Not open to students who have taken Computer Science 230.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1369",
+          "code": "COMPSCI 288",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1369",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1369,
+            "excerpt": "Topics in proof theory, model theory, and recursion theory; applications to computer science, formal linguistics, mathematics, and philosophy. Usually taught jointly by faculty members from the departments of computer science, mathematics, and philosophy. Prerequisite: PHIL 150 or PHIL 250.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1410",
+          "code": "COMPSCI 487",
+          "grade": 2,
+          "rationale": "AI-authored supporting content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1410",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1410,
+            "excerpt": "An introduction to mathematical logic focusing on first-order logic and the relationship between truth and provability. Topics include Peano arithmetic, G\u00f6del's completeness and incompleteness theorems, and some elementary model theory. Recommended prerequisite: Mathematics 216, 218, or 221.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1875",
+          "code": "ECE 431",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1875",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1875,
+            "excerpt": "Efficient conversion of electrical energy is critical for electric and hybrid vehicles, wind and solar energy, power grids, computers, medical devices, and portables. This course teaches analysis and design of power electronic circuits for energy conversion, including circuit operation (converter topologies, steady-state modeling, switch realization), converter control (ac modeling, small-signal transfer functions, feedback), and magnetics (inductors, transformers). The course shares lectures with ECE/Energy Engineering 531, but has fewer assignments. Prerequisite: ECE 230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1856",
+          "code": "ECE 341L",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1856",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+            "cohort": "Not specified in CSV"
+          }
+        },
+        {
+          "course_id": "csv-1356",
+          "code": "COMPSCI 226",
+          "grade": 0,
+          "rationale": "AI-authored explicit negative content judgment for proofs; inspect the attached complete description.",
+          "source": {
+            "id": "csv-1356",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1356,
+            "excerpt": "This course serves as an introduction to a wide range of user-centered research study design methods and quantitative and qualitative data analysis techniques that students can use to capture users' perceived and real attitudes and behaviors toward technologies and policies. The course is most suitable for students who have some programming, algorithms, and data analysis background (e.g., an undergraduate computer programming course, such as Computer Science 201). In addition, having statistical knowledge and experience using statistical analysis tools, including R, Python, and STATA, is encouraged but not required.",
+            "cohort": "Not specified in CSV"
+          }
+        }
+      ],
+      "split": "test"
+    }
+  ]
+}

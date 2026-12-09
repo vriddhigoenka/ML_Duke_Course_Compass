@@ -1,0 +1,98 @@
+{
+  "status": "PROPOSED ONLY: not executed and not frozen for a new benchmark",
+  "existing_experiments": "Keep data/evaluation/, data/reranker/experiments/, models/reranker/ and lecture_baseline artifacts unchanged.",
+  "benchmark": {
+    "initial_target_intent_families": 120,
+    "paraphrases_per_family": 2,
+    "target_query_count": 240,
+    "judgments_per_query_target": 12,
+    "initial_target_judgment_count": 2880,
+    "split_unit": "intent family including all paraphrases/industry substitutions from the same scenario",
+    "train_families": 72,
+    "validation_families": 24,
+    "test_families": 24,
+    "seed": 20261208,
+    "unsupported_queries": "Additional fixed challenge set, separately reported; do not treat as 12-way career labels",
+    "labels": [
+      {
+        "grade": 3,
+        "meaning": "Directly teaches core goal skills"
+      },
+      {
+        "grade": 2,
+        "meaning": "Useful supporting knowledge"
+      },
+      {
+        "grade": 1,
+        "meaning": "Tangential connection"
+      },
+      {
+        "grade": 0,
+        "meaning": "Explicitly judged irrelevant"
+      }
+    ],
+    "unjudged_policy": "Unknown for training; never silently convert to a negative.",
+    "human_review": "Independent human-relevance review and adjudication on all scored test pairs; identify student versus advisor/expert reviewers accurately.",
+    "sampling": "Balance categories, four goal types and the four quant roles; distribute industries without requiring the full Cartesian product."
+  },
+  "models": [
+    "TF-IDF baseline",
+    "Frozen MiniLM cosine baseline",
+    "Fixed hybrid RRF baseline",
+    "Linear-logit learned scorer",
+    "Small ReLU MLP pointwise BCE",
+    "Pairwise MLP ranking objective",
+    "Optional compact cross-encoder after label review"
+  ],
+  "training": {
+    "scaler": "Fit on judged training pairs only",
+    "skill_tags": "Use out-of-fold or separately held-out predictions for ranker development",
+    "validation_configs_minimum": 3,
+    "optimizer_comparison": "Separate controlled experiment: SGD with momentum vs AdamW; same data/budget/selection criteria.",
+    "regularization": "Compare weight decay, dropout and early stopping; report selected model techniques rather than every tried technique.",
+    "scheduler": "Optional validation-motivated learning-rate schedule, with fixed-vs-scheduled comparison.",
+    "test_policy": "Open only after architecture, thresholds, grouping and model selection are frozen. New work after inspection requires a new untouched benchmark."
+  },
+  "factorial_ablation": {
+    "factors": [
+      "Structured role context absent/present",
+      "Learned skill features absent/present"
+    ],
+    "cells": 4,
+    "hold_fixed": [
+      "Goal text",
+      "Course corpus",
+      "Industry setting",
+      "Splits",
+      "Candidate budget",
+      "Other model/training settings"
+    ]
+  },
+  "evaluation": {
+    "ranking": [
+      "nDCG@5",
+      "Precision@5",
+      "Relative-pool Recall@5",
+      "Candidate recall@50"
+    ],
+    "classification": [
+      "Micro F1",
+      "Macro F1",
+      "Per-skill precision/recall",
+      "PR-AUC where support permits"
+    ],
+    "product": [
+      "Verified prerequisite correctness",
+      "Group assignment agreement",
+      "Unique learning-opportunity coverage",
+      "Median/p95 total server latency",
+      "Unsupported-goal abstention precision/coverage"
+    ],
+    "analysis": [
+      "Bootstrap by intent family, not by correlated query pair",
+      "Compare all methods on the same new benchmark",
+      "Report labeling uncertainty and duplicate/cross-list groups"
+    ]
+  },
+  "gate": "No improvement, deployment, calibrated-probability or rubric-completion claims until measured."
+}

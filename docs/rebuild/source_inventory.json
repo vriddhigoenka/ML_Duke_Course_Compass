@@ -1,0 +1,50 @@
+{
+  "status": "Planning source inventory; not a production ingestion manifest",
+  "sources": [
+    {
+      "file": "/Users/vriddhigoenka/Downloads/Bachelor of Science in Computer Science | Department of Computer Science.pdf",
+      "pages": 5,
+      "sha256": "db03b7b65edf894efe9505530ae460184f4cb4af7c6d431d90f48db28fa3d1c6",
+      "document_type": "degree_requirements",
+      "include_in_student_retrieval": true,
+      "snapshot_label": "2026-12-08 supplied PDF",
+      "status": "Inspected reference; structured rules still require implementation and review"
+    },
+    {
+      "file": "/Users/vriddhigoenka/Downloads/Majors in Statistical Science | Statistical Science.pdf",
+      "pages": 10,
+      "sha256": "6c356c6bebcb419953b3b6e1f19b65c3f5ed2fdb796a78a678879d1a542c2a97",
+      "document_type": "degree_requirements",
+      "include_in_student_retrieval": true,
+      "snapshot_label": "2026-12-08 supplied PDF",
+      "status": "Inspected reference; structured rules still require implementation and review"
+    },
+    {
+      "file": "/Users/vriddhigoenka/Downloads/Math Major | Department of Mathematics.pdf",
+      "pages": 4,
+      "sha256": "811149bed21726578631730fc2c25f112920bb93714981e702c7a099eaac78e8",
+      "document_type": "degree_requirements",
+      "include_in_student_retrieval": true,
+      "snapshot_label": "2026-12-08 supplied PDF",
+      "status": "Inspected reference; structured rules still require implementation and review"
+    },
+    {
+      "file": "/Users/vriddhigoenka/Downloads/Final Project \u2013 Intro to Applied ML - Dashboard.pdf",
+      "pages": 4,
+      "sha256": "3b10428bd9ab9cf09961d1a53b517ee1d33ce278d22e733e4f8ea65d02f6daaa",
+      "document_type": "course_project_reference",
+      "include_in_student_retrieval": false,
+      "snapshot_label": "2026-12-08 supplied PDF",
+      "status": "Inspected reference; structured rules still require implementation and review"
+    },
+    {
+      "file": "/Users/vriddhigoenka/Downloads/Final Project Handout \u2013 Intro to Applied ML - Dashboard.pdf",
+      "pages": 16,
+      "sha256": "2b36d2ec919ccc8aafe8c5d1daa350fee893b92ca2a7926d9550dcde213a16f4",
+      "document_type": "course_project_reference",
+      "include_in_student_retrieval": false,
+      "snapshot_label": "2026-12-08 supplied PDF",
+      "status": "Inspected reference; structured rules still require implementation and review"
+    }
+  ]
+}
