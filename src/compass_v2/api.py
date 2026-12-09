@@ -107,7 +107,8 @@ def create_app(semantic=True):
             version=VERSION,
             corpus=engine.index.report["corpus_sha256"],
             semantic=engine.index.model is not None,
-            trained_new_ranker=engine.active is not None,
+            trained_new_ranker=engine.active is not None
+            and getattr(engine.active, "trained", True),
         )
 
     @app.get("/api/v2/taxonomy")
@@ -127,16 +128,27 @@ def create_app(semantic=True):
         info = engine.index.model_info()
         if engine.active is not None:
             info.update(
-                mode="Reviewed-data ranker over frozen semantic and lexical features",
-                skill_model_available=True,
+                mode=(
+                    "Reviewed-data ranker"
+                    if getattr(engine.active, "trained", True)
+                    else "Reviewed retrieval baseline"
+                )
+                + " over the versioned catalog",
+                skill_model_available=hasattr(engine.active, "skill_meta"),
                 new_evaluation="Active bundle has a sealed final ranking evaluation; see its versioned report.",
                 context_weights={
-                    "status": "Context features are scored by the selected model; no fixed context bonus."
+                    "status": (
+                        "Context features are scored by the selected ranker; no fixed context bonus."
+                        if getattr(engine.active, "trained", True)
+                        else "Fixed career/industry settings chosen on validation; no learned scorer."
+                    )
                 },
             )
         return {
             **info,
-            "trained_ranker_available": engine.active is not None,
+            "trained_ranker_available": engine.active is not None
+            and getattr(engine.active, "trained", True),
+            "reviewed_selection_available": engine.active is not None,
             "active_model_error": engine.active_error,
             "active_model_id": engine.active.metadata["id"] if engine.active else None,
         }

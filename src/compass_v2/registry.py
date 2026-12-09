@@ -63,6 +63,18 @@ class ActiveModel:
 
 
 def load_active(index):
+    from .quality import ACTIVE as QUALITY_ACTIVE, QualityModel
+
+    if QUALITY_ACTIVE.exists():
+        if ACTIVE.exists():
+            return (
+                None,
+                "Two active model registries exist; explicitly keep one selection.",
+            )
+        try:
+            return QualityModel(index, json.loads(QUALITY_ACTIVE.read_text())), None
+        except (ValueError, KeyError, OSError) as error:
+            return None, str(error)[:250]
     if not ACTIVE.exists():
         return None, None
     if index.model is None:

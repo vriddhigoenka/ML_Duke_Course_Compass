@@ -68,11 +68,20 @@ def main():
         # the archived source QA files omitted from the smaller original ZIP.
         frozen = json.loads((ROOT / "data/v3/manifests/frozen_legacy.json").read_text())
         files.extend(ROOT / name for name in frozen)
-        for folder in ["config/v2", "data/v3", "models/v3"]:
+        for folder in [
+            "config/v2",
+            "data/v3",
+            "models/v3",
+            "config/v4",
+            "data/v4",
+            "models/v4",
+        ]:
             files.extend(
                 p
                 for p in (ROOT / folder).rglob("*")
                 if p.is_file()
+                and "reviews" not in p.relative_to(ROOT / folder).parts
+                and "frozen" not in p.relative_to(ROOT / folder).parts
                 and not p.name.startswith("runtime.sqlite3")
                 and not p.name.endswith(("-journal", "-wal", "-shm"))
             )

@@ -1,40 +1,18 @@
 # Attribution
 
-## My Work
+## Vriddhi Goenka — project author
 
-I conceived Course Compass and defined its course-discovery problem, product direction and learning goals. I selected and supplied the Duke
-course and academic sources, directed career exploration and interface revisions, and completed a 24-pair training/validation relevance-label audit.
+I conceived Duke Course Compass and defined its course-discovery problem, product direction and learning goals. I selected and supplied the Duke catalog and academic sources, shaped career exploration, and directed the interface and project revisions.
 
-I started the initial design and code for data preparation, TF-IDF retrieval, embeddings, neural-network training, evaluation and the interface before using Codex.
+I started the initial design and code for data preparation, TF-IDF retrieval, embeddings, neural-network training, evaluation and the interface before using Codex. I also completed a 24-pair training/validation relevance audit, recording 21 agreements and three revised judgments separately from the frozen experiment.
 
-## AI assistance
+## Development assistance
 
-I used **OpenAI Codex to accelerate and extend the project**, including implementation,
-debugging, experiment tooling, tests, interface refinements and documentation.
-It generated or substantially revised portions of the final implementation; the
-initial work described above does not mean every submitted file was hand-written.
+I used OpenAI Codex to accelerate and extend implementation, debugging, experiment tooling, tests, interface refinements and documentation. It revised portions of the final code, including the expanded application and its review, comparison, ablation and release tooling. File-level comments identify AI-generated or AI-assisted code.
 
-The file-level comments identify AI-generated or AI-assisted code. This includes
-the current `src/compass_v2/` application, original retrieval/training/evaluation
-scripts, frontend code and test fixtures. The review interface and supporting
-documentation were also developed with assistance.
+AI authored the original relevance labels and the new benchmark goal prompts and candidate pools. My 24-pair audit did not alter the original frozen labels, weights or reported scores. Synthetic test labels check software behavior; they are separate from human relevance judgments. The [ML quality report](docs/ML_QUALITY.md) records the evidence and review status for each experiment.
 
-The original relevance labels and the new benchmark goal prompts/candidate pools
-were AI-authored. I reviewed 24 original training/validation judgments and changed
-three grades in the separate audit; those changes were not applied to the frozen
-training labels, model or reported scores. The expanded benchmark's relevance and
-skill labels remain unknown until actual human review. Test fixtures use synthetic
-labels to check code behavior; they are not evidence of recommendation quality.
-
-Examples of AI-assisted work that required checking and correction include the
-catalog suffix filter, current-profile comparison checks, out-of-fold predictions
-for duplicate course listings, and binding the training plan before final-test
-access. The ML audit reproduced the original selected model's weights exactly
-and recomputed its saved metrics from recorded rankings. These checks support
-implementation consistency, not expert validation of the labels or student outcomes.
-
-I am responsible for reviewing, understanding and explaining the code and claims
-I submit. See [the ML audit](docs/ML_AUDIT.md) for the checks and remaining limits.
+I am responsible for understanding, checking and explaining the submitted code and results. The [ML audit](docs/ML_AUDIT.md) documents reproducibility checks.
 
 ## Data, models and libraries
 

@@ -497,8 +497,16 @@ def fit_rank(
     role_context=True,
     skill_features=True,
     optimizer_name="adamw",
+    plan=None,
+    feature_names=None,
+    feature_groups=None,
 ):
-    seed(PLAN["seed"])
+    plan = PLAN if plan is None else plan
+    feature_names = FEATURES if feature_names is None else feature_names
+    enabled = set(feature_names if feature_groups is None else feature_groups)
+    if not set(feature_names) <= set(FEATURES) or not enabled <= set(feature_names):
+        raise ValueError("Unknown feature group")
+    seed(plan["seed"])
     training = []
     validation = []
     for packet, output, is_train in [
@@ -514,6 +522,11 @@ def fit_rank(
                 role_context,
                 skill_features,
             )
+            for row in rows:
+                row["x"] = [
+                    row["x"][FEATURES.index(name)] if name in enabled else 0.0
+                    for name in feature_names
+                ]
             byid = {r["course"]["id"]: i for i, r in enumerate(rows)}
             graded = [
                 (byid[j["course_id"]], j["grade"] / 3)
@@ -545,7 +558,7 @@ def fit_rank(
             ]
         )
         offset += len(row["graded"])
-    net = Network(len(FEATURES), 1, config["hidden"], config["dropout"])
+    net = Network(len(feature_names), 1, config["hidden"], config["dropout"])
     optimizer = (
         torch.optim.AdamW(
             net.parameters(), lr=config["lr"], weight_decay=config["weight_decay"]
@@ -566,15 +579,15 @@ def fit_rank(
         data = TensorDataset(tx, ty)
     loader = DataLoader(
         data,
-        batch_size=PLAN["batch_size"],
+        batch_size=plan["batch_size"],
         shuffle=True,
-        generator=torch.Generator().manual_seed(PLAN["seed"]),
+        generator=torch.Generator().manual_seed(plan["seed"]),
     )
     best = (-1.0, -float("inf"))
     best_state = None
     history = []
     wait = 0
-    for epoch in range(PLAN["epochs"]):
+    for epoch in range(plan["epochs"]):
         net.train()
         losses = []
         for batch in loader:
@@ -654,7 +667,7 @@ def fit_rank(
             wait = 0
         else:
             wait += 1
-        if wait >= PLAN["patience"]:
+        if wait >= plan["patience"]:
             break
     net.load_state_dict(best_state)
     net.eval()
@@ -667,6 +680,8 @@ def fit_rank(
             optimizer=optimizer_name,
             role_context=role_context,
             skill_features=skill_features,
+            feature_names=list(feature_names),
+            feature_groups=[n for n in feature_names if n in enabled],
             validation_ndcg=best[0],
             validation_bce=-best[1],
             history=history,
@@ -685,17 +700,18 @@ def export_rank(path, net, scaler, result, index):
         arrays[f"b{i}"] = layer.bias.detach().numpy()
     np.savez_compressed(path, **arrays)
     probe = result.pop("_export_probe", None)
+    names = result.pop("feature_names", FEATURES)
     metadata = dict(
         **result,
         weights_sha256=sha(path),
-        feature_names=FEATURES,
+        feature_names=names,
         corpus_sha256=index.report["corpus_sha256"],
         encoder=MODEL_ID,
         encoder_revision=MODEL_REVISION,
         prediction="Relevance logit; not calibrated probability",
     )
     if probe:
-        exported = RankBundle(path, metadata, index.report["corpus_sha256"])
+        exported = RankBundle(path, metadata, index.report["corpus_sha256"], names)
         net.eval()
         with torch.no_grad():
             expected = (
@@ -806,9 +822,12 @@ def train_rankers(out, skill_dir):
 
 
 class RankBundle:
-    def __init__(self, path, metadata, corpus_sha):
+    def __init__(self, path, metadata, corpus_sha, expected_features=None):
+        self.feature_names = (
+            FEATURES if expected_features is None else expected_features
+        )
         if (
-            metadata["feature_names"] != FEATURES
+            metadata["feature_names"] != self.feature_names
             or metadata["corpus_sha256"] != corpus_sha
             or metadata["encoder_revision"] != MODEL_REVISION
             or metadata["encoder"] != MODEL_ID
@@ -824,14 +843,14 @@ class RankBundle:
                 for i in range(len(metadata["config"]["hidden"]) + 1)
             ]
         if (
-            self.mean.shape != (len(FEATURES),)
+            self.mean.shape != (len(self.feature_names),)
             or self.scale.shape != self.mean.shape
             or np.any(self.scale <= 0)
             or not np.isfinite(self.mean).all()
             or not np.isfinite(self.scale).all()
         ):
             raise ValueError("Invalid feature scaler")
-        size = len(FEATURES)
+        size = len(self.feature_names)
         for width, (w, b) in zip([*metadata["config"]["hidden"], 1], self.layers):
             if (
                 w.shape != (width, size)
@@ -844,8 +863,12 @@ class RankBundle:
 
     def score(self, x):
         x = np.asarray(x, dtype=np.float32)
-        if x.ndim != 2 or x.shape[1] != len(FEATURES) or not np.isfinite(x).all():
-            raise ValueError("Expected finite rows in the declared ten-feature order")
+        if (
+            x.ndim != 2
+            or x.shape[1] != len(self.feature_names)
+            or not np.isfinite(x).all()
+        ):
+            raise ValueError("Expected finite rows in the declared feature order")
         x = (x - self.mean) / self.scale
         for i, (w, b) in enumerate(self.layers):
             x = x @ w.T + b

@@ -44,3 +44,11 @@ be transferred to this edition. See [the runbook](RUNBOOK.md) for the next steps
 The December 9 [ML audit](../ML_AUDIT.md) reproduced the original selected weights
 and checked saved metric arithmetic. It also corrected duplicate-listing OOF
 features and validation-selection sealing in the untrained pipeline.
+
+
+## Smaller relevance protocol (December 9)
+
+V4 prepares 20 goals / 160 unknown relevance grades without requiring the V3
+skill-label dataset. Original V3 files and historical results are preserved.
+No V4 real training, final evaluation or promotion has occurred. See
+[ML quality](../ML_QUALITY.md) and [technical presentation notes](../quality_walkthrough.md).

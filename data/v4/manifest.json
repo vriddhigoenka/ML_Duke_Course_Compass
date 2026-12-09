@@ -1,0 +1,19 @@
+{
+  "protocol": "reviewed-ranking-v4",
+  "status": "Ungraded; no new model trained",
+  "plan_sha256": "074db186821648a9cdb6d9a68c143d0719e57acacc6d14871c012d1fdf9e54e0",
+  "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "encoder_weights_sha256": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+  "packet_hashes": {
+    "train.packet.json": "d31f96e41749e7bff4824fed4cd76f041f8b3adcabe0ce1c925e2bb58bd3d1da",
+    "validation.packet.json": "0123323cc9a0a9a66c9da244c5ec23526799d1e96a3f6db859ab49370a0251f0",
+    "test.packet.json": "253490d1b25ee3b89a0f53618b3b9064f8a2d7769246aff844c0f82f874bf0d2"
+  },
+  "query_count": 20,
+  "judgment_count": 160,
+  "family_review_sha256": "dc1cdf8015331e63f8bcc24aaf56aac5c0f8f5f120549af303887ee7890c9487",
+  "pool": "Six round-robin lexical/semantic/RRF/context candidates plus two random catalog candidates; shuffled. No generated grades.",
+  "test_opened": false
+}

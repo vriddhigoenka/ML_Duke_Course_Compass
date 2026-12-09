@@ -1,10 +1,9 @@
-# Author
-Vriddhi Goenka
-
 # Duke Course Compass
 
-I built Course Compass to make Duke course discovery easier: start with what you
-want to learn, then explore courses that could help you get there.
+**Project by Vriddhi Goenka**
+
+I built Course Compass to make Duke course discovery easier: start with what you want to learn, then explore courses that could help you get there. I developed the project idea and initial work across data preparation, retrieval, embeddings,
+neural ranking, evaluation and the interface.
 
 ## What it Does
 
@@ -33,10 +32,10 @@ For offline keyword search, add `--lexical-only` to the server command.
 - **TF-IDF** matches informative words in the goal and catalog.
 - **MiniLM embeddings** find courses with similar meaning; the encoder stays frozen.
 - **Rank fusion** combines keyword and semantic rankings.
-- The original edition includes a trained **6 → 8 → 4 → 1 neural ranker**.
-  New skill classifiers and rankers are implemented but await human-reviewed labels.
+- The original 131-course experiment includes a trained **6 → 8 → 4 → 1 neural
+  ranker** that combines retrieval features.
 
-Academic checks use separate rules. This is an independent student project, not an official degree audit or a source of live enrollment information.
+The 263-course website uses TF-IDF, frozen MiniLM and rank fusion. The original neural experiment is documented separately so each result has a clear scope. Academic checks use separate rules. This is an independent student project, not an official degree audit or a source of live enrollment information.
 
 ## Evaluation
 
@@ -49,12 +48,6 @@ The original 131-record catalog was evaluated on 10 held-out goals:
 | Hybrid | 0.580 | 0.640 | 0.722 |
 | Neural ranker | 0.640 | 0.695 | 0.810 |
 
-These are original-benchmark results with incomplete, AI-authored labels; recall
-is relative to that judged pool. A later 24-pair student audit did not change the
-frozen labels or weights. The expanded 263-course app has no new trained ranker
-or final-test scores yet. See [results](docs/training_results.md) and the
-[ML consistency audit](docs/ML_AUDIT.md).
-
 ## Find your way around
 
 | Location | Contents |
@@ -62,7 +55,8 @@ or final-test scores yet. See [results](docs/training_results.md) and the
 | `src/compass_v2/` | Current app, retrieval, academic rules and training pipeline |
 | `config/v2/` | Career categories, skill vocabulary and training settings |
 | `data/v3/` | Prepared sources, course embeddings and review packets |
-| `models/` | Original trained models; `v3/` is reserved for new runs |
+| `models/` | Original trained weights and versioned release structure |
+| `data/v4/`, `config/v4/` | Relevance-review benchmark and fixed experiment plan |
 | `tests/` | Original and current regression tests |
 | `docs/` | Architecture, experiment results and demo notes |
 

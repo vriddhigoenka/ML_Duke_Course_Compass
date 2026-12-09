@@ -71,7 +71,7 @@ class GoalProfile(Contract):
     completed_courses: list[Completion] = Field(default_factory=list, max_length=500)
     academic_plans: list[AcademicPlan] = Field(default_factory=list, max_length=4)
     preferences: Preferences = Field(default_factory=Preferences)
-    method: Literal["lexical", "semantic", "hybrid", "learned"] = "hybrid"
+    method: Literal["lexical", "semantic", "hybrid", "learned", "selected"] = "hybrid"
     limit: int = Field(default=12, ge=1, le=24)
 
     @model_validator(mode="after")

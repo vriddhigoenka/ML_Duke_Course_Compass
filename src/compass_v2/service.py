@@ -41,7 +41,11 @@ class Compass:
             corpus=self.index.report["corpus_sha256"],
             taxonomy=self.taxonomy_hash,
             rules=self.rules_hash,
-            ranker=self.active.metadata["weights_sha256"]
+            ranker=getattr(
+                self.active,
+                "version",
+                self.active.metadata.get("weights_sha256", self.active.metadata["id"]),
+            )
             if self.active
             else "goal-first-retrieval-baseline-1",
             skills=self.skills_hash,
@@ -150,12 +154,17 @@ class Compass:
                 message="This catalog cannot verify grades, job guarantees, medical decisions or enrollment outcomes. Rephrase this as skills you want to learn.",
             )
         else:
-            if profile.method == "learned":
+            if profile.method in ["learned", "selected"]:
                 if self.active is None:
                     raise ValueError(
                         "No compatible reviewed/trained/evaluated model is active. Choose an explicit retrieval baseline."
                     )
                 ranked = self.active.rank(profile)
+                trained = getattr(self.active, "trained", True)
+                if profile.method == "learned" and not trained:
+                    raise ValueError(
+                        "The reviewed winner is a retrieval baseline; use Reviewed selection."
+                    )
                 output["message"] = (
                     "Ranked by the selected relevance model using your goal and optional context."
                 )
@@ -164,7 +173,16 @@ class Compass:
                     "no fixed context bonus is added after learned scoring."
                 )
                 timings = {}
-                method = "learned"
+                method = "learned" if trained else self.active.metadata["method"]
+                output["context"]["selected_model_id"] = self.active.metadata["id"]
+                if not trained:
+                    output["message"] = (
+                        "Using reviewed retrieval selection: "
+                        + self.active.metadata["id"]
+                    )
+                    output["context"]["context_policy"] = (
+                        "Fixed context settings from validation selection; no learned ranker is used."
+                    )
                 fallback = None
             else:
                 ranked, timings, method, fallback = self.index.rank(profile)

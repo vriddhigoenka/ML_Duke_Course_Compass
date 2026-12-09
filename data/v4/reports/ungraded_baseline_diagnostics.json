@@ -1,0 +1,1663 @@
+{
+  "status": "Ungraded baseline traces only; no relevance-quality metrics or improvement claims",
+  "model": {
+    "mode": "Frozen semantic + lexical baselines",
+    "semantic_available": true,
+    "semantic_error": null,
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+    "trained_ranker_available": false,
+    "skill_model_available": false,
+    "context_weights": {
+      "role": 0.04,
+      "industry": 0.01,
+      "status": "Provisional fixed heuristic; not validation-selected"
+    },
+    "grouping": "Provisional top-goal ranking tiers; not a learned relevance classifier",
+    "new_evaluation": "Locked pending reviewed labels; old scores are historical only"
+  },
+  "rows": [
+    {
+      "goal": "I want to design maintainable software with testing, code review and reusable design patterns.",
+      "id": "quality-software-design",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "ECE 351",
+          "COMPSCI 307D",
+          "COMPSCI 308",
+          "ECE 458",
+          "ECE 489"
+        ],
+        "semantic": [
+          "COMPSCI 307D",
+          "COMPSCI 308",
+          "ECE 458",
+          "ECE 351",
+          "COMPSCI 226"
+        ],
+        "hybrid": [
+          "COMPSCI 307D",
+          "ECE 351",
+          "COMPSCI 308",
+          "ECE 458",
+          "ECE 489"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 307D",
+          "COMPSCI 308",
+          "ECE 351",
+          "ECE 458",
+          "ECE 489"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 307D",
+          "COMPSCI 308",
+          "ECE 351",
+          "ECE 458",
+          "ECE 489"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 307D",
+          "COMPSCI 308",
+          "ECE 351",
+          "ECE 458",
+          "ECE 489"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          13.145084001735086,
+          12.736541000776924,
+          12.17545799954678
+        ],
+        "semantic": [
+          18.362041002546903,
+          17.906416000187164,
+          17.865542002255097
+        ],
+        "hybrid": [
+          17.79987499685376,
+          17.817249998188345,
+          17.714292000164278
+        ],
+        "hybrid-role-1-industry-0": [
+          20.388791999721434,
+          19.53375000084634,
+          19.511541999236215
+        ],
+        "hybrid-role-0-industry-1": [
+          19.494832999043865,
+          19.344374999491265,
+          19.186542001989437
+        ],
+        "hybrid-role-1-industry-1": [
+          20.112333997531096,
+          19.801415997790173,
+          19.795208998402813
+        ]
+      },
+      "lexical_semantic_overlap": 0.8
+    },
+    {
+      "goal": "I want to store hospital operational data reliably and query relational databases with concurrent users.",
+      "id": "quality-databases",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 316D",
+          "COMPSCI 316",
+          "STA 450L",
+          "COMPSCI 216",
+          "COMPSCI 226"
+        ],
+        "semantic": [
+          "COMPSCI 316",
+          "COMPSCI 316D",
+          "COMPSCI 216",
+          "COMPSCI 434",
+          "COMPSCI 201"
+        ],
+        "hybrid": [
+          "COMPSCI 316",
+          "COMPSCI 316D",
+          "COMPSCI 216",
+          "COMPSCI 210D",
+          "COMPSCI 226"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 316D",
+          "COMPSCI 316",
+          "COMPSCI 216",
+          "COMPSCI 210D",
+          "COMPSCI 226"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 316",
+          "COMPSCI 316D",
+          "COMPSCI 216",
+          "COMPSCI 210D",
+          "COMPSCI 226"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 316D",
+          "COMPSCI 316",
+          "COMPSCI 216",
+          "COMPSCI 210D",
+          "COMPSCI 226"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.160291000327561,
+          12.294832999032224,
+          12.12758299880079
+        ],
+        "semantic": [
+          18.327875000977656,
+          18.32670799922198,
+          18.564250000054017
+        ],
+        "hybrid": [
+          18.31516700258362,
+          18.20045899876277,
+          18.185707998782163
+        ],
+        "hybrid-role-1-industry-0": [
+          19.30499999798485,
+          19.615040997450706,
+          19.330667000758694
+        ],
+        "hybrid-role-0-industry-1": [
+          19.42487500127754,
+          19.221083999582333,
+          19.14987499912968
+        ],
+        "hybrid-role-1-industry-1": [
+          19.883417000528425,
+          19.807125001534587,
+          19.529917000909336
+        ]
+      },
+      "lexical_semantic_overlap": 0.6
+    },
+    {
+      "goal": "I want to train predictive models from labeled examples and evaluate their generalization.",
+      "id": "quality-supervised-learning",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "STA 198CNL",
+          "STA 198L",
+          "MATH 466",
+          "STA 210L",
+          "MATH 230S"
+        ],
+        "semantic": [
+          "COMPSCI 371",
+          "STA 325L",
+          "MATH 161FS",
+          "COMPSCI 375",
+          "COMPSCI 376"
+        ],
+        "hybrid": [
+          "MATH 466",
+          "STA 210L",
+          "STA 310L",
+          "COMPSCI 372",
+          "MATH 231"
+        ],
+        "hybrid-role-1-industry-0": [
+          "MATH 466",
+          "STA 210L",
+          "STA 310L",
+          "COMPSCI 372",
+          "MATH 231"
+        ],
+        "hybrid-role-0-industry-1": [
+          "MATH 466",
+          "STA 210L",
+          "STA 310L",
+          "COMPSCI 372",
+          "MATH 231"
+        ],
+        "hybrid-role-1-industry-1": [
+          "MATH 466",
+          "STA 210L",
+          "STA 310L",
+          "COMPSCI 372",
+          "MATH 231"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.011625000013737,
+          12.02499999999418,
+          12.099083000066457
+        ],
+        "semantic": [
+          18.43679100056761,
+          18.202999999630265,
+          17.851042000984307
+        ],
+        "hybrid": [
+          18.286416001501493,
+          18.31970800049021,
+          18.356958997173933
+        ],
+        "hybrid-role-1-industry-0": [
+          19.342832998518134,
+          19.29795800242573,
+          19.04333299899008
+        ],
+        "hybrid-role-0-industry-1": [
+          19.47591699718032,
+          19.611957999586593,
+          19.575457998143975
+        ],
+        "hybrid-role-1-industry-1": [
+          19.686166000610683,
+          19.644832998892525,
+          20.318792001489783
+        ]
+      },
+      "lexical_semantic_overlap": 0.0
+    },
+    {
+      "goal": "I want probability, estimation and statistical inference foundations for quantitative research.",
+      "id": "quality-statistical-inference",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "STA 101L",
+          "STA 102L",
+          "STA 101LA",
+          "STA 102LA",
+          "MATH 228L"
+        ],
+        "semantic": [
+          "MATH 161FS",
+          "STA 101L",
+          "STA 101LA",
+          "STA 119FS",
+          "MATH 343"
+        ],
+        "hybrid": [
+          "STA 101L",
+          "STA 101LA",
+          "STA 102L",
+          "MATH 228L",
+          "MATH 343"
+        ],
+        "hybrid-role-1-industry-0": [
+          "STA 101L",
+          "STA 101LA",
+          "STA 102L",
+          "MATH 228L",
+          "MATH 343"
+        ],
+        "hybrid-role-0-industry-1": [
+          "STA 101L",
+          "STA 101LA",
+          "STA 102L",
+          "MATH 228L",
+          "MATH 343"
+        ],
+        "hybrid-role-1-industry-1": [
+          "STA 101L",
+          "STA 101LA",
+          "STA 102L",
+          "MATH 228L",
+          "MATH 343"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.156791002780665,
+          12.139624999690568,
+          12.088166000467027
+        ],
+        "semantic": [
+          18.45241699993494,
+          18.57012499749544,
+          18.36366600036854
+        ],
+        "hybrid": [
+          18.355541997152613,
+          18.10154099803185,
+          17.77316700099618
+        ],
+        "hybrid-role-1-industry-0": [
+          18.342124996706843,
+          18.408957999781705,
+          18.376333002379397
+        ],
+        "hybrid-role-0-industry-1": [
+          18.624959000590025,
+          18.78420800130698,
+          18.53112500248244
+        ],
+        "hybrid-role-1-industry-1": [
+          19.243125003413297,
+          19.21145899905241,
+          19.319082999572856
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want numerical optimization and linear algebra to solve constrained resource allocation problems.",
+      "id": "quality-numerical-optimization",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "STA 314",
+          "MATH 216D",
+          "MATH 403",
+          "MATH 361S",
+          "MATH 260"
+        ],
+        "semantic": [
+          "MATH 375",
+          "MATH 361S",
+          "MATH 403",
+          "MATH 202",
+          "COMPSCI 270L"
+        ],
+        "hybrid": [
+          "MATH 361S",
+          "MATH 403",
+          "STA 314",
+          "COMPSCI 270L",
+          "MATH 202"
+        ],
+        "hybrid-role-1-industry-0": [
+          "MATH 361S",
+          "MATH 403",
+          "STA 314",
+          "COMPSCI 270L",
+          "MATH 202"
+        ],
+        "hybrid-role-0-industry-1": [
+          "MATH 361S",
+          "MATH 403",
+          "STA 314",
+          "COMPSCI 270L",
+          "MATH 202"
+        ],
+        "hybrid-role-1-industry-1": [
+          "MATH 361S",
+          "MATH 403",
+          "STA 314",
+          "COMPSCI 270L",
+          "MATH 202"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          11.960040999838384,
+          11.977709000348113,
+          12.045958999806317
+        ],
+        "semantic": [
+          18.28308400217793,
+          18.18158400055836,
+          18.016500001976965
+        ],
+        "hybrid": [
+          17.90195799912908,
+          17.910374997882172,
+          17.893624997668667
+        ],
+        "hybrid-role-1-industry-0": [
+          18.74695799779147,
+          18.538250002166023,
+          18.570833002740983
+        ],
+        "hybrid-role-0-industry-1": [
+          18.896083998697577,
+          19.018082999537,
+          18.589584000437753
+        ],
+        "hybrid-role-1-industry-1": [
+          19.039208000322105,
+          19.061499999224907,
+          19.2990830000781
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want to build fast trading infrastructure by understanding memory, processors and low level software performance.",
+      "id": "quality-computer-systems",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "ECE 459",
+          "COMPSCI 178A",
+          "COMPSCI 210D",
+          "COMPSCI 378A",
+          "COMPSCI 308"
+        ],
+        "semantic": [
+          "COMPSCI 210D",
+          "COMPSCI 354",
+          "ECE 459",
+          "COMPSCI 323",
+          "COMPSCI 310"
+        ],
+        "hybrid": [
+          "COMPSCI 210D",
+          "ECE 459",
+          "COMPSCI 354",
+          "COMPSCI 330",
+          "COMPSCI 308"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 210D",
+          "ECE 459",
+          "COMPSCI 354",
+          "COMPSCI 330",
+          "COMPSCI 308"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 210D",
+          "ECE 459",
+          "COMPSCI 354",
+          "COMPSCI 330",
+          "COMPSCI 308"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 210D",
+          "ECE 459",
+          "COMPSCI 354",
+          "COMPSCI 330",
+          "COMPSCI 308"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.060624998412095,
+          11.972707998211263,
+          12.217374998726882
+        ],
+        "semantic": [
+          18.175375000282656,
+          18.291874999704305,
+          18.321291001484497
+        ],
+        "hybrid": [
+          18.160416999307927,
+          18.13541699812049,
+          18.045916000119178
+        ],
+        "hybrid-role-1-industry-0": [
+          19.381999998586252,
+          19.555499999114545,
+          19.207958001061343
+        ],
+        "hybrid-role-0-industry-1": [
+          19.011083997611422,
+          19.229625002481043,
+          19.136999999318505
+        ],
+        "hybrid-role-1-industry-1": [
+          19.49650000096881,
+          19.26850000018021,
+          19.719708001503022
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want to design digital logic and verify programmable hardware circuits.",
+      "id": "quality-digital-hardware",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 350L",
+          "ECE 331L",
+          "ECE 483",
+          "ECE 230L",
+          "COMPSCI 250D"
+        ],
+        "semantic": [
+          "COMPSCI 350L",
+          "ECE 459",
+          "ECE 449",
+          "ECE 250D",
+          "COMPSCI 308"
+        ],
+        "hybrid": [
+          "COMPSCI 350L",
+          "ECE 459",
+          "ECE 250D",
+          "ECE 331L",
+          "ECE 110L"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 350L",
+          "COMPSCI 250D",
+          "ECE 459",
+          "ECE 331L",
+          "ECE 110L"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 350L",
+          "ECE 459",
+          "ECE 250D",
+          "ECE 331L",
+          "ECE 110L"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 350L",
+          "COMPSCI 250D",
+          "ECE 459",
+          "ECE 331L",
+          "ECE 110L"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.299334000999806,
+          12.251916999957757,
+          12.144708998675924
+        ],
+        "semantic": [
+          18.27733399841236,
+          18.34420899831457,
+          18.10750000004191
+        ],
+        "hybrid": [
+          18.324500000744592,
+          18.116125000233296,
+          18.68475000082981
+        ],
+        "hybrid-role-1-industry-0": [
+          18.726124999375315,
+          18.76116700077546,
+          18.63966699966113
+        ],
+        "hybrid-role-0-industry-1": [
+          19.709083000634564,
+          18.805957999575185,
+          18.488040997908683
+        ],
+        "hybrid-role-1-industry-1": [
+          19.065915999817662,
+          19.235874999139924,
+          21.434374997625127
+        ]
+      },
+      "lexical_semantic_overlap": 0.2
+    },
+    {
+      "goal": "I want to analyze transistor circuits and construct electronic amplifiers in a laboratory.",
+      "id": "quality-electronic-circuits",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "ECE 331L",
+          "ECE 230L",
+          "ECE 431",
+          "MATH 111L",
+          "MATH 240"
+        ],
+        "semantic": [
+          "ECE 230L",
+          "ECE 331L",
+          "ECE 431",
+          "ECE 110L",
+          "MATH 111L"
+        ],
+        "hybrid": [
+          "ECE 230L",
+          "ECE 331L",
+          "ECE 431",
+          "MATH 111L",
+          "MATH 105L"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 230L",
+          "ECE 331L",
+          "ECE 431",
+          "MATH 111L",
+          "MATH 105L"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 230L",
+          "ECE 331L",
+          "ECE 431",
+          "MATH 111L",
+          "MATH 105L"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 230L",
+          "ECE 331L",
+          "ECE 431",
+          "MATH 111L",
+          "MATH 105L"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.520625001343433,
+          12.596209002367686,
+          12.774124999850756
+        ],
+        "semantic": [
+          18.99904099991545,
+          18.2924170003389,
+          18.1512909985031
+        ],
+        "hybrid": [
+          18.646499996975763,
+          18.12091700048768,
+          17.867958998976974
+        ],
+        "hybrid-role-1-industry-0": [
+          19.36083400141797,
+          19.254040998930577,
+          19.148041999869747
+        ],
+        "hybrid-role-0-industry-1": [
+          19.156333000864834,
+          19.171916999766836,
+          18.998250001459382
+        ],
+        "hybrid-role-1-industry-1": [
+          19.186417001037626,
+          19.492667001031805,
+          20.150792002823437
+        ]
+      },
+      "lexical_semantic_overlap": 0.8
+    },
+    {
+      "goal": "I want to model dynamic physical systems and use feedback to keep autonomous machines stable.",
+      "id": "quality-robotics-control",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "ECE 382L",
+          "MATH 165FS",
+          "MATH 451S",
+          "ECE 331L",
+          "ECE 270DL"
+        ],
+        "semantic": [
+          "ECE 382L",
+          "ECE 489",
+          "MATH 160CN",
+          "MATH 451S",
+          "ECE 383L"
+        ],
+        "hybrid": [
+          "ECE 382L",
+          "MATH 451S",
+          "COMPSCI 334",
+          "COMPSCI 350L",
+          "ECE 489"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 382L",
+          "MATH 451S",
+          "COMPSCI 334",
+          "COMPSCI 350L",
+          "ECE 489"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 382L",
+          "MATH 451S",
+          "COMPSCI 334",
+          "COMPSCI 350L",
+          "ECE 489"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 382L",
+          "MATH 451S",
+          "COMPSCI 334",
+          "COMPSCI 350L",
+          "ECE 489"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.328666998655535,
+          12.166041000455152,
+          12.348583000857616
+        ],
+        "semantic": [
+          18.454583998391172,
+          18.565874997875653,
+          18.585666999570094
+        ],
+        "hybrid": [
+          18.105666000337806,
+          18.1702910012973,
+          18.481958999473136
+        ],
+        "hybrid-role-1-industry-0": [
+          19.641416998638306,
+          19.459250001091277,
+          19.288749997940613
+        ],
+        "hybrid-role-0-industry-1": [
+          19.485290999000426,
+          19.52425000126823,
+          19.016416001250036
+        ],
+        "hybrid-role-1-industry-1": [
+          19.281084001704585,
+          19.25779199882527,
+          19.352458999492228
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want to understand computer network protocols and protect networked systems against attacks.",
+      "id": "quality-network-security",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 356",
+          "COMPSCI 351",
+          "COMPSCI 321",
+          "MATH 304",
+          "COMPSCI 310"
+        ],
+        "semantic": [
+          "COMPSCI 351",
+          "COMPSCI 356",
+          "COMPSCI 310",
+          "COMPSCI 354",
+          "COMPSCI 342"
+        ],
+        "hybrid": [
+          "COMPSCI 356",
+          "COMPSCI 351",
+          "COMPSCI 310",
+          "MATH 304",
+          "COMPSCI 290S"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 351",
+          "COMPSCI 356",
+          "COMPSCI 310",
+          "MATH 304",
+          "COMPSCI 290S"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 356",
+          "COMPSCI 351",
+          "COMPSCI 310",
+          "MATH 304",
+          "COMPSCI 290S"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 356",
+          "COMPSCI 351",
+          "COMPSCI 310",
+          "MATH 304",
+          "COMPSCI 290S"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.126375000661938,
+          12.062000001606066,
+          11.986749999778112
+        ],
+        "semantic": [
+          18.333042000449495,
+          18.50820799882058,
+          18.230541001685197
+        ],
+        "hybrid": [
+          18.21379100147169,
+          19.776875000388827,
+          19.261833000200568
+        ],
+        "hybrid-role-1-industry-0": [
+          20.75416700245114,
+          19.445415997324744,
+          19.17420899917488
+        ],
+        "hybrid-role-0-industry-1": [
+          19.223375002184184,
+          19.281042001239257,
+          19.351124999957392
+        ],
+        "hybrid-role-1-industry-1": [
+          19.35408300050767,
+          19.248958000389393,
+          19.458291000773897
+        ]
+      },
+      "lexical_semantic_overlap": 0.6
+    },
+    {
+      "goal": "I want to analyze linguistic structure and extract meaning from written language.",
+      "id": "quality-language-processing",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 250D",
+          "STA 310L",
+          "COMPSCI 375",
+          "COMPSCI 103L",
+          "COMPSCI 376"
+        ],
+        "semantic": [
+          "COMPSCI 375",
+          "COMPSCI 376",
+          "COMPSCI 378A",
+          "COMPSCI 334",
+          "COMPSCI 201"
+        ],
+        "hybrid": [
+          "COMPSCI 375",
+          "COMPSCI 376",
+          "COMPSCI 250D",
+          "STA 310L",
+          "COMPSCI 103L"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 375",
+          "COMPSCI 376",
+          "COMPSCI 250D",
+          "STA 310L",
+          "COMPSCI 103L"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 375",
+          "COMPSCI 376",
+          "COMPSCI 250D",
+          "STA 310L",
+          "COMPSCI 103L"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 375",
+          "COMPSCI 376",
+          "COMPSCI 250D",
+          "STA 310L",
+          "COMPSCI 103L"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.128333000873681,
+          11.980000002949964,
+          12.134458000218729
+        ],
+        "semantic": [
+          18.269292002514703,
+          18.265792001329828,
+          18.320584000321105
+        ],
+        "hybrid": [
+          18.190833001426654,
+          18.087415999616496,
+          18.051708000712097
+        ],
+        "hybrid-role-1-industry-0": [
+          18.49325000148383,
+          18.702583998674527,
+          18.431791999319103
+        ],
+        "hybrid-role-0-industry-1": [
+          18.433458000799874,
+          18.476834000466624,
+          18.57258300151443
+        ],
+        "hybrid-role-1-industry-1": [
+          19.408042000577552,
+          19.677083000715356,
+          19.600542000262067
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want to clean, explore and visualize messy data to support decisions in a customer facing software project.",
+      "id": "quality-data-analysis",
+      "split": "train",
+      "top_codes": {
+        "lexical": [
+          "STA 199CCL",
+          "COMPSCI 171CN",
+          "COMPSCI 351",
+          "STA 198CNL",
+          "STA 198L"
+        ],
+        "semantic": [
+          "STA 113FS",
+          "COMPSCI 216",
+          "STA 313L",
+          "COMPSCI 116",
+          "COMPSCI 226"
+        ],
+        "hybrid": [
+          "STA 113FS",
+          "COMPSCI 116",
+          "STA 199CCL",
+          "STA 313L",
+          "COMPSCI 102L"
+        ],
+        "hybrid-role-1-industry-0": [
+          "STA 113FS",
+          "COMPSCI 116",
+          "STA 199CCL",
+          "STA 313L",
+          "COMPSCI 102L"
+        ],
+        "hybrid-role-0-industry-1": [
+          "STA 113FS",
+          "COMPSCI 116",
+          "STA 199CCL",
+          "STA 313L",
+          "COMPSCI 102L"
+        ],
+        "hybrid-role-1-industry-1": [
+          "STA 113FS",
+          "COMPSCI 116",
+          "STA 199CCL",
+          "STA 313L",
+          "COMPSCI 102L"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.05649999974412,
+          12.156207998486934,
+          11.996999997791136
+        ],
+        "semantic": [
+          18.195665998064214,
+          19.030791001569014,
+          18.17799999844283
+        ],
+        "hybrid": [
+          18.142208002245752,
+          18.138291001378093,
+          18.862417000491405
+        ],
+        "hybrid-role-1-industry-0": [
+          19.18883300095331,
+          19.145416998071596,
+          19.39716699780547
+        ],
+        "hybrid-role-0-industry-1": [
+          18.953457998577505,
+          19.058374997257488,
+          19.18116600063513
+        ],
+        "hybrid-role-1-industry-1": [
+          19.936084001528798,
+          19.84387500124285,
+          19.911416002287297
+        ]
+      },
+      "lexical_semantic_overlap": 0.0
+    },
+    {
+      "goal": "I want to analyze sampled signals, understand frequency representations and design digital filters.",
+      "id": "quality-signal-processing",
+      "split": "validation",
+      "top_codes": {
+        "lexical": [
+          "ECE 381",
+          "ECE 280L",
+          "ECE 483",
+          "COMPSCI 350L",
+          "ECE 331L"
+        ],
+        "semantic": [
+          "ECE 280L",
+          "ECE 381",
+          "ECE 485",
+          "COMPSCI 350L",
+          "ECE 380"
+        ],
+        "hybrid": [
+          "ECE 280L",
+          "ECE 381",
+          "COMPSCI 350L",
+          "ECE 483",
+          "ECE 485"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 280L",
+          "ECE 381",
+          "COMPSCI 350L",
+          "ECE 485",
+          "ECE 483"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 280L",
+          "ECE 381",
+          "COMPSCI 350L",
+          "ECE 483",
+          "ECE 485"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 280L",
+          "ECE 381",
+          "COMPSCI 350L",
+          "ECE 483",
+          "ECE 485"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.318624998442829,
+          12.534500001493143,
+          12.321624999458436
+        ],
+        "semantic": [
+          19.611665997217642,
+          18.41250000143191,
+          18.344874999456806
+        ],
+        "hybrid": [
+          18.27012499779812,
+          19.999084001028677,
+          20.34687500054133
+        ],
+        "hybrid-role-1-industry-0": [
+          20.72220900299726,
+          20.119000000704546,
+          19.686791998537956
+        ],
+        "hybrid-role-0-industry-1": [
+          19.407207997574005,
+          20.944791998772416,
+          19.90220900188433
+        ],
+        "hybrid-role-1-industry-1": [
+          19.64520800174796,
+          19.42395799778751,
+          19.35441699970397
+        ]
+      },
+      "lexical_semantic_overlap": 0.6
+    },
+    {
+      "goal": "I want the mathematical foundations of cryptography and protocols for protecting private information.",
+      "id": "quality-cryptography",
+      "split": "validation",
+      "top_codes": {
+        "lexical": [
+          "ECE 270DL",
+          "COMPSCI 351",
+          "MATH 404",
+          "MATH 165FS",
+          "MATH 304"
+        ],
+        "semantic": [
+          "MATH 165FS",
+          "MATH 404",
+          "MATH 304",
+          "COMPSCI 354",
+          "COMPSCI 351"
+        ],
+        "hybrid": [
+          "MATH 165FS",
+          "MATH 404",
+          "COMPSCI 351",
+          "MATH 304",
+          "COMPSCI 354"
+        ],
+        "hybrid-role-1-industry-0": [
+          "MATH 165FS",
+          "MATH 404",
+          "COMPSCI 351",
+          "MATH 304",
+          "COMPSCI 354"
+        ],
+        "hybrid-role-0-industry-1": [
+          "MATH 165FS",
+          "MATH 404",
+          "COMPSCI 351",
+          "MATH 304",
+          "COMPSCI 354"
+        ],
+        "hybrid-role-1-industry-1": [
+          "MATH 165FS",
+          "MATH 404",
+          "COMPSCI 351",
+          "MATH 304",
+          "COMPSCI 354"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.098250001145061,
+          11.975667002843693,
+          11.988000002020271
+        ],
+        "semantic": [
+          18.141874999855645,
+          18.050458002107916,
+          18.02129200223135
+        ],
+        "hybrid": [
+          18.577999999251915,
+          17.995959002291784,
+          18.52412500011269
+        ],
+        "hybrid-role-1-industry-0": [
+          18.965415998536628,
+          19.04179100165493,
+          20.195583001623163
+        ],
+        "hybrid-role-0-industry-1": [
+          19.553750000341097,
+          19.016292000742396,
+          18.879416998970555
+        ],
+        "hybrid-role-1-industry-1": [
+          19.174291999661364,
+          19.070250000368105,
+          19.333833999553462
+        ]
+      },
+      "lexical_semantic_overlap": 0.8
+    },
+    {
+      "goal": "I want to reason about algorithm complexity, graph algorithms and computationally hard problems.",
+      "id": "quality-algorithm-design",
+      "split": "validation",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 330",
+          "COMPSCI 335",
+          "MATH 165FS",
+          "COMPSCI 231D",
+          "COMPSCI 334"
+        ],
+        "semantic": [
+          "COMPSCI 335",
+          "COMPSCI 330",
+          "COMPSCI 333",
+          "COMPSCI 201",
+          "COMPSCI 230"
+        ],
+        "hybrid": [
+          "COMPSCI 330",
+          "COMPSCI 335",
+          "COMPSCI 201",
+          "COMPSCI 321",
+          "COMPSCI 231D"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 330",
+          "COMPSCI 335",
+          "COMPSCI 201",
+          "COMPSCI 321",
+          "COMPSCI 231D"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 335",
+          "COMPSCI 330",
+          "COMPSCI 201",
+          "COMPSCI 321",
+          "COMPSCI 231D"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 330",
+          "COMPSCI 335",
+          "COMPSCI 201",
+          "COMPSCI 321",
+          "COMPSCI 231D"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.047584001265932,
+          12.090583000826882,
+          11.98445799673209
+        ],
+        "semantic": [
+          18.30458300173632,
+          19.408584001212148,
+          18.38004200180876
+        ],
+        "hybrid": [
+          18.186749999586027,
+          18.504916999518173,
+          18.55233300011605
+        ],
+        "hybrid-role-1-industry-0": [
+          20.21291599885444,
+          20.89616600278532,
+          19.447290997050004
+        ],
+        "hybrid-role-0-industry-1": [
+          19.884334000380477,
+          19.50050000232295,
+          19.286083999759285
+        ],
+        "hybrid-role-1-industry-1": [
+          19.339500002388377,
+          19.62983399789664,
+          19.5476669978234
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want mathematical and computational methods for representing and rendering three dimensional objects.",
+      "id": "quality-geometry-graphics",
+      "split": "validation",
+      "top_codes": {
+        "lexical": [
+          "COMPSCI 445",
+          "STA 444L",
+          "MATH 260",
+          "MATH 163FS",
+          "ECE 280L"
+        ],
+        "semantic": [
+          "COMPSCI 344",
+          "MATH 323S",
+          "COMPSCI 345",
+          "COMPSCI 362",
+          "ECE 488"
+        ],
+        "hybrid": [
+          "ECE 280L",
+          "COMPSCI 362",
+          "COMPSCI 445",
+          "ECE 488",
+          "MATH 160CN"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 280L",
+          "COMPSCI 445",
+          "COMPSCI 362",
+          "ECE 488",
+          "MATH 160CN"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 280L",
+          "COMPSCI 362",
+          "COMPSCI 445",
+          "ECE 488",
+          "MATH 160CN"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 280L",
+          "COMPSCI 445",
+          "COMPSCI 362",
+          "ECE 488",
+          "MATH 160CN"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.043250000715489,
+          12.130999999499181,
+          11.94624999698135
+        ],
+        "semantic": [
+          17.907875000673812,
+          18.02520899946103,
+          17.994249999901513
+        ],
+        "hybrid": [
+          18.1846659979783,
+          18.178583999542752,
+          17.940707999514416
+        ],
+        "hybrid-role-1-industry-0": [
+          18.480874998203944,
+          18.429583000397542,
+          18.625125001562992
+        ],
+        "hybrid-role-0-industry-1": [
+          18.472540999937337,
+          19.037083999137394,
+          18.359541001700563
+        ],
+        "hybrid-role-1-industry-1": [
+          19.28100000077393,
+          19.348458001331892,
+          19.364167001185706
+        ]
+      },
+      "lexical_semantic_overlap": 0.0
+    },
+    {
+      "goal": "I want to model random processes evolving over time and understand their long run behavior.",
+      "id": "quality-stochastic-processes",
+      "split": "test",
+      "top_codes": {
+        "lexical": [
+          "ECE 380",
+          "STA 444L",
+          "ECE 332",
+          "STA 344L",
+          "MATH 230S"
+        ],
+        "semantic": [
+          "STA 344L",
+          "STA 444L",
+          "MATH 161FS",
+          "MATH 231",
+          "MATH 160CN"
+        ],
+        "hybrid": [
+          "STA 444L",
+          "STA 344L",
+          "ECE 380",
+          "STA 450L",
+          "MATH 230"
+        ],
+        "hybrid-role-1-industry-0": [
+          "STA 444L",
+          "STA 344L",
+          "ECE 380",
+          "STA 450L",
+          "MATH 230"
+        ],
+        "hybrid-role-0-industry-1": [
+          "STA 444L",
+          "STA 344L",
+          "ECE 380",
+          "STA 450L",
+          "MATH 230"
+        ],
+        "hybrid-role-1-industry-1": [
+          "STA 444L",
+          "STA 344L",
+          "ECE 380",
+          "STA 450L",
+          "MATH 230"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.117458001739578,
+          12.311999998928513,
+          12.22845799929928
+        ],
+        "semantic": [
+          18.29399999769521,
+          18.513749997509876,
+          18.253041998832487
+        ],
+        "hybrid": [
+          18.268916999659268,
+          18.21149999886984,
+          18.406957999104634
+        ],
+        "hybrid-role-1-industry-0": [
+          19.258083000750048,
+          19.05379200252355,
+          19.00533400112181
+        ],
+        "hybrid-role-0-industry-1": [
+          18.88966699698358,
+          19.461291998595698,
+          19.352999999682652
+        ],
+        "hybrid-role-1-industry-1": [
+          19.619082999270177,
+          19.395083996641915,
+          19.156665999616962
+        ]
+      },
+      "lexical_semantic_overlap": 0.4
+    },
+    {
+      "goal": "I want to understand computational methods that extract useful information from images.",
+      "id": "quality-computer-vision",
+      "split": "test",
+      "top_codes": {
+        "lexical": [
+          "STA 444L",
+          "COMPSCI 362",
+          "COMPSCI 260",
+          "MATH 282S",
+          "COMPSCI 110"
+        ],
+        "semantic": [
+          "COMPSCI 362",
+          "ECE 488",
+          "COMPSCI 344",
+          "ECE 386",
+          "COMPSCI 371"
+        ],
+        "hybrid": [
+          "COMPSCI 362",
+          "COMPSCI 260",
+          "STA 325L",
+          "ECE 488",
+          "COMPSCI 445"
+        ],
+        "hybrid-role-1-industry-0": [
+          "COMPSCI 362",
+          "COMPSCI 260",
+          "STA 325L",
+          "ECE 488",
+          "COMPSCI 445"
+        ],
+        "hybrid-role-0-industry-1": [
+          "COMPSCI 362",
+          "COMPSCI 260",
+          "STA 325L",
+          "ECE 488",
+          "COMPSCI 445"
+        ],
+        "hybrid-role-1-industry-1": [
+          "COMPSCI 362",
+          "COMPSCI 260",
+          "STA 325L",
+          "ECE 488",
+          "COMPSCI 445"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          13.239375002740417,
+          13.625415998831159,
+          13.504834001651034
+        ],
+        "semantic": [
+          18.36850000108825,
+          18.018999999185326,
+          17.986416998610366
+        ],
+        "hybrid": [
+          18.336582998017548,
+          18.462125000951346,
+          18.388250002317363
+        ],
+        "hybrid-role-1-industry-0": [
+          18.664207997062476,
+          18.619582999235718,
+          18.647042001248337
+        ],
+        "hybrid-role-0-industry-1": [
+          18.830541001079837,
+          20.45683300093515,
+          21.416916999442037
+        ],
+        "hybrid-role-1-industry-1": [
+          21.9442080015142,
+          21.100540998304496,
+          20.04483299970161
+        ]
+      },
+      "lexical_semantic_overlap": 0.2
+    },
+    {
+      "goal": "I want to understand how information is encoded and transmitted through wireless communication channels.",
+      "id": "quality-wireless-communications",
+      "split": "test",
+      "top_codes": {
+        "lexical": [
+          "ECE 483",
+          "COMPSCI 356",
+          "STA 110FS",
+          "STA 199CCL",
+          "COMPSCI 92L"
+        ],
+        "semantic": [
+          "ECE 483",
+          "MATH 363",
+          "ECE 270DL",
+          "MATH 165FS",
+          "ECE 280L"
+        ],
+        "hybrid": [
+          "ECE 483",
+          "COMPSCI 356",
+          "COMPSCI 110",
+          "MATH 363",
+          "STA 110FS"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 483",
+          "COMPSCI 356",
+          "MATH 363",
+          "COMPSCI 110",
+          "ECE 280L"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 483",
+          "COMPSCI 356",
+          "COMPSCI 110",
+          "MATH 363",
+          "STA 110FS"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 483",
+          "COMPSCI 356",
+          "MATH 363",
+          "COMPSCI 110",
+          "ECE 280L"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          12.432625000656117,
+          12.110833999031456,
+          12.09358299820451
+        ],
+        "semantic": [
+          18.642707997059915,
+          18.4759160001704,
+          19.277999999758322
+        ],
+        "hybrid": [
+          19.186665998859098,
+          18.425916001433507,
+          18.30941700245603
+        ],
+        "hybrid-role-1-industry-0": [
+          19.3247910028731,
+          19.0734589996282,
+          19.004249999852618
+        ],
+        "hybrid-role-0-industry-1": [
+          18.989333999343216,
+          19.185499997547595,
+          19.092124999588123
+        ],
+        "hybrid-role-1-industry-1": [
+          19.482499999867287,
+          19.19774999987567,
+          19.103291000647005
+        ]
+      },
+      "lexical_semantic_overlap": 0.2
+    },
+    {
+      "goal": "I want to understand semiconductor materials and the device physics behind electronic components.",
+      "id": "quality-semiconductor-physics",
+      "split": "test",
+      "top_codes": {
+        "lexical": [
+          "ECE 230L",
+          "ECE 330L",
+          "ECE 332",
+          "ECE 341L",
+          "ECE 311D"
+        ],
+        "semantic": [
+          "ECE 332",
+          "ECE 230L",
+          "ECE 330L",
+          "ECE 311D",
+          "ECE 341L"
+        ],
+        "hybrid": [
+          "ECE 230L",
+          "ECE 332",
+          "ECE 330L",
+          "ECE 311D",
+          "ECE 341L"
+        ],
+        "hybrid-role-1-industry-0": [
+          "ECE 230L",
+          "ECE 332",
+          "ECE 330L",
+          "ECE 341L",
+          "ECE 311D"
+        ],
+        "hybrid-role-0-industry-1": [
+          "ECE 230L",
+          "ECE 332",
+          "ECE 330L",
+          "ECE 341L",
+          "ECE 311D"
+        ],
+        "hybrid-role-1-industry-1": [
+          "ECE 230L",
+          "ECE 332",
+          "ECE 330L",
+          "ECE 341L",
+          "ECE 311D"
+        ]
+      },
+      "latencies_ms": {
+        "lexical": [
+          11.957708000409184,
+          11.984665998170385,
+          11.992542000371031
+        ],
+        "semantic": [
+          18.049333997623762,
+          17.92129100067541,
+          18.30112500101677
+        ],
+        "hybrid": [
+          17.793208000512095,
+          17.789792000257876,
+          17.81012500214274
+        ],
+        "hybrid-role-1-industry-0": [
+          18.250084001920186,
+          18.101333000231534,
+          18.21058399946196
+        ],
+        "hybrid-role-0-industry-1": [
+          18.45066700116149,
+          18.274125002790242,
+          18.222791997686727
+        ],
+        "hybrid-role-1-industry-1": [
+          19.036624998989282,
+          18.902791998698376,
+          19.098000000667525
+        ]
+      },
+      "lexical_semantic_overlap": 1.0
+    }
+  ],
+  "review_priority": "Inspect low lexical/semantic agreement, transferability, duplicate descriptions and context changes. Never infer ground truth from model agreement."
+}

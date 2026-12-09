@@ -18,6 +18,8 @@ tmp
 data/v3/runtime.sqlite3*
 data/v3/reviews
 data/v3/benchmark/frozen
+data/v4/reviews
+data/v4/frozen
 # Required by the v2 startup preservation audit.
 !data/processed/*.png
 !data/processed/*.txt

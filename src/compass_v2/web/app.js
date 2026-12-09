@@ -957,6 +957,9 @@ async function init() {
         };
     } catch {}
     state.shortlist = state.shortlist.filter((id) => byid[id]);
+    $("method").querySelector("[value=selected]").disabled = !modelInfo.reviewed_selection_available;
+    if (state.profile.method === "selected" && !modelInfo.reviewed_selection_available) state.profile.method = "hybrid";
+    if (!localStorage.getItem(KEY) && modelInfo.reviewed_selection_available) state.profile.method = "selected";
     if (!modelInfo.trained_ranker_available) {
       $("method").querySelector("[value=learned]").disabled = true;
       if (state.profile.method === "learned") state.profile.method = "hybrid";

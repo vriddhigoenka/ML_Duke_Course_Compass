@@ -1,0 +1,766 @@
+{
+  "task": "relevance",
+  "split": "test",
+  "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+  "queries": [
+    {
+      "id": "quality-stochastic-processes",
+      "family_id": "stochastic-processes",
+      "split": "test",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "quantitative-finance-trading",
+        "role_id": "quant-trader",
+        "industry_id": "financial-services-trading-fintech",
+        "goal_text": "I want to model random processes evolving over time and understand their long run behavior.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:ECE:332",
+          "opportunity_id": "opportunity:72b454c3ac7855fe",
+          "code": "ECE 332",
+          "title": "Introduction to Condensed Matter Physics",
+          "description": "Explore the physics of solids—how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1854",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1854,
+            "excerpt": "Explore the physics of solids—how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:380",
+          "opportunity_id": "opportunity:9c539fe198bcb9aa",
+          "code": "ECE 380",
+          "title": "Introduction to Random Signals and Noise",
+          "description": "Introduction to probability and random processes with example applications to processing data with uncertainty. Probability, conditional probability, discrete & continuous random variables, expected values, characteristic functions, multiple random variables. Intro to random processes, random discrete-time signals, power spectrum, autocorrelation, analysis of linear systems driven by wide-sense stationary random processes. Gaussian random processes, band limited white Gaussian noise. Intro to binary hypothesis testing, Bayesian signal detection, applications involving uncertain & random signals & noise. Prerequisite: ECE 280L, Math 212 or 219.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1865",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1865,
+            "excerpt": "Introduction to probability and random processes with example applications to processing data with uncertainty. Probability, conditional probability, discrete & continuous random variables, expected values, characteristic functions, multiple random variables. Intro to random processes, random discrete-time signals, power spectrum, autocorrelation, analysis of linear systems driven by wide-sense stationary random processes. Gaussian random processes, band limited white Gaussian noise. Intro to binary hypothesis testing, Bayesian signal detection, applications involving uncertain & random signals & noise. Prerequisite: ECE 280L, Math 212 or 219."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:461",
+          "opportunity_id": "opportunity:df3965405e460181",
+          "code": "ECE 461",
+          "title": "Ocean Engineering",
+          "description": "A challenging Ocean Engineering project will be undertaken in this class. Past examples include participation in a national XPRIZE contest to build an Ocean Sensor. Students define project scope and form task-oriented sub-teams to make significant progress toward overall class project goal. Students are expected to spend several hours per week outside of class working on the team projects. Students will need to be in teams that can all meet for at least couple of hours at the same time each week. Prerequisite: one of ECE 230L, ECE 250D, ECE 270DL, ECE 280L, Mechanical Engineering 221L, Engineering 244L, or Environment 102.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1879",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1879,
+            "excerpt": "A challenging Ocean Engineering project will be undertaken in this class. Past examples include participation in a national XPRIZE contest to build an Ocean Sensor. Students define project scope and form task-oriented sub-teams to make significant progress toward overall class project goal. Students are expected to spend several hours per week outside of class working on the team projects. Students will need to be in teams that can all meet for at least couple of hours at the same time each week. Prerequisite: one of ECE 230L, ECE 250D, ECE 270DL, ECE 280L, Mechanical Engineering 221L, Engineering 244L, or Environment 102."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:231",
+          "opportunity_id": "opportunity:2cdd0c078b7a9bb2",
+          "code": "MATH 231",
+          "title": "An Algorithmic Introduction to Probability and its Applications",
+          "description": "Probabilistic concepts and modeling introduced and explored through developing and implementing computational algorithms. Topics include Probability models, random variables with discrete and continuous distributions, independence, joint distributions, conditional distributions including binomial, multinomial, Gaussian, Poisson. Expectations, functions of random variables, central limit theorem, Poisson Limit theorem, Order Statistics, Bayes' formula, and Markov Chains. Many examples will drawn from algorithms used in modeling and data science. Requires ability to write basic computer programs. Recommended pre/corequisite: Mathematics 218 or 221. Not open to students who have taken Mathematics 228L, 230, or 340, Statistics 230, 231, or 240L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4710",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4710,
+            "excerpt": "Probabilistic concepts and modeling introduced and explored through developing and implementing computational algorithms. Topics include Probability models, random variables with discrete and continuous distributions, independence, joint distributions, conditional distributions including binomial, multinomial, Gaussian, Poisson. Expectations, functions of random variables, central limit theorem, Poisson Limit theorem, Order Statistics, Bayes' formula, and Markov Chains. Many examples will drawn from algorithms used in modeling and data science. Requires ability to write basic computer programs. Recommended pre/corequisite: Mathematics 218 or 221. Not open to students who have taken Mathematics 228L, 230, or 340, Statistics 230, 231, or 240L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:495",
+          "opportunity_id": "opportunity:bb46fb7cde897877",
+          "code": "ECE 495",
+          "title": "Special Topics in Electrical and Computer Engineering",
+          "description": "Study of selected topics in electrical engineering tailored to fit the requirements of a small group. Consent of instructor and director of undergraduate studies required.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1892",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1892,
+            "excerpt": "Study of selected topics in electrical engineering tailored to fit the requirements of a small group. Consent of instructor and director of undergraduate studies required."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:344L",
+          "opportunity_id": "opportunity:16c663bdb117f2a7",
+          "code": "STA 344L",
+          "title": "Introduction to the Statistical Modeling of Spatial and Time Series Data",
+          "description": "Modeling of data with spatial and/or time dependence. This course introduces methods and tools for manipulating, exploring, and modeling spatial (point referenced and areal) and time series data (discrete and continuous). Some of the key modeling techniques covered include Gaussian processes and their generalizations, CAR, SAR, IAR, and kriging models, ARM, ARMA, and dynamic linear models. The course will cover the underlying statistical theory behind these models as well as the use of computational tools for the application of these models to real data.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7023",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7023,
+            "excerpt": "Modeling of data with spatial and/or time dependence. This course introduces methods and tools for manipulating, exploring, and modeling spatial (point referenced and areal) and time series data (discrete and continuous). Some of the key modeling techniques covered include Gaussian processes and their generalizations, CAR, SAR, IAR, and kriging models, ARM, ARMA, and dynamic linear models. The course will cover the underlying statistical theory behind these models as well as the use of computational tools for the application of these models to real data."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:444L",
+          "opportunity_id": "opportunity:10e4f312bf975253",
+          "code": "STA 444L",
+          "title": "Statistical Modeling of Spatial and Time Series Data",
+          "description": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7031",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7031,
+            "excerpt": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:161FS",
+          "opportunity_id": "opportunity:21550f8e2e91b3e3",
+          "code": "MATH 161FS",
+          "title": "Modern Statistical Modeling",
+          "description": "The course will cover regression, probability, and modeling, with excursions on special topics. There is no text; readings will be drawn from a variety of sources.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4683",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4683,
+            "excerpt": "The course will cover regression, probability, and modeling, with excursions on special topics. There is no text; readings will be drawn from a variety of sources."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-computer-vision",
+      "family_id": "computer-vision",
+      "split": "test",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "ai-machine-learning",
+        "role_id": "computer-vision-engineer",
+        "industry_id": "healthcare-biotech-medical-devices",
+        "goal_text": "I want to understand computational methods that extract useful information from images.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:ECE:290",
+          "opportunity_id": "opportunity:fc864f801eab6091",
+          "code": "ECE 290",
+          "title": "Special Topics in Electrical and Computer Engineering",
+          "description": "Study arranged on a special electrical and computer engineering topic in which the faculty has particular interest and competence as a result of research and professional activities. Instructor consent required.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1848",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1848,
+            "excerpt": "Study arranged on a special electrical and computer engineering topic in which the faculty has particular interest and competence as a result of research and professional activities. Instructor consent required."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:488",
+          "opportunity_id": "opportunity:deb62dbd575798aa",
+          "code": "ECE 488",
+          "title": "Digital Image and Multidimensional Processing",
+          "description": "Introduction to the theory and methods of digital image and video sampling, denoising, coding, reconstruction, and analysis. Both linear methods (such as 2- and 3-D Fourier analysis) and non-linear methods (such as wavelet analysis). Key topics include segmentation, interpolation, registration, noise removal, edge enhancement, halftoning and inverse halftoning, deblurring, tomographic reconstruction, superresolution, compression, and feature extraction. While this course covers techniques used in a wide variety of contexts, it places a strong emphasis on medical imaging applications. Prerequisite: Electrical and Computer Engineering 280L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1886",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1886,
+            "excerpt": "Introduction to the theory and methods of digital image and video sampling, denoising, coding, reconstruction, and analysis. Both linear methods (such as 2- and 3-D Fourier analysis) and non-linear methods (such as wavelet analysis). Key topics include segmentation, interpolation, registration, noise removal, edge enhancement, halftoning and inverse halftoning, deblurring, tomographic reconstruction, superresolution, compression, and feature extraction. While this course covers techniques used in a wide variety of contexts, it places a strong emphasis on medical imaging applications. Prerequisite: Electrical and Computer Engineering 280L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:106L",
+          "opportunity_id": "opportunity:8dd1bd6e9bcd6a81",
+          "code": "MATH 106L",
+          "title": "Laboratory Calculus and Functions II",
+          "description": "A continuation of Mathematics 105L. Topics include zeros of functions, antidifferentiation, initial value problems, differential equations, Euler's method, slope fields, review of trigonometry, modeling with trigonometric functions, Riemann sums, the Fundamental Theorem of Calculus, integration by substitution, integration by parts, separation of variables, systems of differential equations. Students who complete this course can enroll in Mathematics 112L. Prerequisite: Mathematics 105L. Not open to students who have credit for Mathematics 21 or 111L or 121.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4678",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4678,
+            "excerpt": "A continuation of Mathematics 105L. Topics include zeros of functions, antidifferentiation, initial value problems, differential equations, Euler's method, slope fields, review of trigonometry, modeling with trigonometric functions, Riemann sums, the Fundamental Theorem of Calculus, integration by substitution, integration by parts, separation of variables, systems of differential equations. Students who complete this course can enroll in Mathematics 112L. Prerequisite: Mathematics 105L. Not open to students who have credit for Mathematics 21 or 111L or 121."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:325L",
+          "opportunity_id": "opportunity:1351738fb67a1c24",
+          "code": "STA 325L",
+          "title": "Machine Learning and Data Mining",
+          "description": "The rapid growth of digitalized data and the computer power available to analyze it has created immense opportunities for both machine learning and data mining. This course introduces machine learning and data mining methods. Topics covered include information retrieval, clustering, classification, modern regression, cross validation, boosting, and bagging. Course emphasizes selection of appropriate methods and justification of choice, use of programming for implementation of the method, and evaluation and effective communication of results in data analysis reports.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7020",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7020,
+            "excerpt": "The rapid growth of digitalized data and the computer power available to analyze it has created immense opportunities for both machine learning and data mining. This course introduces machine learning and data mining methods. Topics covered include information retrieval, clustering, classification, modern regression, cross validation, boosting, and bagging. Course emphasizes selection of appropriate methods and justification of choice, use of programming for implementation of the method, and evaluation and effective communication of results in data analysis reports."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:344",
+          "opportunity_id": "opportunity:5c0ec5e370d42803",
+          "code": "COMPSCI 344",
+          "title": "Computer Graphics",
+          "description": "Overview, motivation, and history; Graphic software and APIs; coordinate systems and geometric transforms; drawing routines, antialiasing, supersampling; 3d object representation, spatial data structures, constructive solid geometry; hidden-surface-removal algorithms, z-buffer, A-buffer; illumination and shading models, surface details, radiosity; achromatic light, color specification, colorimetry, different color models; graphics pipeline; animation, levels of detail. Prerequisites: Computer Science 201.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1387",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1387,
+            "excerpt": "Overview, motivation, and history; Graphic software and APIs; coordinate systems and geometric transforms; drawing routines, antialiasing, supersampling; 3d object representation, spatial data structures, constructive solid geometry; hidden-surface-removal algorithms, z-buffer, A-buffer; illumination and shading models, surface details, radiosity; achromatic light, color specification, colorimetry, different color models; graphics pipeline; animation, levels of detail. Prerequisites: Computer Science 201."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:444L",
+          "opportunity_id": "opportunity:10e4f312bf975253",
+          "code": "STA 444L",
+          "title": "Statistical Modeling of Spatial and Time Series Data",
+          "description": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7031",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7031,
+            "excerpt": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:260",
+          "opportunity_id": "opportunity:8e759fdd7d212432",
+          "code": "COMPSCI 260",
+          "title": "Introduction to Computational Genomics",
+          "description": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1366",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1366,
+            "excerpt": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:362",
+          "opportunity_id": "opportunity:bcffc3dd2858af25",
+          "code": "COMPSCI 362",
+          "title": "Introduction to Computational Imaging",
+          "description": "Computational imaging refers to the process of forming images from data where computation and algorithms play an integral role. This course will cover basic principles of image formation, denoising, classification, and inverse problems used in applications ranging from computational photography to biomedical and molecular imaging and vision science. Programming strategies to accelerate calculations and the fundamentals of modern imaging tools based on deep neural-networks will also be covered. Prerequisite: CompSci 230, 231 or 232, Programming experience.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1393",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1393,
+            "excerpt": "Computational imaging refers to the process of forming images from data where computation and algorithms play an integral role. This course will cover basic principles of image formation, denoising, classification, and inverse problems used in applications ranging from computational photography to biomedical and molecular imaging and vision science. Programming strategies to accelerate calculations and the fundamentals of modern imaging tools based on deep neural-networks will also be covered. Prerequisite: CompSci 230, 231 or 232, Programming experience."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-wireless-communications",
+      "family_id": "wireless-communications",
+      "split": "test",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "signals-communications-photonics",
+        "role_id": "wireless-engineer",
+        "industry_id": "telecommunications-networking",
+        "goal_text": "I want to understand how information is encoded and transmitted through wireless communication channels.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:STA:110FS",
+          "opportunity_id": "opportunity:44307b5c206d5598",
+          "code": "STA 110FS",
+          "title": "Focus Program - Introductory Special Topics in Statistics",
+          "description": "In this course, students will learn about statistical modeling, with primary emphasis on developing critical thinking skills. Topics vary, but we often cover statistical genetics, agent-based modeling, Shannon's theory of communication, game theory, and mathematical models for epidemics. After completing this course, students will be able to design and analyze basic statistical studies, to understand and criticize statistical methods in journals and the media, and to appreciate the power and utility of statistical thinking. Examples and methods are drawn primarily from the behavioral, natural, and social sciences and public policy.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7000",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7000,
+            "excerpt": "In this course, students will learn about statistical modeling, with primary emphasis on developing critical thinking skills. Topics vary, but we often cover statistical genetics, agent-based modeling, Shannon's theory of communication, game theory, and mathematical models for epidemics. After completing this course, students will be able to design and analyze basic statistical studies, to understand and criticize statistical methods in journals and the media, and to appreciate the power and utility of statistical thinking. Examples and methods are drawn primarily from the behavioral, natural, and social sciences and public policy."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:356",
+          "opportunity_id": "opportunity:53b6e8985ca6eba1",
+          "code": "COMPSCI 356",
+          "title": "Computer Network Architecture",
+          "description": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1392",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1392,
+            "excerpt": "Introduces students to the fundamentals of computer networks. Focus on layered architecture of the network protocol stack. Case studies drawn from the Internet, combined with practical programming exercises. Concepts include the Internet architecture, HTTP, DNS, P2P, Sockets, TCP/IP, BGP, routing protocols, and wireless/mobile networking and their applications such as how to achieve reliable/secure communications over channels, how to find a good path through a network, how to share network resources among competing entities, how to find an object in the network, and how to build network applications. Prerequisite: ECE 250D, CompSci 210D or CompSci 250D."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:483",
+          "opportunity_id": "opportunity:cc8040ffb614e31f",
+          "code": "ECE 483",
+          "title": "Introduction to Digital Communication Systems",
+          "description": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1883",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1883,
+            "excerpt": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L)."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:105L",
+          "opportunity_id": "opportunity:6ebcde1bbcda18e1",
+          "code": "MATH 105L",
+          "title": "Laboratory Calculus and Functions I",
+          "description": "A study of functions with applications, and an introduction to differential calculus, with a laboratory component. Topics include a review of algebra and functions, mathematical modeling with elementary functions, rates of change, inverse functions, logarithms and exponential functions, the derivative, graphical interpretations of the derivative, optimization, related rates. Not open to students who have credit for Mathematics 21 or 111L(31L) or 121.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4677",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4677,
+            "excerpt": "A study of functions with applications, and an introduction to differential calculus, with a laboratory component. Topics include a review of algebra and functions, mathematical modeling with elementary functions, rates of change, inverse functions, logarithms and exponential functions, the derivative, graphical interpretations of the derivative, optimization, related rates. Not open to students who have credit for Mathematics 21 or 111L(31L) or 121."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:112L",
+          "opportunity_id": "opportunity:9d293d9fb7b86f51",
+          "code": "MATH 112L",
+          "title": "Laboratory Calculus II",
+          "description": "Second semester of introductory calculus with a laboratory component. Emphasis on laboratory projects, group work, and written reports. Methods of integration, applications of integrals, functions defined by integration, improper integrals, introduction to probability and distributions, infinite series, Taylor polynomials, series solutions of differential equations, systems of differential equations, Fourier series. Not open to students who have had Mathematics 122 or 122L. Prerequisite: Mathematics 106L or 111L (AP/IPC/PMC placement credit for Math 21 is not sufficient if Math 122L is offered) or consent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4680",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4680,
+            "excerpt": "Second semester of introductory calculus with a laboratory component. Emphasis on laboratory projects, group work, and written reports. Methods of integration, applications of integrals, functions defined by integration, improper integrals, introduction to probability and distributions, infinite series, Taylor polynomials, series solutions of differential equations, systems of differential equations, Fourier series. Not open to students who have had Mathematics 122 or 122L. Prerequisite: Mathematics 106L or 111L (AP/IPC/PMC placement credit for Math 21 is not sufficient if Math 122L is offered) or consent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:110",
+          "opportunity_id": "opportunity:146d6834533bbe29",
+          "code": "COMPSCI 110",
+          "title": "Information, Society & Culture: Bass Connections Gateway",
+          "description": "Information, Society, and Culture across disciplines. How all aspects of information theory and practice, including computational and mathematical and those from social sciences and the humanities are transforming research, reframing intellectual questions in research and its application, and having an impact on interactions within societies, cultures, ideologies, economics, politics. Modules presented by faculty from all areas and schools, contrasting and comparative perspectives in research-driven modules focused on interdisciplinary project questions and ideas. Lecture/section activities. Course Gateway for the Bass Connections theme in Information, Society and Culture.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1341",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1341,
+            "excerpt": "Information, Society, and Culture across disciplines. How all aspects of information theory and practice, including computational and mathematical and those from social sciences and the humanities are transforming research, reframing intellectual questions in research and its application, and having an impact on interactions within societies, cultures, ideologies, economics, politics. Modules presented by faculty from all areas and schools, contrasting and comparative perspectives in research-driven modules focused on interdisciplinary project questions and ideas. Lecture/section activities. Course Gateway for the Bass Connections theme in Information, Society and Culture."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:363",
+          "opportunity_id": "opportunity:aab91742c8a1ef82",
+          "code": "MATH 363",
+          "title": "Introduction to Quantum Information Science",
+          "description": "This course introduces the basic concepts of Quantum Information Science (QIS). First, we begin by introducing the principles of quantum theory from an QIS perspective. Specifically, we discuss the notion of qubits (quantum bits) and explain concepts such as states, measurements, and time evolution in terms of these systems. As we explore the fundamental concepts of quantum theory, we also examine their implications in QIS. Additionally, we cover various topics in QIS, including Quantum Cryptography, Quantum Communications, Quantum Algorithms, and Quantum Error Correction.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4735",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4735,
+            "excerpt": "This course introduces the basic concepts of Quantum Information Science (QIS). First, we begin by introducing the principles of quantum theory from an QIS perspective. Specifically, we discuss the notion of qubits (quantum bits) and explain concepts such as states, measurements, and time evolution in terms of these systems. As we explore the fundamental concepts of quantum theory, we also examine their implications in QIS. Additionally, we cover various topics in QIS, including Quantum Cryptography, Quantum Communications, Quantum Algorithms, and Quantum Error Correction."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:270DL",
+          "opportunity_id": "opportunity:8cde713f5e69c3e7",
+          "code": "ECE 270DL",
+          "title": "Fields and Waves: Fundamentals of Information Propagation",
+          "description": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1846",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1846,
+            "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-semiconductor-physics",
+      "family_id": "semiconductor-physics",
+      "split": "test",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "hardware-semiconductors",
+        "role_id": "chip-design-engineer",
+        "industry_id": "semiconductors-computing-hardware",
+        "goal_text": "I want to understand semiconductor materials and the device physics behind electronic components.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:ECE:341L",
+          "opportunity_id": "opportunity:ee125f7586e0e718",
+          "code": "ECE 341L",
+          "title": "Solar Cells",
+          "description": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1856",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1856,
+            "excerpt": "A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues. Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics 152L or equivalent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:330L",
+          "opportunity_id": "opportunity:61ed9f076350ac9e",
+          "code": "ECE 330L",
+          "title": "Fundamentals of Microelectronic Devices",
+          "description": "Fundamentals of semiconductor device physics (semiconductor technology, dopants and carrier concentrations, carrier drift and diffusion, semiconductor equations, semiconductor device models). Principles of semiconductor device analysis (current-voltage and capacitance-voltage characteristics). Static, small-signal, and dynamic operation of semiconductor contacts, PN-junction diodes, MOS capacitors, MOS field-effect transistors (MOSFETs), and bipolar-junction transistors (BJTs). SPICE models and parameter extraction. Fabrication and electrical characterization of MOS capacitors in the Shared Materials Instrumentation Facility (SMIF). Prerequisite: ECE 230L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1852",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1852,
+            "excerpt": "Fundamentals of semiconductor device physics (semiconductor technology, dopants and carrier concentrations, carrier drift and diffusion, semiconductor equations, semiconductor device models). Principles of semiconductor device analysis (current-voltage and capacitance-voltage characteristics). Static, small-signal, and dynamic operation of semiconductor contacts, PN-junction diodes, MOS capacitors, MOS field-effect transistors (MOSFETs), and bipolar-junction transistors (BJTs). SPICE models and parameter extraction. Fabrication and electrical characterization of MOS capacitors in the Shared Materials Instrumentation Facility (SMIF). Prerequisite: ECE 230L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:230L",
+          "opportunity_id": "opportunity:3424e93d6cfaceb2",
+          "code": "ECE 230L",
+          "title": "Introduction to Microelectronic Devices and Circuits",
+          "description": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1843",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1843,
+            "excerpt": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:311D",
+          "opportunity_id": "opportunity:cc5620b9b273326d",
+          "code": "ECE 311D",
+          "title": "Thermal Physics",
+          "description": "Thermal properties of matter treated using the basic concepts of entropy, temperature, chemical potential, partition function, and free energy. Topics include the laws of thermodynamics, ideal gases, thermal radiation and electrical noise, heat engines, Fermi-Dirac and Bose-Einstein distributions, semiconductor statistics, kinetic theory, and phase transformations. Prerequisite: Physics 264L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1851",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1851,
+            "excerpt": "Thermal properties of matter treated using the basic concepts of entropy, temperature, chemical potential, partition function, and free energy. Topics include the laws of thermodynamics, ideal gases, thermal radiation and electrical noise, heat engines, Fermi-Dirac and Bose-Einstein distributions, semiconductor statistics, kinetic theory, and phase transformations. Prerequisite: Physics 264L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:332",
+          "opportunity_id": "opportunity:72b454c3ac7855fe",
+          "code": "ECE 332",
+          "title": "Introduction to Condensed Matter Physics",
+          "description": "Explore the physics of solids—how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1854",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1854,
+            "excerpt": "Explore the physics of solids—how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures, diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable calculus and linear algebra."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:110FS",
+          "opportunity_id": "opportunity:44307b5c206d5598",
+          "code": "STA 110FS",
+          "title": "Focus Program - Introductory Special Topics in Statistics",
+          "description": "In this course, students will learn about statistical modeling, with primary emphasis on developing critical thinking skills. Topics vary, but we often cover statistical genetics, agent-based modeling, Shannon's theory of communication, game theory, and mathematical models for epidemics. After completing this course, students will be able to design and analyze basic statistical studies, to understand and criticize statistical methods in journals and the media, and to appreciate the power and utility of statistical thinking. Examples and methods are drawn primarily from the behavioral, natural, and social sciences and public policy.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7000",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7000,
+            "excerpt": "In this course, students will learn about statistical modeling, with primary emphasis on developing critical thinking skills. Topics vary, but we often cover statistical genetics, agent-based modeling, Shannon's theory of communication, game theory, and mathematical models for epidemics. After completing this course, students will be able to design and analyze basic statistical studies, to understand and criticize statistical methods in journals and the media, and to appreciate the power and utility of statistical thinking. Examples and methods are drawn primarily from the behavioral, natural, and social sciences and public policy."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:166CN",
+          "opportunity_id": "opportunity:8771faa1de965efa",
+          "code": "MATH 166CN",
+          "title": "The Geometry of the Universe",
+          "description": "The mathematics and physics of the geometry of spacetime is explored. Linear algebra is developed for understanding translations and rotations in flat space. This is extended to spacetime to understand relativity. This is extended furthermore to curved space and curved spacetime. The large scale structure of the universe can then to be discussed with topics including Einstein's theory of gravity, the expanding universe and the big bang, dark energy, inflation and the multiverse. Black holes and time travel will also be analyzed.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4686",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4686,
+            "excerpt": "The mathematics and physics of the geometry of spacetime is explored. Linear algebra is developed for understanding translations and rotations in flat space. This is extended to spacetime to understand relativity. This is extended furthermore to curved space and curved spacetime. The large scale structure of the universe can then to be discussed with topics including Einstein's theory of gravity, the expanding universe and the big bang, dark energy, inflation and the multiverse. Black holes and time travel will also be analyzed."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:487",
+          "opportunity_id": "opportunity:185c7fee678364e7",
+          "code": "COMPSCI 487",
+          "title": "Introduction to Mathematical Logic",
+          "description": "An introduction to mathematical logic focusing on first-order logic and the relationship between truth and provability. Topics include Peano arithmetic, Gödel's completeness and incompleteness theorems, and some elementary model theory. Recommended prerequisite: Mathematics 216, 218, or 221.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1410",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1410,
+            "excerpt": "An introduction to mathematical logic focusing on first-order logic and the relationship between truth and provability. Topics include Peano arithmetic, Gödel's completeness and incompleteness theorems, and some elementary model theory. Recommended prerequisite: Mathematics 216, 218, or 221."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "family_review": {
+    "goals": [
+      {
+        "id": "quality-software-design",
+        "family_id": "software-design",
+        "split": "train",
+        "goal": "I want to design maintainable software with testing, code review and reusable design patterns."
+      },
+      {
+        "id": "quality-databases",
+        "family_id": "databases",
+        "split": "train",
+        "goal": "I want to store hospital operational data reliably and query relational databases with concurrent users."
+      },
+      {
+        "id": "quality-supervised-learning",
+        "family_id": "supervised-learning",
+        "split": "train",
+        "goal": "I want to train predictive models from labeled examples and evaluate their generalization."
+      },
+      {
+        "id": "quality-statistical-inference",
+        "family_id": "statistical-inference",
+        "split": "train",
+        "goal": "I want probability, estimation and statistical inference foundations for quantitative research."
+      },
+      {
+        "id": "quality-numerical-optimization",
+        "family_id": "numerical-optimization",
+        "split": "train",
+        "goal": "I want numerical optimization and linear algebra to solve constrained resource allocation problems."
+      },
+      {
+        "id": "quality-computer-systems",
+        "family_id": "computer-systems",
+        "split": "train",
+        "goal": "I want to build fast trading infrastructure by understanding memory, processors and low level software performance."
+      },
+      {
+        "id": "quality-digital-hardware",
+        "family_id": "digital-hardware",
+        "split": "train",
+        "goal": "I want to design digital logic and verify programmable hardware circuits."
+      },
+      {
+        "id": "quality-electronic-circuits",
+        "family_id": "electronic-circuits",
+        "split": "train",
+        "goal": "I want to analyze transistor circuits and construct electronic amplifiers in a laboratory."
+      },
+      {
+        "id": "quality-robotics-control",
+        "family_id": "robotics-control",
+        "split": "train",
+        "goal": "I want to model dynamic physical systems and use feedback to keep autonomous machines stable."
+      },
+      {
+        "id": "quality-network-security",
+        "family_id": "network-security",
+        "split": "train",
+        "goal": "I want to understand computer network protocols and protect networked systems against attacks."
+      },
+      {
+        "id": "quality-language-processing",
+        "family_id": "language-processing",
+        "split": "train",
+        "goal": "I want to analyze linguistic structure and extract meaning from written language."
+      },
+      {
+        "id": "quality-data-analysis",
+        "family_id": "data-analysis",
+        "split": "train",
+        "goal": "I want to clean, explore and visualize messy data to support decisions in a customer facing software project."
+      },
+      {
+        "id": "quality-signal-processing",
+        "family_id": "signal-processing",
+        "split": "validation",
+        "goal": "I want to analyze sampled signals, understand frequency representations and design digital filters."
+      },
+      {
+        "id": "quality-cryptography",
+        "family_id": "cryptography",
+        "split": "validation",
+        "goal": "I want the mathematical foundations of cryptography and protocols for protecting private information."
+      },
+      {
+        "id": "quality-algorithm-design",
+        "family_id": "algorithm-design",
+        "split": "validation",
+        "goal": "I want to reason about algorithm complexity, graph algorithms and computationally hard problems."
+      },
+      {
+        "id": "quality-geometry-graphics",
+        "family_id": "geometry-graphics",
+        "split": "validation",
+        "goal": "I want mathematical and computational methods for representing and rendering three dimensional objects."
+      },
+      {
+        "id": "quality-stochastic-processes",
+        "family_id": "stochastic-processes",
+        "split": "test",
+        "goal": "I want to model random processes evolving over time and understand their long run behavior."
+      },
+      {
+        "id": "quality-computer-vision",
+        "family_id": "computer-vision",
+        "split": "test",
+        "goal": "I want to understand computational methods that extract useful information from images."
+      },
+      {
+        "id": "quality-wireless-communications",
+        "family_id": "wireless-communications",
+        "split": "test",
+        "goal": "I want to understand how information is encoded and transmitted through wireless communication channels."
+      },
+      {
+        "id": "quality-semiconductor-physics",
+        "family_id": "semiconductor-physics",
+        "split": "test",
+        "goal": "I want to understand semiconductor materials and the device physics behind electronic components."
+      }
+    ],
+    "cross_split_similarity_flags": [],
+    "policy": "Similarity is a screening aid, not proof of independence. Inspect all intents; related families must move together in a new version before training."
+  },
+  "label_provenance": "AI-authored goals; actual catalog candidates; every grade unknown until a named human supplies it."
+}

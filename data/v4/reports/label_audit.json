@@ -1,0 +1,53 @@
+{
+  "original": {
+    "catalog_records": 131,
+    "reviewed_pairs": 24,
+    "reviewed_by_split": {
+      "train": 15,
+      "validation": 9,
+      "test": 0
+    },
+    "agreements": 21,
+    "changes": 3,
+    "reviewer": "Student, non-expert; not fully blinded",
+    "corrections_applied_to_frozen_training": false
+  },
+  "expanded": {
+    "catalog_records": 263,
+    "review_registry": {
+      "relevance-train": {
+        "status": "Awaiting actual review"
+      },
+      "relevance-validation": {
+        "status": "Awaiting actual review"
+      },
+      "relevance-test": {
+        "status": "Awaiting actual review"
+      },
+      "skills-train": {
+        "status": "Awaiting actual review"
+      },
+      "skills-validation": {
+        "status": "Awaiting actual review"
+      },
+      "skills-test": {
+        "status": "Awaiting actual review"
+      }
+    },
+    "new_supervised_models_trained": false
+  },
+  "new_protocol": {
+    "goals": 20,
+    "judgments": 160,
+    "train": 96,
+    "validation": 32,
+    "test": 32,
+    "skill_labels_required": 0,
+    "imported_review_counts": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    }
+  },
+  "policy": "Do not reuse the old audit as independent generalization evidence. Unknown is not irrelevant. New training waits for complete reviewed development pools and sufficient positive/negative support."
+}

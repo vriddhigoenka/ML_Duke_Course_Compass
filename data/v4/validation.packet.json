@@ -1,0 +1,766 @@
+{
+  "task": "relevance",
+  "split": "validation",
+  "corpus_sha256": "e6bd7d49616f30e490ea8f79e25763a81ed7cec2b043788930a7cdea0c45b01a",
+  "queries": [
+    {
+      "id": "quality-signal-processing",
+      "family_id": "signal-processing",
+      "split": "validation",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "signals-communications-photonics",
+        "role_id": "dsp-engineer",
+        "industry_id": "telecommunications-networking",
+        "goal_text": "I want to analyze sampled signals, understand frequency representations and design digital filters.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:COMPSCI:350L",
+          "opportunity_id": "opportunity:1204b191c520bf40",
+          "code": "COMPSCI 350L",
+          "title": "Digital Systems",
+          "description": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1389",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1389,
+            "excerpt": "Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or Computer Science 250."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:280L",
+          "opportunity_id": "opportunity:c5d1b8cae08da13d",
+          "code": "ECE 280L",
+          "title": "Introduction to Signals and Systems",
+          "description": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1847",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1847,
+            "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:166CN",
+          "opportunity_id": "opportunity:8771faa1de965efa",
+          "code": "MATH 166CN",
+          "title": "The Geometry of the Universe",
+          "description": "The mathematics and physics of the geometry of spacetime is explored. Linear algebra is developed for understanding translations and rotations in flat space. This is extended to spacetime to understand relativity. This is extended furthermore to curved space and curved spacetime. The large scale structure of the universe can then to be discussed with topics including Einstein's theory of gravity, the expanding universe and the big bang, dark energy, inflation and the multiverse. Black holes and time travel will also be analyzed.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4686",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4686,
+            "excerpt": "The mathematics and physics of the geometry of spacetime is explored. Linear algebra is developed for understanding translations and rotations in flat space. This is extended to spacetime to understand relativity. This is extended furthermore to curved space and curved spacetime. The large scale structure of the universe can then to be discussed with topics including Einstein's theory of gravity, the expanding universe and the big bang, dark energy, inflation and the multiverse. Black holes and time travel will also be analyzed."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:381",
+          "opportunity_id": "opportunity:207e13c85f5ca041",
+          "code": "ECE 381",
+          "title": "Fundamentals of Digital Signal Processing",
+          "description": "An introduction to theory and applications of digital signal processing. Concepts, analytical tools and design techniques to process signals in digital form. Signal sampling and reconstruction, discrete-time transforms including the z-transform, discrete-time Fourier transform, and discrete Fourier transform. Discrete systems including the analysis and design of FIR and IIR filters. Introduction to applications of digital signal processing such as image processing, and optimal detection of signals in noise. Discrete system simulations using MATLAB. Prerequisite: Electrical and Computer Engineering 280L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1866",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1866,
+            "excerpt": "An introduction to theory and applications of digital signal processing. Concepts, analytical tools and design techniques to process signals in digital form. Signal sampling and reconstruction, discrete-time transforms including the z-transform, discrete-time Fourier transform, and discrete Fourier transform. Discrete systems including the analysis and design of FIR and IIR filters. Introduction to applications of digital signal processing such as image processing, and optimal detection of signals in noise. Discrete system simulations using MATLAB. Prerequisite: Electrical and Computer Engineering 280L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:260",
+          "opportunity_id": "opportunity:8e759fdd7d212432",
+          "code": "COMPSCI 260",
+          "title": "Introduction to Computational Genomics",
+          "description": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1366",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1366,
+            "excerpt": "A computational perspective on the analysis of genomic and genome-scale information. Focus on exploration and analysis of large genomic sequences, but also attention to issues in structural and functional genomics. Topics include genome sequence assembly, local and global alignment, gene and motif finding, protein threading and folding, and the clustering and classification of genes and tissues using gene expression data. Students to learn computational approaches to genomics as well as to develop practical experience with handling, analyzing, and visualizing information at a genome-scale."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:331L",
+          "opportunity_id": "opportunity:acbb10b87cd73ee9",
+          "code": "ECE 331L",
+          "title": "Fundamentals of Microelectronic Circuits",
+          "description": "Analysis and design of electronic circuits in bipolar and MOS technologies, with emphasis on both large-signal and small-signal methods. Circuits for logic gates, latches, and memories. Single-stage and multistage amplifiers and op amps. Circuits with feedback, including stability and frequency response considerations. Analog and mixed analog/digital circuit applications. Extensive use of SPICE for circuit simulation. Prerequisite: Electrical and Computer Engineering 230L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1853",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1853,
+            "excerpt": "Analysis and design of electronic circuits in bipolar and MOS technologies, with emphasis on both large-signal and small-signal methods. Circuits for logic gates, latches, and memories. Single-stage and multistage amplifiers and op amps. Circuits with feedback, including stability and frequency response considerations. Analog and mixed analog/digital circuit applications. Extensive use of SPICE for circuit simulation. Prerequisite: Electrical and Computer Engineering 230L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:483",
+          "opportunity_id": "opportunity:cc8040ffb614e31f",
+          "code": "ECE 483",
+          "title": "Introduction to Digital Communication Systems",
+          "description": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1883",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1883,
+            "excerpt": "Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L)."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:485",
+          "opportunity_id": "opportunity:bdafc32c0d6efbfe",
+          "code": "ECE 485",
+          "title": "Digital Audio and Acoustic Signal Processing",
+          "description": "Fundamental concepts, theory & practice of digital audio and acoustic signal processing. Concerning the process of transducing, digitizing, filtering, transforming, coding, storing, manipulating, transmitting, distributing, analyzing & reproducing high quality music and other acoustic signals. Topics: signal quantization, discrete-time signal analysis, audio digital filtering and equalization, hearing for audio applications, audio perceptual encoding (e.g. MP3), time and pitch-scale modification, room acoustics, audio spatial effects, 3-D audio rendition, basic microphone array processing. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1884",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1884,
+            "excerpt": "Fundamental concepts, theory & practice of digital audio and acoustic signal processing. Concerning the process of transducing, digitizing, filtering, transforming, coding, storing, manipulating, transmitting, distributing, analyzing & reproducing high quality music and other acoustic signals. Topics: signal quantization, discrete-time signal analysis, audio digital filtering and equalization, hearing for audio applications, audio perceptual encoding (e.g. MP3), time and pitch-scale modification, room acoustics, audio spatial effects, 3-D audio rendition, basic microphone array processing. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L)."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-cryptography",
+      "family_id": "cryptography",
+      "split": "validation",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "cybersecurity-privacy",
+        "role_id": "cryptography-engineer",
+        "industry_id": "financial-services-trading-fintech",
+        "goal_text": "I want the mathematical foundations of cryptography and protocols for protecting private information.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:COMPSCI:290",
+          "opportunity_id": "opportunity:c4adf7e4a30bb2ef",
+          "code": "COMPSCI 290",
+          "title": "Topics in Computer Science",
+          "description": "Topics from various areas of computer science, changing each year. Prerequisite: Computer Science 201 or equivalent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1370",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1370,
+            "excerpt": "Topics from various areas of computer science, changing each year. Prerequisite: Computer Science 201 or equivalent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:354",
+          "opportunity_id": "opportunity:93fdd82b7b008c89",
+          "code": "COMPSCI 354",
+          "title": "Foundations of Blockchains",
+          "description": "Blockchains form a key infrastructure for decentralizing trust from a single entity to multiple different entities. Many fields such as finance, supply chain industry, and the design of a central bank digital currencies today are considering the use of blockchains to decentralize trust. At a high level, blockchain consists of stack of three key layers: 1) Consensus - agreement among parties 2) Scalability, and 3) Application layer. In this course, we will learn about the foundations that enable each of these layers. Prerequisite: Computer Science 230 Discrete Math; Computer Science 210 Computer Systems or Computer Science 250 Computer Architecture. Computer Science 330 Algorithms is helpful but not required.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1391",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1391,
+            "excerpt": "Blockchains form a key infrastructure for decentralizing trust from a single entity to multiple different entities. Many fields such as finance, supply chain industry, and the design of a central bank digital currencies today are considering the use of blockchains to decentralize trust. At a high level, blockchain consists of stack of three key layers: 1) Consensus - agreement among parties 2) Scalability, and 3) Application layer. In this course, we will learn about the foundations that enable each of these layers. Prerequisite: Computer Science 230 Discrete Math; Computer Science 210 Computer Systems or Computer Science 250 Computer Architecture. Computer Science 330 Algorithms is helpful but not required."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:351",
+          "opportunity_id": "opportunity:5c1584cc30422136",
+          "code": "COMPSCI 351",
+          "title": "Introduction to Computer Security",
+          "description": "Principles of securing the creation, storage, and transmission of data and ensuring its integrity, confidentiality, and availability. Topics include access control and authentication in distributed systems; cryptography and cryptographic protocols (mainly key exchange protocols); user authentication; software vulnerabilities and software engineering to reduce vulnerabilities; firewalls and related technologies; technologies to support online privacy; and selected advanced topics. Prerequisite: Computer Science 210D or 250D and Computer Science 230, 231 or 232.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1390",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1390,
+            "excerpt": "Principles of securing the creation, storage, and transmission of data and ensuring its integrity, confidentiality, and availability. Topics include access control and authentication in distributed systems; cryptography and cryptographic protocols (mainly key exchange protocols); user authentication; software vulnerabilities and software engineering to reduce vulnerabilities; firewalls and related technologies; technologies to support online privacy; and selected advanced topics. Prerequisite: Computer Science 210D or 250D and Computer Science 230, 231 or 232."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:270DL",
+          "opportunity_id": "opportunity:8cde713f5e69c3e7",
+          "code": "ECE 270DL",
+          "title": "Fields and Waves: Fundamentals of Information Propagation",
+          "description": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1846",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1846,
+            "excerpt": "Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:165FS",
+          "opportunity_id": "opportunity:687f7320de46ff32",
+          "code": "MATH 165FS",
+          "title": "Cryptography and Society",
+          "description": "Introduction to topics in mathematical cryptography, and the role of cryptography within society, in both historic and modern contexts. Cryptographic systems studied will include: early historical ciphers; the Enigma machines of WWII; modern public channel cryptography. Students will learn: to encode/decode using each system; to quantify the complexity, strength, and weaknesses of each system; to use elementary techniques from combinatorics, graph theory, abstract algebra, and number theory; about the role cryptography plays in human society. Open only to students in the Focus Program. Department consent required.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4685",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4685,
+            "excerpt": "Introduction to topics in mathematical cryptography, and the role of cryptography within society, in both historic and modern contexts. Cryptographic systems studied will include: early historical ciphers; the Enigma machines of WWII; modern public channel cryptography. Students will learn: to encode/decode using each system; to quantify the complexity, strength, and weaknesses of each system; to use elementary techniques from combinatorics, graph theory, abstract algebra, and number theory; about the role cryptography plays in human society. Open only to students in the Focus Program. Department consent required."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:304",
+          "opportunity_id": "opportunity:73e6b68686bc6e80",
+          "code": "MATH 304",
+          "title": "Introduction to Cryptography",
+          "description": "Introduction to techniques in cryptography, accompanied by analysis of historical and societal consequences. Topics include elementary combinatorics and number theory, including modular arithmetic and prime numbers; classical ciphers and accompanying attacks; the Enigma machines; modern encryption schemes, including public channel cryptography. Prerequisite: Mathematics 212, 216, 219, 221, or 222, or consent of instructor. Not open to students who have taken Mathematics 404.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4725",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4725,
+            "excerpt": "Introduction to techniques in cryptography, accompanied by analysis of historical and societal consequences. Topics include elementary combinatorics and number theory, including modular arithmetic and prime numbers; classical ciphers and accompanying attacks; the Enigma machines; modern encryption schemes, including public channel cryptography. Prerequisite: Mathematics 212, 216, 219, 221, or 222, or consent of instructor. Not open to students who have taken Mathematics 404."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:404",
+          "opportunity_id": "opportunity:d33642341c947d88",
+          "code": "MATH 404",
+          "title": "Mathematical Cryptography",
+          "description": "Mathematics of cryptography and some applications. Topics include finite fields, discrete logarithms, integer factorization and RSA, elliptic curve cryptography, hash functions, digital signatures, DES and AES. Open to students who have taken Mathematics 304. Prerequisite: Mathematics 221 or 218 or 216, Computer Science 101L or equivalent. Mathematics 401 or 501 would be useful.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4746",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4746,
+            "excerpt": "Mathematics of cryptography and some applications. Topics include finite fields, discrete logarithms, integer factorization and RSA, elliptic curve cryptography, hash functions, digital signatures, DES and AES. Open to students who have taken Mathematics 304. Prerequisite: Mathematics 221 or 218 or 216, Computer Science 101L or equivalent. Mathematics 401 or 501 would be useful."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:230L",
+          "opportunity_id": "opportunity:3424e93d6cfaceb2",
+          "code": "ECE 230L",
+          "title": "Introduction to Microelectronic Devices and Circuits",
+          "description": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1843",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1843,
+            "excerpt": "Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-algorithm-design",
+      "family_id": "algorithm-design",
+      "split": "validation",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "software-engineering",
+        "role_id": "backend-engineer",
+        "industry_id": "enterprise-software-cloud",
+        "goal_text": "I want to reason about algorithm complexity, graph algorithms and computationally hard problems.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:MATH:353",
+          "opportunity_id": "opportunity:6e33555a127ed9f4",
+          "code": "MATH 353",
+          "title": "Ordinary and Partial Differential Equations",
+          "description": "First and second order ordinary differential equations with applications, Laplace transforms, series solutions and qualitative behavior, Fourier series, partial differential equations, boundary value problems, Sturm-Liouville theory. Intended primarily for engineering and science students. Prerequisite: (Mathematics 202, 202D, 212, 219, or 222) and (Mathematics 216, 218-1, 218-2, or 221). Not open to students who have taken Mathematics 356.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4731",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4731,
+            "excerpt": "First and second order ordinary differential equations with applications, Laplace transforms, series solutions and qualitative behavior, Fourier series, partial differential equations, boundary value problems, Sturm-Liouville theory. Intended primarily for engineering and science students. Prerequisite: (Mathematics 202, 202D, 212, 219, or 222) and (Mathematics 216, 218-1, 218-2, or 221). Not open to students who have taken Mathematics 356."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:335",
+          "opportunity_id": "opportunity:52b02224eb84926d",
+          "code": "COMPSCI 335",
+          "title": "Computational Complexity",
+          "description": "An introduction to computational complexity theory: Turing machines and computability, (non)deterministic polynomial time (classes P and NP), space complexity (classes L, NL, PSPACE), reductions and completeness, parallel and randomized computation, Boolean circuits, Kolmogorov complexity. Prerequisite: Computer Science 230, 231, 232 or equivalent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1385",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1385,
+            "excerpt": "An introduction to computational complexity theory: Turing machines and computability, (non)deterministic polynomial time (classes P and NP), space complexity (classes L, NL, PSPACE), reductions and completeness, parallel and randomized computation, Boolean circuits, Kolmogorov complexity. Prerequisite: Computer Science 230, 231, 232 or equivalent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:165FS",
+          "opportunity_id": "opportunity:687f7320de46ff32",
+          "code": "MATH 165FS",
+          "title": "Cryptography and Society",
+          "description": "Introduction to topics in mathematical cryptography, and the role of cryptography within society, in both historic and modern contexts. Cryptographic systems studied will include: early historical ciphers; the Enigma machines of WWII; modern public channel cryptography. Students will learn: to encode/decode using each system; to quantify the complexity, strength, and weaknesses of each system; to use elementary techniques from combinatorics, graph theory, abstract algebra, and number theory; about the role cryptography plays in human society. Open only to students in the Focus Program. Department consent required.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4685",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4685,
+            "excerpt": "Introduction to topics in mathematical cryptography, and the role of cryptography within society, in both historic and modern contexts. Cryptographic systems studied will include: early historical ciphers; the Enigma machines of WWII; modern public channel cryptography. Students will learn: to encode/decode using each system; to quantify the complexity, strength, and weaknesses of each system; to use elementary techniques from combinatorics, graph theory, abstract algebra, and number theory; about the role cryptography plays in human society. Open only to students in the Focus Program. Department consent required."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:201",
+          "opportunity_id": "opportunity:1dbdc5706dd33008",
+          "code": "COMPSCI 201",
+          "title": "Data Structures and Algorithms",
+          "description": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1352",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1352,
+            "excerpt": "Analysis, use, and design of data structures and algorithms using an object-oriented language like Java to solve computational problems. Emphasis on abstraction including interfaces and abstract data types for lists, trees, sets, tables/maps, and graphs. Implementation and evaluation of programming techniques including recursion. Intuitive and rigorous analysis of algorithms. Prerequisite: Computer Science 101, 102, or 116, or Engineering 103L, or equivalent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:333",
+          "opportunity_id": "opportunity:e7e727875c155a64",
+          "code": "COMPSCI 333",
+          "title": "Algorithms in the Real World",
+          "description": "Design and implementation of modern algorithms. Stresses application and project based development of algorithmic techniques. Emphasis on algorithmic ideas that have had substantial impact in the real world, including approximation, randomization, hashing, streaming, spectral techniques, optimization, and search. Project-driven: Several homework assignments as well as a larger student-driven course project researching, designing, and implementing algorithms for a substantive problem with real world applications. Prerequisite: Computer Science 201 and and Computer Science 230 or equivalent.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1383",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1383,
+            "excerpt": "Design and implementation of modern algorithms. Stresses application and project based development of algorithmic techniques. Emphasis on algorithmic ideas that have had substantial impact in the real world, including approximation, randomization, hashing, streaming, spectral techniques, optimization, and search. Project-driven: Several homework assignments as well as a larger student-driven course project researching, designing, and implementing algorithms for a substantive problem with real world applications. Prerequisite: Computer Science 201 and and Computer Science 230 or equivalent."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:340",
+          "opportunity_id": "opportunity:ecd055606c83f6fb",
+          "code": "STA 340",
+          "title": "Introduction to Statistical Decision Analysis",
+          "description": "Quantitative methods for decision making under uncertainty. Probability theory, personal probabilities and utilities, decision trees, ROC curves, sensitivity analysis, dominant strategies, Bayesian networks and influence diagrams, Markov models and time discounting, cost-effectiveness analysis, multi-agent decision making, game theory. Prerequisite: Statistical Science 230, 231, or 240L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7022",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7022,
+            "excerpt": "Quantitative methods for decision making under uncertainty. Probability theory, personal probabilities and utilities, decision trees, ROC curves, sensitivity analysis, dominant strategies, Bayesian networks and influence diagrams, Markov models and time discounting, cost-effectiveness analysis, multi-agent decision making, game theory. Prerequisite: Statistical Science 230, 231, or 240L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:330",
+          "opportunity_id": "opportunity:afca670fe56f37b4",
+          "code": "COMPSCI 330",
+          "title": "Introduction to the Design and Analysis of Algorithms",
+          "description": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1382",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1382,
+            "excerpt": "Design and analysis of efficient algorithms including sorting, searching, dynamic programming, graph algorithms, fast multiplication, and others; nondeterministic algorithms and computationally hard problems. Prerequisites: Computer Science 201; and one of 230, 231 or 232."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:231D",
+          "opportunity_id": "opportunity:d31ad232355c6bf8",
+          "code": "COMPSCI 231D",
+          "title": "Discrete Math with Functional Programming and Proofs: A Mathematical Intro to Computer Science",
+          "description": "Intro to mathematical computer science. Use the lens of functional programming to learn discrete math and to write mathematical proofs. Topics include: Computation From a Mathematical Viewpoint; Functional Abstraction; Substitution Model; Iteration, Recursion and Induction; Number theory, RSA/Cryptography; Graph Theory; Set theory, Types & Functions; Analysis of Algorithms, Algorithmic Complexity; Lists, Trees, hierarchical data: Mathematical Proofs; Structural Induction; Streams; MapReduce; Computability & the Halting Theorem; Countability, and Equinumerosity; Computational Geometry ; Turing Reductions; Probability; Hidden Markov Models; Lower bounds; Motion Planning for Robotics. Recommended prerequiste: Math 111 or equivalent, Computer Science 101 or equivalent. Cannot take if taken Computer Science 230 or 232.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1358",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1358,
+            "excerpt": "Intro to mathematical computer science. Use the lens of functional programming to learn discrete math and to write mathematical proofs. Topics include: Computation From a Mathematical Viewpoint; Functional Abstraction; Substitution Model; Iteration, Recursion and Induction; Number theory, RSA/Cryptography; Graph Theory; Set theory, Types & Functions; Analysis of Algorithms, Algorithmic Complexity; Lists, Trees, hierarchical data: Mathematical Proofs; Structural Induction; Streams; MapReduce; Computability & the Halting Theorem; Countability, and Equinumerosity; Computational Geometry ; Turing Reductions; Probability; Hidden Markov Models; Lower bounds; Motion Planning for Robotics. Recommended prerequiste: Math 111 or equivalent, Computer Science 101 or equivalent. Cannot take if taken Computer Science 230 or 232."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "id": "quality-geometry-graphics",
+      "family_id": "geometry-graphics",
+      "split": "validation",
+      "profile": {
+        "goal_type": "build-a-project",
+        "career_category_id": "software-engineering",
+        "role_id": "software-engineer",
+        "industry_id": "consumer-technology-media-gaming",
+        "goal_text": "I want mathematical and computational methods for representing and rendering three dimensional objects.",
+        "completed_courses": [],
+        "academic_plans": [],
+        "preferences": {
+          "term": null,
+          "allow_graduate_courses": false
+        },
+        "method": "hybrid",
+        "limit": 12
+      },
+      "judgments": [
+        {
+          "course_id": "course:COMPSCI:190S",
+          "opportunity_id": "opportunity:76ad0731a2fb3274",
+          "code": "COMPSCI 190S",
+          "title": "Topics in Computer Science",
+          "description": "Seminar version of Computer Science 190, topics from various areas of computer science, changing each year.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1351",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1351,
+            "excerpt": "Seminar version of Computer Science 190, topics from various areas of computer science, changing each year."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:ECE:280L",
+          "opportunity_id": "opportunity:c5d1b8cae08da13d",
+          "code": "ECE 280L",
+          "title": "Introduction to Signals and Systems",
+          "description": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1847",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1847,
+            "excerpt": "Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:444L",
+          "opportunity_id": "opportunity:10e4f312bf975253",
+          "code": "STA 444L",
+          "title": "Statistical Modeling of Spatial and Time Series Data",
+          "description": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7031",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7031,
+            "excerpt": "Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR, kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical Science 360 or 601 or 602L."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:362",
+          "opportunity_id": "opportunity:bcffc3dd2858af25",
+          "code": "COMPSCI 362",
+          "title": "Introduction to Computational Imaging",
+          "description": "Computational imaging refers to the process of forming images from data where computation and algorithms play an integral role. This course will cover basic principles of image formation, denoising, classification, and inverse problems used in applications ranging from computational photography to biomedical and molecular imaging and vision science. Programming strategies to accelerate calculations and the fundamentals of modern imaging tools based on deep neural-networks will also be covered. Prerequisite: CompSci 230, 231 or 232, Programming experience.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1393",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1393,
+            "excerpt": "Computational imaging refers to the process of forming images from data where computation and algorithms play an integral role. This course will cover basic principles of image formation, denoising, classification, and inverse problems used in applications ranging from computational photography to biomedical and molecular imaging and vision science. Programming strategies to accelerate calculations and the fundamentals of modern imaging tools based on deep neural-networks will also be covered. Prerequisite: CompSci 230, 231 or 232, Programming experience."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:344",
+          "opportunity_id": "opportunity:5c0ec5e370d42803",
+          "code": "COMPSCI 344",
+          "title": "Computer Graphics",
+          "description": "Overview, motivation, and history; Graphic software and APIs; coordinate systems and geometric transforms; drawing routines, antialiasing, supersampling; 3d object representation, spatial data structures, constructive solid geometry; hidden-surface-removal algorithms, z-buffer, A-buffer; illumination and shading models, surface details, radiosity; achromatic light, color specification, colorimetry, different color models; graphics pipeline; animation, levels of detail. Prerequisites: Computer Science 201.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1387",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1387,
+            "excerpt": "Overview, motivation, and history; Graphic software and APIs; coordinate systems and geometric transforms; drawing routines, antialiasing, supersampling; 3d object representation, spatial data structures, constructive solid geometry; hidden-surface-removal algorithms, z-buffer, A-buffer; illumination and shading models, surface details, radiosity; achromatic light, color specification, colorimetry, different color models; graphics pipeline; animation, levels of detail. Prerequisites: Computer Science 201."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:STA:199CCL",
+          "opportunity_id": "opportunity:492df7c562408481",
+          "code": "STA 199CCL",
+          "title": "Introduction to Data Science and Statistical Thinking",
+          "description": "Intro to data science and statistical thinking. Learn to explore, visualize, and analyze data to understand natural phenomena, investigate patterns, model outcomes, and make predictions, and do so in a reproducible and shareable manner. Gain experience in data wrangling and munging, exploratory data analysis, predictive modeling, and data visualization, and effective communication of results. Work on problems and case studies inspired by and based on real-world questions and data. The course will focus on the R statistical computing language. No statistical or computing background is necessary. Not open to students who have taken a 100-level STA course, STA 221L, or a STA course numbered 300 or above.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r7007",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 7007,
+            "excerpt": "Intro to data science and statistical thinking. Learn to explore, visualize, and analyze data to understand natural phenomena, investigate patterns, model outcomes, and make predictions, and do so in a reproducible and shareable manner. Gain experience in data wrangling and munging, exploratory data analysis, predictive modeling, and data visualization, and effective communication of results. Work on problems and case studies inspired by and based on real-world questions and data. The course will focus on the R statistical computing language. No statistical or computing background is necessary. Not open to students who have taken a 100-level STA course, STA 221L, or a STA course numbered 300 or above."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:MATH:323S",
+          "opportunity_id": "opportunity:3d0107b85732c1c9",
+          "code": "MATH 323S",
+          "title": "Geometry",
+          "description": "Euclidean geometry, inverse and projective geometries, topology (Möbius strips, Klein bottle, projective space), and non-Euclidean geometries in two and three dimensions; contributions of Euclid, Gauss, Lobachevsky, Bolyai, Riemann, and Hilbert.  Research project and paper required.  Prerequisite: Mathematics 122, 112L, 122L, or consent of instructor.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r4727",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 4727,
+            "excerpt": "Euclidean geometry, inverse and projective geometries, topology (Möbius strips, Klein bottle, projective space), and non-Euclidean geometries in two and three dimensions; contributions of Euclid, Gauss, Lobachevsky, Bolyai, Riemann, and Hilbert.  Research project and paper required.  Prerequisite: Mathematics 122, 112L, 122L, or consent of instructor."
+          },
+          "grade": null,
+          "comment": ""
+        },
+        {
+          "course_id": "course:COMPSCI:445",
+          "opportunity_id": "opportunity:ab836e03cfcb0f9a",
+          "code": "COMPSCI 445",
+          "title": "Introduction to High Dimensional Data Analysis",
+          "description": "Geometry of high dimensional data sets. Linear dimension reduction, principal component analysis, kernel methods. Nonlinear dimension reduction, manifold models. Graphs. Random walks on graphs, diffusions, page rank. Clustering, classification and regression in high-dimensions. Sparsity. Computational aspects, randomized algorithms. Prerequisite: Mathematics 218 or 221.",
+          "source": {
+            "id": "course-catalog:3da2a7cb063e:r1408",
+            "document_id": "course-catalog",
+            "version": "3da2a7cb063e",
+            "filename": "courses-report.2026-12-04.csv",
+            "row": 1408,
+            "excerpt": "Geometry of high dimensional data sets. Linear dimension reduction, principal component analysis, kernel methods. Nonlinear dimension reduction, manifold models. Graphs. Random walks on graphs, diffusions, page rank. Clustering, classification and regression in high-dimensions. Sparsity. Computational aspects, randomized algorithms. Prerequisite: Mathematics 218 or 221."
+          },
+          "grade": null,
+          "comment": ""
+        }
+      ]
+    }
+  ],
+  "family_review": {
+    "goals": [
+      {
+        "id": "quality-software-design",
+        "family_id": "software-design",
+        "split": "train",
+        "goal": "I want to design maintainable software with testing, code review and reusable design patterns."
+      },
+      {
+        "id": "quality-databases",
+        "family_id": "databases",
+        "split": "train",
+        "goal": "I want to store hospital operational data reliably and query relational databases with concurrent users."
+      },
+      {
+        "id": "quality-supervised-learning",
+        "family_id": "supervised-learning",
+        "split": "train",
+        "goal": "I want to train predictive models from labeled examples and evaluate their generalization."
+      },
+      {
+        "id": "quality-statistical-inference",
+        "family_id": "statistical-inference",
+        "split": "train",
+        "goal": "I want probability, estimation and statistical inference foundations for quantitative research."
+      },
+      {
+        "id": "quality-numerical-optimization",
+        "family_id": "numerical-optimization",
+        "split": "train",
+        "goal": "I want numerical optimization and linear algebra to solve constrained resource allocation problems."
+      },
+      {
+        "id": "quality-computer-systems",
+        "family_id": "computer-systems",
+        "split": "train",
+        "goal": "I want to build fast trading infrastructure by understanding memory, processors and low level software performance."
+      },
+      {
+        "id": "quality-digital-hardware",
+        "family_id": "digital-hardware",
+        "split": "train",
+        "goal": "I want to design digital logic and verify programmable hardware circuits."
+      },
+      {
+        "id": "quality-electronic-circuits",
+        "family_id": "electronic-circuits",
+        "split": "train",
+        "goal": "I want to analyze transistor circuits and construct electronic amplifiers in a laboratory."
+      },
+      {
+        "id": "quality-robotics-control",
+        "family_id": "robotics-control",
+        "split": "train",
+        "goal": "I want to model dynamic physical systems and use feedback to keep autonomous machines stable."
+      },
+      {
+        "id": "quality-network-security",
+        "family_id": "network-security",
+        "split": "train",
+        "goal": "I want to understand computer network protocols and protect networked systems against attacks."
+      },
+      {
+        "id": "quality-language-processing",
+        "family_id": "language-processing",
+        "split": "train",
+        "goal": "I want to analyze linguistic structure and extract meaning from written language."
+      },
+      {
+        "id": "quality-data-analysis",
+        "family_id": "data-analysis",
+        "split": "train",
+        "goal": "I want to clean, explore and visualize messy data to support decisions in a customer facing software project."
+      },
+      {
+        "id": "quality-signal-processing",
+        "family_id": "signal-processing",
+        "split": "validation",
+        "goal": "I want to analyze sampled signals, understand frequency representations and design digital filters."
+      },
+      {
+        "id": "quality-cryptography",
+        "family_id": "cryptography",
+        "split": "validation",
+        "goal": "I want the mathematical foundations of cryptography and protocols for protecting private information."
+      },
+      {
+        "id": "quality-algorithm-design",
+        "family_id": "algorithm-design",
+        "split": "validation",
+        "goal": "I want to reason about algorithm complexity, graph algorithms and computationally hard problems."
+      },
+      {
+        "id": "quality-geometry-graphics",
+        "family_id": "geometry-graphics",
+        "split": "validation",
+        "goal": "I want mathematical and computational methods for representing and rendering three dimensional objects."
+      },
+      {
+        "id": "quality-stochastic-processes",
+        "family_id": "stochastic-processes",
+        "split": "test",
+        "goal": "I want to model random processes evolving over time and understand their long run behavior."
+      },
+      {
+        "id": "quality-computer-vision",
+        "family_id": "computer-vision",
+        "split": "test",
+        "goal": "I want to understand computational methods that extract useful information from images."
+      },
+      {
+        "id": "quality-wireless-communications",
+        "family_id": "wireless-communications",
+        "split": "test",
+        "goal": "I want to understand how information is encoded and transmitted through wireless communication channels."
+      },
+      {
+        "id": "quality-semiconductor-physics",
+        "family_id": "semiconductor-physics",
+        "split": "test",
+        "goal": "I want to understand semiconductor materials and the device physics behind electronic components."
+      }
+    ],
+    "cross_split_similarity_flags": [],
+    "policy": "Similarity is a screening aid, not proof of independence. Inspect all intents; related families must move together in a new version before training."
+  },
+  "label_provenance": "AI-authored goals; actual catalog candidates; every grade unknown until a named human supplies it."
+}

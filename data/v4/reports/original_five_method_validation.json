@@ -1,0 +1,1244 @@
+{
+  "scope": "Original 131-record fixed catalog; all five methods on the same 10 validation goals and judgments. No new test evaluation. Models were already validation-selected, so these are optimistic development diagnostics, not an unbiased quality improvement.",
+  "label_provenance": "Original AI-authored frozen judgments; 24-pair human audit separate and not applied",
+  "timing": "Warm per-request query encoding/ranking; preloaded model/index, five timed repeats after warm-up; no HTTP/network/download time",
+  "reports": [
+    {
+      "method": "lexical",
+      "n": 10,
+      "ndcg": 0.7148479471187092,
+      "precision": 0.44,
+      "recall": 0.52,
+      "latency_median_ms": 0.33747900124581065,
+      "latency_p95_ms": 0.4121230986129376,
+      "family_bootstrap": {
+        "independent_units": 5,
+        "resamples": 1000,
+        "ndcg_mean": 0.7148479471187092,
+        "percentile_95": [
+          0.6549160037319964,
+          0.8008718611987646
+        ],
+        "limitation": "Uncertainty conditional on small incomplete reviewed pools; not proof of statistical superiority."
+      },
+      "raw": [
+        {
+          "query_id": "v2-networks-1",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            0.41866600076900795,
+            0.35279099756735377,
+            0.34166700061177835,
+            0.34458299705875106,
+            0.33291599902440794
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 351",
+            "COMPSCI 342",
+            "COMPSCI 92L"
+          ]
+        },
+        {
+          "query_id": "v2-networks-2",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.5571655791252315,
+          "latencies_ms": [
+            0.3432500016060658,
+            0.34058299934258685,
+            0.3757500016945414,
+            0.4068749985890463,
+            0.3610419989854563
+          ],
+          "top_codes": [
+            "COMPSCI 190FS",
+            "COMPSCI 356",
+            "ECE 356",
+            "ECE 332",
+            "ECE 230L"
+          ]
+        },
+        {
+          "query_id": "v2-software-1",
+          "family": "software",
+          "precision": 0.6,
+          "recall": 0.6,
+          "ndcg": 0.781304342235672,
+          "latencies_ms": [
+            0.34387500272714533,
+            0.33933300073840655,
+            0.33512499794596806,
+            0.3358750000188593,
+            0.3375410014996305
+          ],
+          "top_codes": [
+            "ECE 351",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "COMPSCI 178A",
+            "COMPSCI 378A"
+          ]
+        },
+        {
+          "query_id": "v2-software-2",
+          "family": "software",
+          "precision": 0.6,
+          "recall": 0.6,
+          "ndcg": 0.4983676033246967,
+          "latencies_ms": [
+            0.3410419994906988,
+            0.3374170009919908,
+            0.33466700188000686,
+            0.33524999889777973,
+            0.3338330025144387
+          ],
+          "top_codes": [
+            "COMPSCI 408",
+            "COMPSCI 174CN",
+            "COMPSCI 308",
+            "COMPSCI 307D",
+            "ECE 365"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-1",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            0.33833400084404275,
+            0.3419169988774229,
+            0.337709003360942,
+            0.3345420009281952,
+            0.3361669987498317
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 178A",
+            "ECE 461",
+            "ECE 461A"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-2",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            0.338707999617327,
+            0.3267920001235325,
+            0.3245840016461443,
+            0.33291600266238675,
+            0.3364590011187829
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 375",
+            "COMPSCI 376",
+            "COMPSCI 362"
+          ]
+        },
+        {
+          "query_id": "v2-games-1",
+          "family": "games",
+          "precision": 0.6,
+          "recall": 0.75,
+          "ndcg": 0.8267614993006938,
+          "latencies_ms": [
+            0.33858300230349414,
+            0.3538330020091962,
+            0.3480000013951212,
+            0.32933400143519975,
+            0.33858299866551533
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 94FS",
+            "COMPSCI 345",
+            "COMPSCI 408",
+            "COMPSCI 344"
+          ]
+        },
+        {
+          "query_id": "v2-games-2",
+          "family": "games",
+          "precision": 0.2,
+          "recall": 0.25,
+          "ndcg": 0.5990679050294765,
+          "latencies_ms": [
+            0.32625000312691554,
+            0.3206670007784851,
+            0.3239999969082419,
+            0.3235420008422807,
+            0.32304100022884086
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "ECE 469",
+            "ECE 489",
+            "COMPSCI 323",
+            "ECE 110L"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-1",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            0.334625001414679,
+            0.32958300289465114,
+            0.3394170016690623,
+            0.3363330033607781,
+            0.334707998263184
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 250D",
+            "ECE 250D",
+            "COMPSCI 201"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-2",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            0.33658300162642263,
+            0.3393749975657556,
+            0.33312500090687536,
+            0.44312500176602043,
+            0.41641699863248505
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 178A",
+            "ECE 393A",
+            "COMPSCI 247S"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "semantic",
+      "n": 10,
+      "ndcg": 0.7628544835031178,
+      "precision": 0.52,
+      "recall": 0.6183333333333333,
+      "latency_median_ms": 6.21472950115276,
+      "latency_p95_ms": 6.543443449118058,
+      "family_bootstrap": {
+        "independent_units": 5,
+        "resamples": 1000,
+        "ndcg_mean": 0.7628544835031179,
+        "percentile_95": [
+          0.6448886848197699,
+          0.8576166425911463
+        ],
+        "limitation": "Uncertainty conditional on small incomplete reviewed pools; not proof of statistical superiority."
+      },
+      "raw": [
+        {
+          "query_id": "v2-networks-1",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            6.438208001782186,
+            6.501666000986006,
+            6.402208997315029,
+            6.176375001814449,
+            6.375959001161391
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 378A",
+            "COMPSCI 178A",
+            "COMPSCI 92L"
+          ]
+        },
+        {
+          "query_id": "v2-networks-2",
+          "family": "networks",
+          "precision": 0.8,
+          "recall": 1.0,
+          "ndcg": 1.0,
+          "latencies_ms": [
+            6.752459001290845,
+            6.065665998903569,
+            6.102792001911439,
+            6.577624997589737,
+            6.133582999609644
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 310",
+            "ECE 353",
+            "COMPSCI 210D"
+          ]
+        },
+        {
+          "query_id": "v2-software-1",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.9392116896542794,
+          "latencies_ms": [
+            6.289791999734007,
+            6.052542001270922,
+            6.2527089976356365,
+            6.249250000109896,
+            6.157207997603109
+          ],
+          "top_codes": [
+            "ECE 351",
+            "COMPSCI 307D",
+            "ECE 458",
+            "COMPSCI 308",
+            "COMPSCI 364"
+          ]
+        },
+        {
+          "query_id": "v2-software-2",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.7296976860197629,
+          "latencies_ms": [
+            6.210916999407345,
+            6.3316660016425885,
+            6.010708999383496,
+            6.021207998855971,
+            6.493125001725275
+          ],
+          "top_codes": [
+            "COMPSCI 408",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "ECE 487"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-1",
+          "family": "machine-learning",
+          "precision": 0.2,
+          "recall": 0.16666666666666666,
+          "ndcg": 0.40301463303053875,
+          "latencies_ms": [
+            6.5882499984581955,
+            6.329374999040738,
+            6.1524580014520325,
+            6.324125002720393,
+            6.015042003127746
+          ],
+          "top_codes": [
+            "COMPSCI 371",
+            "COMPSCI 375",
+            "COMPSCI 376",
+            "COMPSCI 171CN",
+            "COMPSCI 260"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-2",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            6.463583998993272,
+            6.2189999989641365,
+            6.185082998854341,
+            6.25712500186637,
+            6.113499999628402
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 376",
+            "COMPSCI 171CN",
+            "COMPSCI 362"
+          ]
+        },
+        {
+          "query_id": "v2-games-1",
+          "family": "games",
+          "precision": 0.6,
+          "recall": 0.75,
+          "ndcg": 0.8894266414041431,
+          "latencies_ms": [
+            6.208375001733657,
+            6.128459001047304,
+            6.190332998812664,
+            6.387541001458885,
+            6.368374997691717
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 344",
+            "COMPSCI 345",
+            "COMPSCI 102L",
+            "COMPSCI 350L"
+          ]
+        },
+        {
+          "query_id": "v2-games-2",
+          "family": "games",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.7096412636253336,
+          "latencies_ms": [
+            6.135125000582775,
+            6.354999997711275,
+            6.109583999204915,
+            6.205249999766238,
+            6.19741700211307
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 101LA",
+            "COMPSCI 249",
+            "COMPSCI 344",
+            "COMPSCI 250D"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-1",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.6128984789428379,
+          "latencies_ms": [
+            6.425250001484528,
+            6.163125002785819,
+            5.94870799977798,
+            6.155084000056377,
+            6.228999998711515
+          ],
+          "top_codes": [
+            "COMPSCI 243",
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 89S",
+            "ECE 458"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-2",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            6.246167002245784,
+            6.411541002307786,
+            6.218542002898175,
+            6.193083001562627,
+            6.116084001405397
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 247S",
+            "COMPSCI 240",
+            "ECE 364"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "hybrid",
+      "n": 10,
+      "ndcg": 0.7775165737904164,
+      "precision": 0.48,
+      "recall": 0.5566666666666666,
+      "latency_median_ms": 6.576166499144165,
+      "latency_p95_ms": 9.850408850252274,
+      "family_bootstrap": {
+        "independent_units": 5,
+        "resamples": 1000,
+        "ndcg_mean": 0.7775165737904164,
+        "percentile_95": [
+          0.7289865902672513,
+          0.8356456229954865
+        ],
+        "limitation": "Uncertainty conditional on small incomplete reviewed pools; not proof of statistical superiority."
+      },
+      "raw": [
+        {
+          "query_id": "v2-networks-1",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            6.413582999812206,
+            6.164833997900132,
+            6.083000000216998,
+            6.334208999760449,
+            6.227208999916911
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 92L",
+            "COMPSCI 342",
+            "COMPSCI 178A"
+          ]
+        },
+        {
+          "query_id": "v2-networks-2",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            6.226041001355043,
+            6.277500000578584,
+            6.450915996538242,
+            6.128583001554944,
+            6.163375001051463
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 334",
+            "COMPSCI 207",
+            "COMPSCI 408"
+          ]
+        },
+        {
+          "query_id": "v2-software-1",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.9392116896542794,
+          "latencies_ms": [
+            6.0572500005946495,
+            5.934500000876142,
+            6.204959001479438,
+            6.2419159985438455,
+            6.4507499992032535
+          ],
+          "top_codes": [
+            "ECE 351",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "COMPSCI 364"
+          ]
+        },
+        {
+          "query_id": "v2-software-2",
+          "family": "software",
+          "precision": 0.6,
+          "recall": 0.6,
+          "ndcg": 0.5717903386011555,
+          "latencies_ms": [
+            6.461665998358512,
+            7.636165999429068,
+            7.354666999162873,
+            7.713625000178581,
+            7.7637909998884425
+          ],
+          "top_codes": [
+            "COMPSCI 408",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "COMPSCI 174CN",
+            "COMPSCI 207"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-1",
+          "family": "machine-learning",
+          "precision": 0.6,
+          "recall": 0.5,
+          "ndcg": 0.743648834640732,
+          "latencies_ms": [
+            7.588124997710111,
+            7.466999999451218,
+            7.619374999194406,
+            8.684042000822956,
+            7.95437500346452
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "ECE 480",
+            "COMPSCI 375",
+            "COMPSCI 376"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-2",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            8.473416000924772,
+            8.331291999638779,
+            7.729791002930142,
+            7.879999997385312,
+            8.361082996998448
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 376",
+            "COMPSCI 375",
+            "COMPSCI 362"
+          ]
+        },
+        {
+          "query_id": "v2-games-1",
+          "family": "games",
+          "precision": 0.6,
+          "recall": 0.75,
+          "ndcg": 0.8894266414041431,
+          "latencies_ms": [
+            7.834832998923957,
+            10.804708999785362,
+            8.59979199958616,
+            8.015999999770429,
+            7.670208000490675
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 345",
+            "COMPSCI 344",
+            "COMPSCI 94FS",
+            "COMPSCI 102L"
+          ]
+        },
+        {
+          "query_id": "v2-games-2",
+          "family": "games",
+          "precision": 0.2,
+          "recall": 0.25,
+          "ndcg": 0.5990679050294765,
+          "latencies_ms": [
+            8.503500001097564,
+            20.501332997810096,
+            14.67666700045811,
+            6.692791997920722,
+            7.250708000356099
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 250D",
+            "COMPSCI 101LA",
+            "ECE 250D",
+            "COMPSCI 101L"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-1",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            6.233625001186738,
+            6.420958001399413,
+            6.690666999929817,
+            6.30408400320448,
+            6.344833000184735
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 243",
+            "ECE 469",
+            "ECE 487"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-2",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            6.266125001275213,
+            6.449667002016213,
+            6.281707999733044,
+            6.257208999159047,
+            6.226874997082632
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 247S",
+            "COMPSCI 378A",
+            "COMPSCI 178A"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "linear",
+      "n": 10,
+      "ndcg": 0.7958021132182445,
+      "precision": 0.56,
+      "recall": 0.6516666666666666,
+      "latency_median_ms": 7.957916499435669,
+      "latency_p95_ms": 8.638114399400365,
+      "family_bootstrap": {
+        "independent_units": 5,
+        "resamples": 1000,
+        "ndcg_mean": 0.7958021132182445,
+        "percentile_95": [
+          0.737216292291284,
+          0.8603764856464966
+        ],
+        "limitation": "Uncertainty conditional on small incomplete reviewed pools; not proof of statistical superiority."
+      },
+      "raw": [
+        {
+          "query_id": "v2-networks-1",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            7.824457999959122,
+            7.934667002700735,
+            8.116999997582752,
+            7.8024169997661375,
+            7.96624999929918
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 92L",
+            "COMPSCI 378A",
+            "COMPSCI 342"
+          ]
+        },
+        {
+          "query_id": "v2-networks-2",
+          "family": "networks",
+          "precision": 0.8,
+          "recall": 1.0,
+          "ndcg": 1.0,
+          "latencies_ms": [
+            8.204292000300484,
+            7.8275839987327345,
+            8.064083001954714,
+            7.891209002991673,
+            8.046750001085456
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "ECE 353",
+            "COMPSCI 310",
+            "COMPSCI 210D"
+          ]
+        },
+        {
+          "query_id": "v2-software-1",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.9392116896542794,
+          "latencies_ms": [
+            7.997833999979775,
+            8.090833998721791,
+            7.929499999590917,
+            7.8458749994752,
+            7.943833999888739
+          ],
+          "top_codes": [
+            "ECE 351",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "COMPSCI 364"
+          ]
+        },
+        {
+          "query_id": "v2-software-2",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.7296976860197629,
+          "latencies_ms": [
+            8.687750003446126,
+            7.933707998745376,
+            8.424832998571219,
+            7.972583000082523,
+            7.7938750000612345
+          ],
+          "top_codes": [
+            "COMPSCI 408",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "ECE 487"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-1",
+          "family": "machine-learning",
+          "precision": 0.6,
+          "recall": 0.5,
+          "ndcg": 0.7324909301818052,
+          "latencies_ms": [
+            7.860208002966829,
+            8.65620799959288,
+            7.974916999955894,
+            7.743416997982422,
+            7.936207999591716
+          ],
+          "top_codes": [
+            "COMPSCI 371",
+            "COMPSCI 375",
+            "COMPSCI 376",
+            "COMPSCI 372",
+            "ECE 386"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-2",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            7.760707998386351,
+            8.891542001947528,
+            7.913499997812323,
+            8.429583998804446,
+            8.062958000664366
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 375",
+            "COMPSCI 376",
+            "COMPSCI 362"
+          ]
+        },
+        {
+          "query_id": "v2-games-1",
+          "family": "games",
+          "precision": 0.6,
+          "recall": 0.75,
+          "ndcg": 0.8894266414041431,
+          "latencies_ms": [
+            7.7785829998902045,
+            8.393125001020962,
+            7.851833001041086,
+            8.050665997870965,
+            7.977499997650739
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 344",
+            "COMPSCI 345",
+            "COMPSCI 94FS",
+            "COMPSCI 350L"
+          ]
+        },
+        {
+          "query_id": "v2-games-2",
+          "family": "games",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.7096412636253336,
+          "latencies_ms": [
+            7.976417000463698,
+            7.8648749986314215,
+            7.770457999868086,
+            8.133958002872532,
+            7.848624998587184
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 249",
+            "COMPSCI 101LA",
+            "COMPSCI 344",
+            "COMPSCI 250D"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-1",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.6128984789428379,
+          "latencies_ms": [
+            7.949582999572158,
+            8.013541999389417,
+            8.138500001223292,
+            7.8472500026691705,
+            7.795082998200087
+          ],
+          "top_codes": [
+            "COMPSCI 243",
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 89S",
+            "COMPSCI 178A"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-2",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            7.840624999516876,
+            8.06212500174297,
+            7.985374999407213,
+            7.801292002113769,
+            8.61599999916507
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 247S",
+            "COMPSCI 240",
+            "ECE 364"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "neural",
+      "n": 10,
+      "ndcg": 0.82775791493007,
+      "precision": 0.5800000000000001,
+      "recall": 0.6716666666666666,
+      "latency_median_ms": 8.046853999985615,
+      "latency_p95_ms": 8.568571497380617,
+      "family_bootstrap": {
+        "independent_units": 5,
+        "resamples": 1000,
+        "ndcg_mean": 0.8277579149300699,
+        "percentile_95": [
+          0.7695502897850023,
+          0.8878971806909333
+        ],
+        "limitation": "Uncertainty conditional on small incomplete reviewed pools; not proof of statistical superiority."
+      },
+      "raw": [
+        {
+          "query_id": "v2-networks-1",
+          "family": "networks",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.8034963425372434,
+          "latencies_ms": [
+            7.836750002752524,
+            8.040875000006054,
+            8.00491699919803,
+            8.111999999528052,
+            7.864999999583233
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "COMPSCI 92L",
+            "COMPSCI 342",
+            "COMPSCI 378A"
+          ]
+        },
+        {
+          "query_id": "v2-networks-2",
+          "family": "networks",
+          "precision": 0.8,
+          "recall": 1.0,
+          "ndcg": 1.0,
+          "latencies_ms": [
+            8.021208002901403,
+            7.92866700066952,
+            8.069249997788575,
+            8.247791000030702,
+            8.121625000057975
+          ],
+          "top_codes": [
+            "COMPSCI 356",
+            "ECE 356",
+            "ECE 353",
+            "COMPSCI 310",
+            "ECE 250D"
+          ]
+        },
+        {
+          "query_id": "v2-software-1",
+          "family": "software",
+          "precision": 0.8,
+          "recall": 0.8,
+          "ndcg": 0.9392116896542794,
+          "latencies_ms": [
+            7.989541998540517,
+            7.926250000309665,
+            7.963999996718485,
+            8.191332999558654,
+            7.804624998243526
+          ],
+          "top_codes": [
+            "ECE 351",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "COMPSCI 364"
+          ]
+        },
+        {
+          "query_id": "v2-software-2",
+          "family": "software",
+          "precision": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.8715370768264441,
+          "latencies_ms": [
+            8.065041998634115,
+            7.910874999652151,
+            8.15429200156359,
+            7.941500000015367,
+            8.12620799842989
+          ],
+          "top_codes": [
+            "COMPSCI 408",
+            "COMPSCI 307D",
+            "COMPSCI 308",
+            "ECE 458",
+            "ECE 351"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-1",
+          "family": "machine-learning",
+          "precision": 0.6,
+          "recall": 0.5,
+          "ndcg": 0.8587958726494572,
+          "latencies_ms": [
+            7.855832998757251,
+            8.229416998801753,
+            7.936958001664607,
+            7.823457999620587,
+            8.57408399679116
+          ],
+          "top_codes": [
+            "COMPSCI 371",
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 375",
+            "COMPSCI 376"
+          ]
+        },
+        {
+          "query_id": "v2-machine-learning-2",
+          "family": "machine-learning",
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "ndcg": 0.6572885561341879,
+          "latencies_ms": [
+            8.269208003184758,
+            7.94754199887393,
+            8.031375000427943,
+            8.085834000667091,
+            8.014625000214437
+          ],
+          "top_codes": [
+            "COMPSCI 372",
+            "ECE 386",
+            "COMPSCI 375",
+            "COMPSCI 376",
+            "COMPSCI 362"
+          ]
+        },
+        {
+          "query_id": "v2-games-1",
+          "family": "games",
+          "precision": 0.6,
+          "recall": 0.75,
+          "ndcg": 0.8894266414041431,
+          "latencies_ms": [
+            7.997166998393368,
+            7.863125003495952,
+            7.9682919968036,
+            8.03749999977299,
+            7.828041001630481
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 345",
+            "COMPSCI 344",
+            "COMPSCI 94FS",
+            "COMPSCI 350L"
+          ]
+        },
+        {
+          "query_id": "v2-games-2",
+          "family": "games",
+          "precision": 0.4,
+          "recall": 0.5,
+          "ndcg": 0.7610549474692552,
+          "latencies_ms": [
+            8.629417003248818,
+            8.114125001156935,
+            8.357749997230712,
+            8.242500000051223,
+            8.132957998896018
+          ],
+          "top_codes": [
+            "COMPSCI 364",
+            "COMPSCI 344",
+            "COMPSCI 474",
+            "COMPSCI 249",
+            "COMPSCI 231D"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-1",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.6128984789428379,
+          "latencies_ms": [
+            8.561833998101065,
+            8.167166000930592,
+            8.052832999965176,
+            7.983540999703109,
+            8.062375000008615
+          ],
+          "top_codes": [
+            "COMPSCI 243",
+            "COMPSCI 226",
+            "ECE 253",
+            "ECE 364",
+            "ECE 490D"
+          ]
+        },
+        {
+          "query_id": "v2-user-research-2",
+          "family": "user-research",
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "ndcg": 0.8838695436828513,
+          "latencies_ms": [
+            8.635125002911082,
+            8.278166998934466,
+            8.054624999203952,
+            8.241084000474075,
+            7.9596249997848645
+          ],
+          "top_codes": [
+            "COMPSCI 226",
+            "ECE 253",
+            "COMPSCI 247S",
+            "ECE 364",
+            "ECE 487"
+          ]
+        }
+      ]
+    }
+  ],
+  "representative_failures": [
+    {
+      "goal": "I want to interview users, evaluate interfaces, and use evidence to guide product design.",
+      "family": "user-research",
+      "neural_ndcg": 0.6128984789428379,
+      "semantic_ndcg": 0.6128984789428379,
+      "neural_top": [
+        "COMPSCI 243",
+        "COMPSCI 226",
+        "ECE 253",
+        "ECE 364",
+        "ECE 490D"
+      ],
+      "semantic_top": [
+        "COMPSCI 243",
+        "COMPSCI 226",
+        "ECE 253",
+        "COMPSCI 89S",
+        "ECE 458"
+      ]
+    },
+    {
+      "goal": "I want a practical introduction to neural models for vision, language, and generative applications.",
+      "family": "machine-learning",
+      "neural_ndcg": 0.6572885561341879,
+      "semantic_ndcg": 0.6572885561341879,
+      "neural_top": [
+        "COMPSCI 372",
+        "ECE 386",
+        "COMPSCI 375",
+        "COMPSCI 376",
+        "COMPSCI 362"
+      ],
+      "semantic_top": [
+        "COMPSCI 372",
+        "ECE 386",
+        "COMPSCI 376",
+        "COMPSCI 171CN",
+        "COMPSCI 362"
+      ]
+    },
+    {
+      "goal": "Which courses would help me design and implement a playable computer game?",
+      "family": "games",
+      "neural_ndcg": 0.7610549474692552,
+      "semantic_ndcg": 0.7096412636253336,
+      "neural_top": [
+        "COMPSCI 364",
+        "COMPSCI 344",
+        "COMPSCI 474",
+        "COMPSCI 249",
+        "COMPSCI 231D"
+      ],
+      "semantic_top": [
+        "COMPSCI 364",
+        "COMPSCI 101LA",
+        "COMPSCI 249",
+        "COMPSCI 344",
+        "COMPSCI 250D"
+      ]
+    },
+    {
+      "goal": "How do routing protocols and transport protocols move messages across the Internet?",
+      "family": "networks",
+      "neural_ndcg": 0.8034963425372434,
+      "semantic_ndcg": 0.8034963425372434,
+      "neural_top": [
+        "COMPSCI 356",
+        "ECE 356",
+        "COMPSCI 92L",
+        "COMPSCI 342",
+        "COMPSCI 378A"
+      ],
+      "semantic_top": [
+        "COMPSCI 356",
+        "ECE 356",
+        "COMPSCI 378A",
+        "COMPSCI 178A",
+        "COMPSCI 92L"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "goals": [
+    {
+      "id": "quality-software-design",
+      "family_id": "software-design",
+      "split": "train",
+      "goal": "I want to design maintainable software with testing, code review and reusable design patterns."
+    },
+    {
+      "id": "quality-databases",
+      "family_id": "databases",
+      "split": "train",
+      "goal": "I want to store hospital operational data reliably and query relational databases with concurrent users."
+    },
+    {
+      "id": "quality-supervised-learning",
+      "family_id": "supervised-learning",
+      "split": "train",
+      "goal": "I want to train predictive models from labeled examples and evaluate their generalization."
+    },
+    {
+      "id": "quality-statistical-inference",
+      "family_id": "statistical-inference",
+      "split": "train",
+      "goal": "I want probability, estimation and statistical inference foundations for quantitative research."
+    },
+    {
+      "id": "quality-numerical-optimization",
+      "family_id": "numerical-optimization",
+      "split": "train",
+      "goal": "I want numerical optimization and linear algebra to solve constrained resource allocation problems."
+    },
+    {
+      "id": "quality-computer-systems",
+      "family_id": "computer-systems",
+      "split": "train",
+      "goal": "I want to build fast trading infrastructure by understanding memory, processors and low level software performance."
+    },
+    {
+      "id": "quality-digital-hardware",
+      "family_id": "digital-hardware",
+      "split": "train",
+      "goal": "I want to design digital logic and verify programmable hardware circuits."
+    },
+    {
+      "id": "quality-electronic-circuits",
+      "family_id": "electronic-circuits",
+      "split": "train",
+      "goal": "I want to analyze transistor circuits and construct electronic amplifiers in a laboratory."
+    },
+    {
+      "id": "quality-robotics-control",
+      "family_id": "robotics-control",
+      "split": "train",
+      "goal": "I want to model dynamic physical systems and use feedback to keep autonomous machines stable."
+    },
+    {
+      "id": "quality-network-security",
+      "family_id": "network-security",
+      "split": "train",
+      "goal": "I want to understand computer network protocols and protect networked systems against attacks."
+    },
+    {
+      "id": "quality-language-processing",
+      "family_id": "language-processing",
+      "split": "train",
+      "goal": "I want to analyze linguistic structure and extract meaning from written language."
+    },
+    {
+      "id": "quality-data-analysis",
+      "family_id": "data-analysis",
+      "split": "train",
+      "goal": "I want to clean, explore and visualize messy data to support decisions in a customer facing software project."
+    },
+    {
+      "id": "quality-signal-processing",
+      "family_id": "signal-processing",
+      "split": "validation",
+      "goal": "I want to analyze sampled signals, understand frequency representations and design digital filters."
+    },
+    {
+      "id": "quality-cryptography",
+      "family_id": "cryptography",
+      "split": "validation",
+      "goal": "I want the mathematical foundations of cryptography and protocols for protecting private information."
+    },
+    {
+      "id": "quality-algorithm-design",
+      "family_id": "algorithm-design",
+      "split": "validation",
+      "goal": "I want to reason about algorithm complexity, graph algorithms and computationally hard problems."
+    },
+    {
+      "id": "quality-geometry-graphics",
+      "family_id": "geometry-graphics",
+      "split": "validation",
+      "goal": "I want mathematical and computational methods for representing and rendering three dimensional objects."
+    },
+    {
+      "id": "quality-stochastic-processes",
+      "family_id": "stochastic-processes",
+      "split": "test",
+      "goal": "I want to model random processes evolving over time and understand their long run behavior."
+    },
+    {
+      "id": "quality-computer-vision",
+      "family_id": "computer-vision",
+      "split": "test",
+      "goal": "I want to understand computational methods that extract useful information from images."
+    },
+    {
+      "id": "quality-wireless-communications",
+      "family_id": "wireless-communications",
+      "split": "test",
+      "goal": "I want to understand how information is encoded and transmitted through wireless communication channels."
+    },
+    {
+      "id": "quality-semiconductor-physics",
+      "family_id": "semiconductor-physics",
+      "split": "test",
+      "goal": "I want to understand semiconductor materials and the device physics behind electronic components."
+    }
+  ],
+  "cross_split_similarity_flags": [],
+  "policy": "Similarity is a screening aid, not proof of independence. Inspect all intents; related families must move together in a new version before training."
+}

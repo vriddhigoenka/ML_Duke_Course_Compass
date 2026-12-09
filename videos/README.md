@@ -1,6 +1,6 @@
-# Video links — replace before submission
+# Project videos
 
-- Nontechnical demo (3–5 minutes): **[RECORD AND INSERT VIDEO URL]**
-- Technical walkthrough (5–10 minutes): **[RECORD AND INSERT VIDEO URL]**
+- [Nontechnical demo](https://drive.google.com/file/d/10Jxhg-UpM6wJkHqwKlmo1K43XYr5hsvE/view?usp=sharing)
+- [Technical walkthrough](https://drive.google.com/file/d/1GG8UtQGSBQqSwHl7dxAQNAZZ9-fwmCxA/view?usp=sharing)
 
 Scripts: `docs/demo_script.md` and `docs/technical_walkthrough_script.md`.
